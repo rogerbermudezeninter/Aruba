@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<p:FatturaElettronica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" versione="FPR12" SistemaEmittente="FuturaGimi" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02046570426</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>00EX7</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>03971331214</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>03971331214</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>MOVILIFT srl</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via NAPOLI 350  Z.I.</Indirizzo>
+        <CAP>80053</CAP>
+        <Comune>CASTELLAMMARE di STABIA (NA)</Comune>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>NA</Ufficio>
+        <NumeroREA>650742</NumeroREA>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>081 8713646</Telefono>
+        <Fax>081 19308204</Fax>
+        <Email>contabile@movilift.com</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA CARLO FORLANINI 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02046570426</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Namirial S.p.A</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-06</Data>
+        <Numero>000293/26</Numero>
+        <ImportoTotaleDocumento>231.80</ImportoTotaleDocumento>
+        <Causale>NS FT S/R COMMERCIO PREVENTIVO N. 248 DEL 23/01/2026</Causale>
+      </DatiGeneraliDocumento>
+      <DatiDDT>
+        <NumeroDDT>000400</NumeroDDT>
+        <DataDDT>2026-02-05</DataDDT>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>PREVENTIVO 248 del 23/01/2026</Descrizione>
+        <PrezzoUnitario>0.00</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>MAKALU' - 2 FORI   Dim:92x200 mm  Fori:2  Dic: 0/1/2/3/4+ gemma presente  Pulsante STD parallelo con luminosa ROSSA   Con logo ENINTER     VS RIF. COND. SETTEBELLO AZZURRO n° impianto 160703    VS ORDINE NR 702    SPEDIZIONE PRESSO VERONA  VIALE DEL COMMERCIO 18</Descrizione>
+        <Quantita>5.0000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>35.0000</PrezzoUnitario>
+        <PrezzoTotale>175.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>SPESE DI TRASPORTO</Descrizione>
+        <Quantita>1.0000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>15.0000</PrezzoUnitario>
+        <PrezzoTotale>15.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>190.00</ImponibileImporto>
+        <Imposta>41.80</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <Beneficiario>MOVILIFT srl</Beneficiario>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-02-06</DataScadenzaPagamento>
+        <ImportoPagamento>231.80</ImportoPagamento>
+        <IstitutoFinanziario>BANCA DEUTSCHE BANK</IstitutoFinanziario>
+        <IBAN>IT79U0310422100000000821574</IBAN>
+        <ABI>03104</ABI>
+        <CAB>22100</CAB>
+        <BIC>DEUTITM1808</BIC>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

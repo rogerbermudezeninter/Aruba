@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd ">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>05006900962</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>heike12704</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+			<ContattiTrasmittente>
+				<Telefono>03715942531</Telefono>
+			</ContattiTrasmittente>
+			<PECDestinatario>eninteritalia@legalmail.it</PECDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01683450512</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01683450512</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>TELESAN SRL</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA A. MORAVIA 19</Indirizzo>
+				<CAP>52024</CAP>
+				<Comune>SAN GIUSTINO VALDARNO</Comune>
+				<Provincia>AR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>AR</Ufficio>
+				<NumeroREA>AR131104</NumeroREA>
+				<CapitaleSociale>80000.00</CapitaleSociale>
+				<SocioUnico>SM</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+			<Contatti>
+				<Telefono>0559772511</Telefono>
+				<Fax>0559772722</Fax>
+				<Email>amministrazione@telesan.it</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Viale Carlo Forlanini 71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>Garbagnate Milanese</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-01-31</Data>
+				<Numero>82</Numero>
+				<ImportoTotaleDocumento>921.59</ImportoTotaleDocumento>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>0001</NumeroLinea>
+				<Descrizione>COMPETENZA ALLEGRA  </Descrizione>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0002</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>BIDI BASE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Impianto con Bidirezionale NO 81.28  </Descrizione>
+				<Quantita>5.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.85000000</PrezzoUnitario>
+				<PrezzoTotale>9.2500</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0004</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>BIDI EN 81.28</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Impianto con Bidirezionale a norma 81.28  </Descrizione>
+				<Quantita>127.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.85000000</PrezzoUnitario>
+				<PrezzoTotale>234.9500</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0008</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>PROFILO FULL TIME</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Impianto Call Center copertura Full Time  </Descrizione>
+				<Quantita>299.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.10000000</PrezzoUnitario>
+				<PrezzoTotale>328.9000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0010</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>SIM_VOCE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Telesan SIM CARD voce collegata a centrale. </Descrizione>
+				<Quantita>102.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.30000000</PrezzoUnitario>
+				<PrezzoTotale>132.6000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0014</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>SIM_DATI</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Telesan SIM CARD con traffico dati collegata a centrale. </Descrizione>
+				<Quantita>10.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.80000000</PrezzoUnitario>
+				<PrezzoTotale>18.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0016</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>SMS</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Servizio SMS cadauno  </Descrizione>
+				<Quantita>23.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>0.10000000</PrezzoUnitario>
+				<PrezzoTotale>2.3000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0018</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>MODIFICA DATABASE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Inserimento modifica eliminazione impianto in database </Descrizione>
+				<Quantita>22.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.20000000</PrezzoUnitario>
+				<PrezzoTotale>26.4000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0019</NumeroLinea>
+				<TipoCessionePrestazione>AC</TipoCessionePrestazione>
+				<Descrizione>SPESE EMISSIONE PER RIBA</Descrizione>
+				<PrezzoUnitario>3.00000000</PrezzoUnitario>
+				<PrezzoTotale>3.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<SpeseAccessorie>3.00</SpeseAccessorie>
+				<ImponibileImporto>755.40</ImponibileImporto>
+				<Imposta>166.19</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-01-31</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>28</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-02-28</DataScadenzaPagamento>
+				<ImportoPagamento>921.59</ImportoPagamento>
+				<ABI>05034</ABI>
+				<CAB>20211</CAB>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

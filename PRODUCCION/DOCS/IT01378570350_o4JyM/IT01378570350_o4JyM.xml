@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?><p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01378570350</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>3380550062</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01047170368</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01047170368</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>MONTANARI GIULIO &amp; C. S.R.L.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA BULGARIA, 39/a</Indirizzo>
+        <CAP>41122</CAP>
+        <Comune>MODENA</Comune>
+        <Provincia>MO</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>MO</Ufficio>
+        <NumeroREA>210108</NumeroREA>
+        <CapitaleSociale>520000.00</CapitaleSociale>
+        <SocioUnico>SM</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>059453611</Telefono>
+        <Fax>059315890</Fax>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE CARLO FORLANINI 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-01-30</Data>
+        <Numero>230</Numero>
+        <ImportoTotaleDocumento>305.00</ImportoTotaleDocumento>
+        <Causale>Contributo Ambientale CONAI assolto</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <IdDocumento>175/25</IdDocumento>
+        <Data>2026-01-21</Data>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>671</NumeroDDT>
+        <DataDDT>2026-01-29</DataDDT>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Riferimenti DDT nr 671 del 29/01/2026</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>ENINTER ITALIA S.R.L. VIA RAZZABONI 130/A 41122 MODENA MO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MA04020000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MAGNETE EMS00 R03 60V M73/76/83</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>250.00000000</PrezzoUnitario>
+        <PrezzoTotale>250.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>5049029498</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PIASTRINO-SPESSORE EMS00 R01FISS. MAGNETE 3 FORI - RICAMBI</Descrizione>
+        <Quantita>2.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>250.00</ImponibileImporto>
+        <Imposta>55.00</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP01</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+        <ImportoPagamento>152.50</ImportoPagamento>
+        <IstitutoFinanziario>BANCO BPM SPA AGENZIA DI LEGNANO (MI)</IstitutoFinanziario>
+        <IBAN>IT88A0503420211000000097092</IBAN>
+        <ABI>05034</ABI>
+        <CAB>20211</CAB>
+        <CodicePagamento>RIC.BANC.  90/120 GIORNI F.M.</CodicePagamento>
+      </DettaglioPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-05-31</DataScadenzaPagamento>
+        <ImportoPagamento>152.50</ImportoPagamento>
+        <IstitutoFinanziario>BANCO BPM SPA AGENZIA DI LEGNANO (MI)</IstitutoFinanziario>
+        <IBAN>IT88A0503420211000000097092</IBAN>
+        <ABI>05034</ABI>
+        <CAB>20211</CAB>
+        <CodicePagamento>RIC.BANC.  90/120 GIORNI F.M.</CodicePagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+<ds:Signature Id="Signer-T-1770123182660"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2006/12/xml-c14n11"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="r-doc-Signer-T-1770123182660" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><XPath xmlns="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</XPath></ds:Transform></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>feH/hmucIx7iF0Yxf52T8w6hgwKPlTuswYPyCZrXpJU=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signer-T-1770123182660"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>ccb0JaaTD1xq8VWJ8W/oiLYaT/iG/cciZeua65A9/XY=</ds:DigestValue></ds:Reference><ds:Reference Id="r-keyinfo-Signer-T-1770123182660" URI="#KeyInfo-Signer-T-1770123182660"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>NQ5baD35nJ3rsYJYg3wAPIsKEoG43oDzXwHPDn2dedY=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-Signer-T-1770123182660">zyJ8aiOqrmpLFO8ZNGqbkbOHQSWRHh6sr4qDmYvxZQRukfvAMw/jnP0qz90WeT/j/cqpAlsHGVo/
+Hn6Ac9UofkNJs/JLea8/0wZiiNRlMMnJ0hHQrdMVyrqiY5dSixfM8dTRX6711C3biQfTtizhmag6
+aqOo4HAX+jErUFLI+bBk4nOn5mEnCFy4fD1HsbPPjwAgOjLnMr+Q2/AHwz3rWGbc5Zu9z7euN2Xw
+qTMI55vPj5IYsdUeZR/5HiZlL9vcrbcOTEpcI9PvClimv/nNiclWM5ponK64jkLTxccw2tUOZ53n
+xGbRAdajhOgQeLftOzSzi3+l4dG8HdRHngpLHA==</ds:SignatureValue><ds:KeyInfo Id="KeyInfo-Signer-T-1770123182660"><ds:X509Data><ds:X509Certificate>MIIJUTCCBzmgAwIBAgIQWO2Mor6hMhGuAdEhS5+iuzANBgkqhkiG9w0BAQsFADCBsjELMAkGA1UE
+BhMCSVQxDzANBgNVBAcMBkFyZXp6bzEYMBYGA1UECgwPQXJ1YmFQRUMgUy5wLkEuMRowGAYDVQRh
+DBFWQVRJVC0wMTg3OTAyMDUxNzEpMCcGA1UECwwgUXVhbGlmaWVkIFRydXN0IFNlcnZpY2UgUHJv
+dmlkZXIxMTAvBgNVBAMMKEFydWJhUEVDIEVVIFF1YWxpZmllZCBDZXJ0aWZpY2F0ZXMgQ0EgRzEw
+HhcNMjUwMzIxMDIwMDMzWhcNMjgwMzIxMDIwMDMzWjCBizELMAkGA1UEBhMCSVQxDzANBgNVBAQM
+BlRPU0NISTERMA8GA1UEKgwIU1RFRkFOSUExHzAdBgNVBAUTFlRJTklULVRTQ1NGTjY5QjQ3RjI1
+N0MxGDAWBgNVBAMMD1NURUZBTklBIFRPU0NISTEdMBsGA1UELhMUV1NSRUYtNzg1MjYzNzI5NTM3
+MDUwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDf9jQOgpYIsKj0tdxRBpIzBxiSIr+e
+Y5tA+p21pzZZlgrIZ5ZZuuojClvxKA0P5pJlZYloOMo+zjCHgmM8iixKEiQl5hbpg65qwcDshfj1
+GO/8g8yh08wAavu4V1hvzaMwET1cCXBF/hsd3VrU5uKWrp/UTZELc+oE7ZoBiaEQoLETmDcWu8Ad
+FN0NIiQiI6NNLoRDIbEAb4ZWao67LUIh5uxdGpB9dA3Ph1PWV10p3R9IjI9sBZA4VyCBA6fDeZNR
+kQoRRiAKwy2BNGo/oxjgwVIk5rfR567g4S9l49bmmC1LllqdLtjSKr3dSDQ+G/51B6lhZVW3Zf6X
+B2QmghePAgMBAAGjggSGMIIEgjAfBgNVHSMEGDAWgBTGbzuFe9EmsXiaQqQlaQz2/3qgZzB/Bggr
+BgEFBQcBAQRzMHEwOAYIKwYBBQUHMAKGLGh0dHA6Ly9jYWNlcnQucGVjLml0L2NlcnRzL2FydWJh
+cGVjLWVpZGFzLWcxMDUGCCsGAQUFBzABhilodHRwOi8vb2NzcDAxLnBlYy5pdC92YS9hcnViYXBl
+Yy1laWRhcy1nMTAbBgNVHRIEFDASgRBpbmZvQGFydWJhcGVjLml0MIICjwYDVR0gBIIChjCCAoIw
+CQYHBACL7EABAjCCAmsGCysGAQQBgegtAQcCMIICWjBBBggrBgEFBQcCARY1aHR0cHM6Ly93d3cu
+cGVjLml0L3JlcG9zaXRvcnkvYXJ1YmFwZWMtcXVhbGlmLWNwcy5wZGYwga8GCCsGAQUFBwICMIGi
+DIGfSWwgcHJlc2VudGUgY2VydGlmaWNhdG8gw6ggdmFsaWRvIHNvbG8gcGVyIGZpcm1lIGFwcG9z
+dGUgY29uIHByb2NlZHVyYSBhdXRvbWF0aWNhLiBUaGUgY2VydGlmaWNhdGUgbWF5IG9ubHkgYmUg
+dXNlZCBmb3IgdW5hdHRlbmRlZC9hdXRvbWF0aWMgZGlnaXRhbCBzaWduYXR1cmUuMIG6BggrBgEF
+BQcCAjCBrQyBqlF1ZXN0byBjZXJ0aWZpY2F0byDDqCB1dGlsaXp6YWJpbGUgc29sdGFudG8gcGVy
+IGF0dGVzdGFyZSBsJ2lkZW50aXTDoCBkZWkgc29nZ2V0dGkgY2hlIHNvdHRvc2NyaXZvbm8gbW9k
+dWxpIGUgZG9jdW1lbnRpIHRyYW1pdGUgaWwgc2Vydml6aW8gZGkgSW50ZXJuZXQgQmFua2luZyBk
+aSBDcmVkZW0uMIGlBggrBgEFBQcCAjCBmAyBlVRoaXMgY2VydGlmaWNhdGUgY2FuIG9ubHkgYmUg
+dXNlZCB0byBjZXJ0aWZ5IHRoZSBpZGVudGl0eSBvZiB0aGUgcGVyc29ucyB3aG8gc3Vic2NyaWJl
+IGZvcm1zIGFuZCBkb2N1bWVudHMgdGhyb3VnaCBDcmVkZW0ncyBJbnRlcm5ldCBCYW5raW5nIHNl
+cnZpY2UuMAYGBCtMEAYwgb8GCCsGAQUFBwEDBIGyMIGvMAgGBgQAjkYBATALBgYEAI5GAQMCARQw
+CAYGBACORgEEMIGLBgYEAI5GAQUwgYAwPhY4aHR0cHM6Ly93d3cucGVjLml0L3JlcG9zaXRvcnkv
+YXJ1YmFwZWMtcXVhbGlmLXBkcy1pdC5wZGYTAml0MD4WOGh0dHBzOi8vd3d3LnBlYy5pdC9yZXBv
+c2l0b3J5L2FydWJhcGVjLXF1YWxpZi1wZHMtZW4ucGRmEwJlbjA9BgNVHR8ENjA0MDKgMKAuhixo
+dHRwOi8vY3JsMDEucGVjLml0L3ZhL2FydWJhcGVjLWVpZGFzLWcxL2NybDAdBgNVHQ4EFgQU34OX
+j7TOFIo6LgVY4eRfQmOu78kwDgYDVR0PAQH/BAQDAgZAMA0GCSqGSIb3DQEBCwUAA4ICAQCPlTgV
+zd90H0zn60z/zp7REg2xy1OR8jdj8XoB0xePWm8pdojC2bShwcpXiNYsNodK7ch/BPRlLG98jgqQ
+rlb9RTxFPY7Wi8PbivgDAY7WAels5D4u9j5xP1ngoAqe7dM2pQmUfUNPecmv/rdJwB2TvV4e8dEU
+9/T39uafPE2WQkPPN6sV8LPw/ALj1ie9oth1QUb3cW+YiusnSSQzY3scnzd+rSkjcZ/h5HVYu78f
+EFEb+nmz6RitSm4nspIzEtMhZFKLSX+M4y5gBrzLlcjdVhC/I1xcccujicl3TDEMgj+PuuT0W5BQ
+D7iXdz6GG6IBwcrmMqNrgjsAXjerufNiJ7X5kHH09N/V6SoXweyiZzMxPRsYlxsr32+AweayeTCo
+1qbw8KL3eepWPwEYUAVmpiszeghNKY2iLv8aVLDcf4Qc0MrPQUV3r+VqUtkB1rFOnin1VP+86JxK
+I+D1MNd2YMkdGoTY9yAKnLADPAkwZoo91+0P7pZXcbsnjsCaxZ1z0Eu5wB2z2pvDNdP1CRpzkbGv
+ezpsJhtQ24sOWI+9l+CvosGDLzuf72mvQGLNCLPfVGD4jwbym0qHKJtVhzeeeu2LIzqFdgHzlW1i
+g3xNllzIj/8pnriRxDOWUrMupCvP/Ka1qhFr69IbCFjuGXWwl0PKsHOi3pX6jertuUqxnw==</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#Signer-T-1770123182660">
+		<xades:SignedProperties Id="SignedProperties-Signer-T-1770123182660">
+			<xades:SignedSignatureProperties>
+				<xades:SigningTime>2026-02-03T13:53:02+01:00</xades:SigningTime>
+				<xades:SigningCertificate>
+					<xades:Cert>
+						<xades:CertDigest>
+							<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+							<ds:DigestValue>9t0yAg4KJUHpvmUoRvVdwaCX8UjVLd6ElirtAL958fo=</ds:DigestValue>
+						</xades:CertDigest>
+						<xades:IssuerSerial><ds:X509IssuerName>CN=ArubaPEC EU Qualified Certificates CA G1,OU=Qualified Trust Service Provider,2.5.4.97=#0c1156415449542d3031383739303230353137,O=ArubaPEC S.p.A.,L=Arezzo,C=IT</ds:X509IssuerName><ds:X509SerialNumber>118205490415849214875649635572663689915</ds:X509SerialNumber></xades:IssuerSerial>
+					</xades:Cert>
+				</xades:SigningCertificate>
+			</xades:SignedSignatureProperties>
+		
+			<xades:SignedDataObjectProperties>
+				<xades:DataObjectFormat ObjectReference="#r-doc-Signer-T-1770123182660">
+					<xades:MimeType>text/xml</xades:MimeType>
+				</xades:DataObjectFormat>
+			
+				<xades:DataObjectFormat ObjectReference="#r-keyinfo-Signer-T-1770123182660">
+					<xades:MimeType>text/xml</xades:MimeType>
+				</xades:DataObjectFormat>
+			</xades:SignedDataObjectProperties>
+		</xades:SignedProperties>
+	</xades:QualifyingProperties></ds:Object></ds:Signature></p:FatturaElettronica>

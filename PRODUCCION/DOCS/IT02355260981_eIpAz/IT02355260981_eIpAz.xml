@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02355260981</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>eIpAz</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario><ContattiTrasmittente><Telefono>0309650688</Telefono><Email>abletech@pec.it</Email></ContattiTrasmittente>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01475310437</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01475310437</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>Esse-Ti srl Società Unipersonale </Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via G. Capodaglio,9 </Indirizzo>
+        <CAP>62019</CAP>
+        <Comune>RECANATI</Comune>
+        <Provincia>MC</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>MC</Ufficio>
+        <NumeroREA>MC 155514</NumeroREA>
+        <CapitaleSociale>75000.00</CapitaleSociale>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>390717506066</Telefono>
+        <Email>info@esse-ti.it    </Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL </Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA XX SETTEMBRE N.30  </Indirizzo>
+        <CAP>20025</CAP>
+        <Comune>LEGNANO</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente><TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>02355260981</IdCodice></IdFiscaleIVA><CodiceFiscale>02355260981</CodiceFiscale><Anagrafica><Denominazione>ABLE TECH S.P.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-27</Data>
+        <Numero>202600691</Numero>
+        <ImportoTotaleDocumento>195.20</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>2026/SM-16</IdDocumento>
+        <Data>2026-02-24</Data>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>DT26001252</NumeroDDT>
+        <DataDDT>2026-02-27</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>INTERNALCODE</CodiceTipo>
+          <CodiceValore>5HL-640</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>HELPY COMPACT-Q E.L. B </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>Numero</UnitaMisura>
+        <PrezzoUnitario>320.00000000</PrezzoUnitario>
+        <ScontoMaggiorazione>
+          <Tipo>SC</Tipo>
+          <Importo>160.00000000</Importo>
+        </ScontoMaggiorazione>
+        <PrezzoTotale>160.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>160.00</ImponibileImporto>
+        <Imposta>35.20</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+        <ImportoPagamento>195.20</ImportoPagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<b:FatturaElettronica xmlns:b="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>12281740154</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>2HIT5R</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>0000000</CodiceDestinatario>
+      <ContattiTrasmittente>
+        <Email>fatturapa@documi.it</Email>
+      </ContattiTrasmittente>
+      <PECDestinatario>eninteritalia@legalmail.it</PECDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02184790133</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02184790133</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>RESTELLI RICAMBI SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA DEL LAVORO 5</Indirizzo>
+        <CAP>22100</CAP>
+        <Comune>COMO</Comune>
+        <Provincia>CO</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA CARLO FORLANINI, 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>12281740154</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>DocuMI s.r.l.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-01-02</Data>
+        <Numero>260002/1</Numero>
+        <ImportoTotaleDocumento>100.00</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>EX</CodiceTipo>
+          <CodiceValore>EA612</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>BATTERIA</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>Pezzi</UnitaMisura>
+        <PrezzoUnitario>81.9672</PrezzoUnitario>
+        <PrezzoTotale>81.97</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>81.97</ImponibileImporto>
+        <Imposta>18.03</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>IVA 22% D.L. 98 del 06/07/2011</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-01-02</DataScadenzaPagamento>
+        <ImportoPagamento>100.00</ImportoPagamento>
+        <CodicePagamento>Rimessa Diretta</CodicePagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</b:FatturaElettronica>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type='text/xsl' href='fatturapa_v1.2.xsl'?><p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+			<ProgressivoInvio>cldjjctpab</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+			
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>00453310351</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>00453310351</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ISTITUTO FORMAZIONE OPERATORI AZIENDALI</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA GIANNA GIGLIOLI VALLE</Indirizzo>
+				<NumeroCivico>11</NumeroCivico>
+				<CAP>42124</CAP>
+				<Comune>REGGIO NELL'EMILIA</Comune>
+				<Provincia>RE</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<Contatti>
+				<Telefono>0522/329111</Telefono>
+				<Fax>0522/284708</Fax>
+				<Email>amministrazioneclienti@ifoa.it</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA SRL</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE CARLO FORLANINI</Indirizzo>
+				<NumeroCivico>71</NumeroCivico>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-02-19</Data>
+				<Numero>312/206</Numero>
+				<ImportoTotaleDocumento>366.00</ImportoTotaleDocumento>
+				<Causale>FATTURA</Causale>
+				<Causale>FATTURA</Causale>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>10</NumeroLinea>
+				<Descrizione>CORRISPETTIVO RELATIVO ALL' ATTIVITA' DI SUPPORTO - FORMAZIONE ON THE JOB APPRENDISTA:
+Cataldo Leonardo - 01 ^ ANNUALITA' - PRESSO ENINTER ITALIA</Descrizione>
+				<Quantita>1.00000000</Quantita>
+				<UnitaMisura>N</UnitaMisura>
+				<PrezzoUnitario>300.00000000</PrezzoUnitario>
+				<PrezzoTotale>300.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>300.00</ImponibileImporto>
+				<Imposta>66.00</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP05</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-02-19</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>40</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+				<ImportoPagamento>366.00</ImportoPagamento>
+				<IBAN>IT14X0623012804000040385781</IBAN>
+				<ABI>06230</ABI>
+				<CAB>12804</CAB>
+				<BIC>CRPPIT2P145</BIC>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

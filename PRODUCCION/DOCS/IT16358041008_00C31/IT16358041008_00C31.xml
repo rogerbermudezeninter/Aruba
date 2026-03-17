@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><FatturaElettronica xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+<FatturaElettronicaHeader xmlns="">
+  <DatiTrasmissione>
+    <IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+    <ProgressivoInvio>00AM9</ProgressivoInvio>
+    <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+    <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+  </DatiTrasmissione>
+  <CedentePrestatore>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>16358041008</IdCodice>
+      </IdFiscaleIVA>
+      <Anagrafica>
+      <Denominazione>J.P.D. 2019 SRL</Denominazione>
+      </Anagrafica>
+      <RegimeFiscale>RF01</RegimeFiscale>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA GIORGIO RIBOTTA 11</Indirizzo>
+      <CAP>00100</CAP>
+      <Comune>ROMA</Comune>
+      <Provincia>RM</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+    <Contatti>
+      <Telefono>0533441566</Telefono>
+      <Email>fatturefornitori2@hcservizi.it</Email>
+    </Contatti>
+  </CedentePrestatore>
+  <CessionarioCommittente>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01880020126</IdCodice>
+      </IdFiscaleIVA>
+      <Anagrafica>
+        <Denominazione>ENINTER ITALIA SRL</Denominazione>
+      </Anagrafica>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA CARLO FORLANINI,71</Indirizzo>
+      <CAP>20024</CAP>
+      <Comune>GARBAGNATE MILANESE</Comune>
+      <Provincia>MI</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+  </CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody xmlns="">
+  <DatiGenerali>
+    <DatiGeneraliDocumento>
+      <TipoDocumento>TD01</TipoDocumento>
+      <Divisa>EUR</Divisa>
+      <Data>2026-02-10</Data>
+      <Numero>67/Y</Numero>
+      <ImportoTotaleDocumento>155.00</ImportoTotaleDocumento>
+      <Causale>Vendita</Causale>
+    </DatiGeneraliDocumento>
+  </DatiGenerali>
+  <DatiBeniServizi>
+    <DettaglioLinee>
+      <NumeroLinea>1</NumeroLinea>
+      <Descrizione>BTR PREMIUM L3 12V P08087F</Descrizione>
+      <Quantita>1.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <PrezzoUnitario>127.04918000</PrezzoUnitario>
+      <PrezzoTotale>127.04918000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>P08087F</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>2</NumeroLinea>
+      <Descrizione>Importo già incassato: 155.00</Descrizione>
+      <Quantita>0.00000000</Quantita>
+      <PrezzoUnitario>0.00000000</PrezzoUnitario>
+      <PrezzoTotale>0.00000000</PrezzoTotale>
+      <AliquotaIVA>0.00</AliquotaIVA>
+      <Natura>N2.2</Natura>
+    </DettaglioLinee>
+    <DatiRiepilogo>
+      <AliquotaIVA>0.00</AliquotaIVA>
+      <Natura>N2.2</Natura>
+      <ImponibileImporto>0.00</ImponibileImporto>
+      <Imposta>0.00</Imposta>
+      <EsigibilitaIVA>I</EsigibilitaIVA>
+    </DatiRiepilogo>
+    <DatiRiepilogo>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <ImponibileImporto>127.05</ImponibileImporto>
+      <Imposta>27.95</Imposta>
+      <EsigibilitaIVA>I</EsigibilitaIVA>
+      <RiferimentoNormativo>IVA 22%</RiferimentoNormativo>
+    </DatiRiepilogo>
+  </DatiBeniServizi>
+</FatturaElettronicaBody>
+</FatturaElettronica>

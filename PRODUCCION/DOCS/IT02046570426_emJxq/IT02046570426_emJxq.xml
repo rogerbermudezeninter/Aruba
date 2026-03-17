@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<FatturaElettronica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" versione="FPR12" xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader xmlns="">
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02046570426</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>D26 394</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02707980237</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02707980237</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>FERRAMENTA VERONA SRL</Denominazione>
+          <CodEORI>IT02707980237</CodEORI>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA TORRICELLI 15/B</Indirizzo>
+        <CAP>37135</CAP>
+        <Comune>VERONA</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>VR</Ufficio>
+        <NumeroREA>257157</NumeroREA>
+        <CapitaleSociale>116000.00</CapitaleSociale>
+        <SocioUnico>SM</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>045 502400</Telefono>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE CARLO FORLANINI, 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02046570426</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Namirial S.p.A</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody xmlns="">
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-27</Data>
+        <Numero>394</Numero>
+        <ImportoTotaleDocumento>423.72</ImportoTotaleDocumento>
+        <Causale>VENDITA</Causale>
+      </DatiGeneraliDocumento>
+      <DatiDDT>
+        <NumeroDDT>759</NumeroDDT>
+        <DataDDT>2026-02-02</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>1112</NumeroDDT>
+        <DataDDT>2026-02-12</DataDDT>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>1219</NumeroDDT>
+        <DataDDT>2026-02-17</DataDDT>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>1230</NumeroDDT>
+        <DataDDT>2026-02-17</DataDDT>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>1341</NumeroDDT>
+        <DataDDT>2026-02-20</DataDDT>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>COD. ARTICOLO</CodiceTipo>
+          <CodiceValore>30120113</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SCARPA BASSA CARBON S3 SCR NR.</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>90.07875000</PrezzoUnitario>
+        <PrezzoTotale>90.08000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>COD. ARTICOLO</CodiceTipo>
+          <CodiceValore>16000005</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CHIAVI LAVORATE</Descrizione>
+        <Quantita>10.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1.55800000</PrezzoUnitario>
+        <PrezzoTotale>15.58000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>COD. ARTICOLO</CodiceTipo>
+          <CodiceValore>31420555</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>5 MOLE 76X1,0X10 FLEXIRAPID SUPER</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>7.68000000</PrezzoUnitario>
+        <PrezzoTotale>7.68000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>COD. ARTICOLO</CodiceTipo>
+          <CodiceValore>30065115</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SEGA CIRCOLARE X LEGNO 115MM</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>2.95040000</PrezzoUnitario>
+        <PrezzoTotale>2.95000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>COD. ARTICOLO</CodiceTipo>
+          <CodiceValore>16000005</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CHIAVI LAVORATE</Descrizione>
+        <Quantita>9.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1.55800000</PrezzoUnitario>
+        <PrezzoTotale>14.02000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>COD. ARTICOLO</CodiceTipo>
+          <CodiceValore>30310025</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CONTENITORE PLASTICA UNION BOX D</Descrizione>
+        <Quantita>20.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>7.35000000</PrezzoUnitario>
+        <PrezzoTotale>147.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>COD. ARTICOLO</CodiceTipo>
+          <CodiceValore>30120911</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VASCHETTA TIPO F/1 L.175XP.129XH.91</Descrizione>
+        <Quantita>30.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>2.25000000</PrezzoUnitario>
+        <PrezzoTotale>67.50000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+        <Descrizione>Spese di incasso</Descrizione>
+        <PrezzoUnitario>2.50000000</PrezzoUnitario>
+        <PrezzoTotale>2.50000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>SPESE ACCE</TipoDato>
+          <RiferimentoTesto>SPESE INCASSO</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <Descrizione>Tipo di pagamento:</Descrizione>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00000000</PrezzoTotale>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N2.2</Natura>
+        <AltriDatiGestionali>
+          <TipoDato>TIPO PAGAM</TipoDato>
+          <RiferimentoTesto>RI.BA 60 GG DF FM</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>347.31</ImponibileImporto>
+        <Imposta>76.41</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>ALIQUOTA 22%</RiferimentoNormativo>
+      </DatiRiepilogo>
+      <DatiRiepilogo>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N2.2</Natura>
+        <ImponibileImporto>0.00</ImponibileImporto>
+        <Imposta>0.00</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>IVA 0</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+        <ImportoPagamento>423.72</ImportoPagamento>
+        <ABI>05034</ABI>
+        <CAB>20211</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</FatturaElettronica>

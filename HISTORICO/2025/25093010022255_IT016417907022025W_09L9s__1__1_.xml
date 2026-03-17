@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><ns3:FatturaElettronica xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" versione="FPR12">
+    <FatturaElettronicaHeader>
+        <DatiTrasmissione>
+            <IdTrasmittente>
+                <IdPaese>IT</IdPaese>
+                <IdCodice>01641790702</IdCodice>
+            </IdTrasmittente>
+            <ProgressivoInvio>00004ox8ff</ProgressivoInvio>
+            <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+            <CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+            <ContattiTrasmittente>
+                <Telefono>0874-60561</Telefono>
+            </ContattiTrasmittente>
+        </DatiTrasmissione>
+        <CedentePrestatore>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>13149230966</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>13149230966</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>VAILLANT SERVICE PLUS RUBERTI SRL</Denominazione>
+                </Anagrafica>
+                <RegimeFiscale>RF01</RegimeFiscale>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>Sede legale :  VIA BENIGNO CRESPI, 70</Indirizzo>
+                <CAP>20159</CAP>
+                <Comune>MILANO</Comune>
+                <Provincia>MI</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+            <IscrizioneREA>
+                <Ufficio>MI</Ufficio>
+                <NumeroREA>2705527</NumeroREA>
+                <StatoLiquidazione>LN</StatoLiquidazione>
+            </IscrizioneREA>
+        </CedentePrestatore>
+        <CessionarioCommittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>02187010232</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>02187010232</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>GP ELEVATORI S.R.L.</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>VIALE COMMERCIO, 18</Indirizzo>
+                <CAP>37064</CAP>
+                <Comune>POVEGLIANO VERONESE</Comune>
+                <Provincia>VR</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CessionarioCommittente>
+        <TerzoIntermediarioOSoggettoEmittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>01641790702</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>01641790702</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>TEAMSYSTEM SERVICE SRL</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+        </TerzoIntermediarioOSoggettoEmittente>
+        <SoggettoEmittente>TZ</SoggettoEmittente>
+    </FatturaElettronicaHeader>
+    <FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2025-09-24</Data>
+                <Numero>701</Numero>
+                <ImportoTotaleDocumento>90.00</ImportoTotaleDocumento>
+            </DatiGeneraliDocumento>
+        </DatiGenerali>
+        <DatiBeniServizi>
+            <DettaglioLinee>
+                <NumeroLinea>1</NumeroLinea>
+                <Descrizione>INTERVENTO ESEGUITO SU VS CALDAIA // MANUTENZIONE  ANALISI COMBUSTIONE 75,00  GUARNIZIONE  EU  15,00</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>90.00</PrezzoUnitario>
+                <PrezzoTotale>90.00</PrezzoTotale>
+                <AliquotaIVA>0.00</AliquotaIVA>
+                <Natura>N6.7</Natura>
+            </DettaglioLinee>
+            <DatiRiepilogo>
+                <AliquotaIVA>0.00</AliquotaIVA>
+                <Natura>N6.7</Natura>
+                <ImponibileImporto>90.00</ImponibileImporto>
+                <Imposta>0.00</Imposta>
+                <RiferimentoNormativo>Rev. charge art. 17/6/a-ter DPR 633/72</RiferimentoNormativo>
+            </DatiRiepilogo>
+        </DatiBeniServizi>
+        <DatiPagamento>
+            <CondizioniPagamento>TP02</CondizioniPagamento>
+            <DettaglioPagamento>
+                <ModalitaPagamento>MP05</ModalitaPagamento>
+                <DataScadenzaPagamento>2025-10-24</DataScadenzaPagamento>
+                <ImportoPagamento>90.00</ImportoPagamento>
+                <IBAN>IT95F0880759930000000869466</IBAN>
+            </DettaglioPagamento>
+        </DatiPagamento>
+    </FatturaElettronicaBody>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="id-67d4b130939d3a4708acd816da4456ec"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><dsig-xpath:XPath xmlns:dsig-xpath="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</dsig-xpath:XPath></ds:Transform><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>OXhtU3FBn9Iv6/Ym0nKlounY0LrHgEjmoRiLTvfRwnk=</ds:DigestValue></ds:Reference><ds:Reference URI="#keyinfo-id-67d4b130939d3a4708acd816da4456ec"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>3lflboheVyPUr/41V8JIHTBXJRDIuslTFPGXfPV46FM=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xades-id-67d4b130939d3a4708acd816da4456ec"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>7j7hETa4n89TDYtiJKs4HiP1q50ZSkJrbFPR2SKrwKU=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="value-id-67d4b130939d3a4708acd816da4456ec">nyC2hxPvqNGw9+9Efk/Fd3SWgV4lEHeWQuomyTJC4wKMFzb0zvCkma97k/UJAD3eFBMz89rDhCWMFWpRWtzTz1QpyVMO+SYg/Dkb7r1N3J+r64ZhdVXe6oT+5yl3qMZcWS94vfrjbcQK4qPaDIuZwLRIHNV0Ax7zFwBIizOP5VUi6JIzjrKMvOOhw/+hWeblz07HWHcX7fy5KoO/48ULPkC7PJdhkJgdrQk+NsEyyIH7ycJFKwTSm2jVgWlvD+a1LAVoLrmbpBAbxqXOYUjEyufPX4N6ExZiQygCdlEgmNX0+BGfG375W1hnL/7mwPkOCu1Omcwbk8W2eJm4J8Bkow==</ds:SignatureValue><ds:KeyInfo Id="keyinfo-id-67d4b130939d3a4708acd816da4456ec"><ds:X509Data><ds:X509Certificate>MIIIkDCCB3igAwIBAgIICxdy4KvP5IgwDQYJKoZIhvcNAQELBQAwfTELMAkGA1UEBhMCSVQxJDAiBgNVBAoMG05hbWlyaWFsIFMucC5BLi8wMjA0NjU3MDQyNjEgMB4GA1UECwwXQ2VydGlmaWNhdGlvbiBBdXRob3JpdHkxJjAkBgNVBAMMHU5hbWlyaWFsIENBIEZpcm1hIFF1YWxpZmljYXRhMB4XDTI1MDUyOTA5NDMwMFoXDTI4MDUyNzIyMDAwMFowgY8xCzAJBgNVBAYTAklUMRIwEAYDVQQEDAlESSBSSUVOWk8xEDAOBgNVBCoMB01JQ0hFTEUxHzAdBgNVBAUTFlRJTklULURSTk1ITDY2RTMwWjQwMVcxGjAYBgNVBAMMEURJIFJJRU5aTyBNSUNIRUxFMR0wGwYDVQQuExRBVURNMjAyNTA1MjkxNjg2NjQyNTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANwm8MFhChQOkuoFqT7piK85179+djWpH8/L60ul7IrgEfHA2DZA0Ikhf66BSvRizm+b/qd9WzMrPaM+j8ipBC0F4FnaE0MLWIbPphyjp5ih+DtEMZtfjnMQtToB69TIVasWtGBdKr9L8PEwS/3cGvVNJEHwIsyQOdNzI+SLPXVF/F1owX03dfaaQdr8REsIRAt+ScTopZOGjba5GBPsMJ9zsfcRVvJsVh7hT+jMI6fT6SMTul4Uk6J6jlYX4pQo/Un8T0m5WpmI2/OZ5aSljlZbXCK3Wd/9kYmwHXatVIIeBqgb+nD3HaQip3kme2JELakbxXlIyTDCbU4viSM0HfcCAwEAAaOCBP8wggT7MIGcBggrBgEFBQcBAQSBjzCBjDBRBggrBgEFBQcwAoZFaHR0cHM6Ly9kb2NzLm5hbWlyaWFsdHNwLmNvbS9kb2N1bWVudHMvTmFtaXJpYWxDQUZpcm1hUXVhbGlmaWNhdGEuY3J0MDcGCCsGAQUFBzABhitodHRwOi8vb2NzcC5uYW1pcmlhbHRzcC5jb20vb2NzcC9jZXJ0c3RhdHVzMB0GA1UdDgQWBBRIVk2H1V+IX2yZRHpI1UgWjYt8lTAfBgNVHSMEGDAWgBRj/e3mjGJHSM/qCUFzdhHiZGJ7EDCBzQYIKwYBBQUHAQMEgcAwgb0wCAYGBACORgEBMAsGBgQAjkYBAwIBFDAIBgYEAI5GAQQwEwYGBACORgEGMAkGBwQAjkYBBgEwgYQGBgQAjkYBBTB6MDsWNWh0dHBzOi8vZG9jcy5uYW1pcmlhbHRzcC5jb20vZG9jdW1lbnRzL1BEUy9QRFNfZW4ucGRmEwJlbjA7FjVodHRwczovL2RvY3MubmFtaXJpYWx0c3AuY29tL2RvY3VtZW50cy9QRFMvUERTX2l0LnBkZhMCaXQwggLwBgNVHSAEggLnMIIC4zCCATQGBCtMEAUwggEqMIIBJgYIKwYBBQUHAgIwggEYHoIBFABDAGUAcgB0AGkAZgBpAGMAYQB0AGUAIABpAHMAcwB1AGUAZAAgAHQAaAByAG8AdQBnAGgAIABTAGkAcwB0AGUAbQBhACAAUAB1AGIAYgBsAGkAYwBvACAAZABpACAASQBkAGUAbgB0AGkAdADgACAARABpAGcAaQB0AGEAbABlACAAKABTAFAASQBEACkAIABkAGkAZwBpAHQAYQBsACAAaQBkAGUAbgB0AGkAdAB5ACwAbgBvAHQAIAB1AHMAYQBiAGwAZQAgAHQAbwAgAHIAZQBxAHUAaQByAGUAIABvAHQAaABlAHIAIABTAFAASQBEACAAZABpAGcAaQB0AGEAbAAgAGkAZABlAG4AdABpAHQAeTAJBgcEAIvsQAECMAgGBgQAj3oBAjCCAZIGCysGAQQBgpprAQEDMIIBgTApBggrBgEFBQcCARYdaHR0cHM6Ly9kb2NzLm5hbWlyaWFsdHNwLmNvbS8wggFSBggrBgEFBQcCAjCCAUQeggFAAEkAbAAgAHAAcgBlAHMAZQBuAHQAZQAgAGMAZQByAHQAaQBmAGkAYwBhAHQAbwAgAOgAIAB2AGEAbABpAGQAbwAgAHMAbwBsAG8AIABwAGUAcgAgAGYAaQByAG0AZQAgAGEAcABwAG8AcwB0AGUAIABjAG8AbgAgAHAAcgBvAGMAZQBkAHUAcgBhACAAYQB1AHQAbwBtAGEAdABpAGMAYQAuAC8AVABoAGkAcwAgAGMAZQByAHQAaQBmAGkAYwBhAHQAZQAgAG0AYQB5ACAAbwBuAGwAeQAgAGIAZQAgAHUAcwBlAGQAIABmAG8AcgAgAHUAbgBhAHQAdABlAG4AZABlAGQALwBhAHUAdABvAG0AYQB0AGUAZAAgAGQAaQBnAGkAdABhAGwAIABzAGkAZwBuAGEAdAB1AHIAZQBzAC4wRgYDVR0fBD8wPTA7oDmgN4Y1aHR0cDovL2NybC5uYW1pcmlhbHRzcC5jb20vRmlybWFDZXJ0YVF1YWxpZmljYXRhMS5jcmwwDgYDVR0PAQH/BAQDAgZAMA0GCSqGSIb3DQEBCwUAA4IBAQC4+4LGF54dL5n0PAvtoou2OeY0XWd9S6GrLTMpf8SOkkObHbZZKm6h4nvR/ml1gyGsw8Q5E+uECqZGrWD5bXxuK0Y2mOeFonAMASnzu0huxJkqrFw2DxzcMuo4MB2v4IlvuMwDbVYbDNAnE2GB1DvKty96prJws2KzTjY2zanQp5s4EFHNqROy8ZNJNNOeCIwHr/XaPdgxVrHvkN7EJeSBlsGT1VwbK3QOp0Rme5v3eKbbtUl7NpJ05JPUCeNzC9hHSRAQoWtxk2dBPFg0dO/Q5tXMWR6CJZcbjaiHyBwgzygLGm/xaNaw2g2cx5w9mBopA+O5zAbi6JjfPoDrCQae</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#id-67d4b130939d3a4708acd816da4456ec"><xades:SignedProperties Id="xades-id-67d4b130939d3a4708acd816da4456ec"><xades:SignedSignatureProperties><xades:SigningTime>2025-09-30T08:47:36Z</xades:SigningTime><xades:SigningCertificateV2><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>fNYNZlCVU2qtRzfHqukckRq0Exoi6dLAvTj6dSNR0ZE=</ds:DigestValue></xades:CertDigest><xades:IssuerSerialV2>MIGOMIGBpH8wfTELMAkGA1UEBhMCSVQxJDAiBgNVBAoMG05hbWlyaWFsIFMucC5BLi8wMjA0NjU3MDQyNjEgMB4GA1UECwwXQ2VydGlmaWNhdGlvbiBBdXRob3JpdHkxJjAkBgNVBAMMHU5hbWlyaWFsIENBIEZpcm1hIFF1YWxpZmljYXRhAggLF3Lgq8/kiA==</xades:IssuerSerialV2></xades:Cert></xades:SigningCertificateV2></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#null"><xades:MimeType>application/octet-stream</xades:MimeType></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></ns3:FatturaElettronica>

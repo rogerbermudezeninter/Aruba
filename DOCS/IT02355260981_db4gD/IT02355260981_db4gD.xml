@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<FatturaElettronicaHeader>
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>02355260981</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>db4gD</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>KRRH6B9</CodiceDestinatario><ContattiTrasmittente><Telefono>0309650688</Telefono><Email>abletech@pec.it</Email></ContattiTrasmittente>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>07996330150</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>07996330150</CodiceFiscale>
+<Anagrafica>
+<Denominazione>DONATI S.p.A.</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>Via Vincenzo Bellini 34</Indirizzo>
+<CAP>20049</CAP>
+<Comune>SETTALA</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+<IscrizioneREA>
+<Ufficio>MI</Ufficio>
+<NumeroREA>1196829</NumeroREA>
+<CapitaleSociale>1451183.00</CapitaleSociale>
+<SocioUnico>SM</SocioUnico>
+<StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>01880020126</CodiceFiscale>
+<Anagrafica>
+<Denominazione>ENINTER ITALIA SRL </Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>Viale Carlo Forlanini 71 </Indirizzo>
+<CAP>20024</CAP>
+<Comune>GARBAGNATE MILANESE</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente><TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>02355260981</IdCodice></IdFiscaleIVA><CodiceFiscale>02355260981</CodiceFiscale><Anagrafica><Denominazione>ABLE TECH S.P.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento>
+<TipoDocumento>TD24</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2026-01-16</Data>
+<Numero>DS00126VI00405</Numero>
+<ImportoTotaleDocumento>217.93</ImportoTotaleDocumento>
+</DatiGeneraliDocumento>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+<IdDocumento>como via sirtori 2</IdDocumento>
+</DatiOrdineAcquisto>
+<DatiDDT>
+<NumeroDDT>DDT26DS00101086</NumeroDDT>
+<DataDDT>2026-01-13</DataDDT>
+<RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+</DatiDDT>
+<DatiDDT>
+<NumeroDDT>DDT26DS00101088</NumeroDDT>
+<DataDDT>2026-01-13</DataDDT>
+<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+</DatiDDT>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<CodiceArticolo>
+<CodiceTipo>ARTICOLO</CodiceTipo>
+<CodiceValore>RU03030</CodiceValore>
+</CodiceArticolo>
+<Descrizione>Cassetta portachiave a chiave irriproducibile </Descrizione>
+<Quantita>5.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>27.5315</PrezzoUnitario>
+<PrezzoTotale>137.66</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>2</NumeroLinea>
+<CodiceArticolo>
+<CodiceTipo>ARTICOLO</CodiceTipo>
+<CodiceValore>BD00173</CodiceValore>
+</CodiceArticolo>
+<Descrizione>OMARLIFT 8H3F0088 - Set guarnizioni pistone C97 Ø130 mm </Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>40.97</PrezzoUnitario>
+<PrezzoTotale>40.97</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>22.00</AliquotaIVA>
+<ImponibileImporto>178.63</ImponibileImporto>
+<Imposta>39.30</Imposta>
+<EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+<DatiPagamento>
+<CondizioniPagamento>TP02</CondizioniPagamento>
+<DettaglioPagamento>
+<ModalitaPagamento>MP12</ModalitaPagamento>
+<DataRiferimentoTerminiPagamento>2026-01-16</DataRiferimentoTerminiPagamento>
+<DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+<ImportoPagamento>217.93</ImportoPagamento>
+<IstitutoFinanziario>BANCO POPOLARE</IstitutoFinanziario>
+<IBAN>IT88A0503420211000000097092</IBAN>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

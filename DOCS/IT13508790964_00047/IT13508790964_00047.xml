@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>08245660017</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>6105851</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>13508790964</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>13508790964</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>BEG S.R.L.</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE LUIGI MAJNO 26</Indirizzo>
+				<CAP>20129</CAP>
+				<Comune>MILANO</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>MI</Ufficio>
+				<NumeroREA>MI-2727330</NumeroREA>
+				<CapitaleSociale>50000.00</CapitaleSociale>
+				<SocioUnico>SU</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA SRL</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA XX SETTEMBRE 30</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>LEGNANO</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD24</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-01-30</Data>
+				<Numero>20 V1</Numero>
+				<ImportoTotaleDocumento>425.78</ImportoTotaleDocumento>
+				<Causale>FATTURA</Causale>
+			</DatiGeneraliDocumento>
+			<DatiOrdineAcquisto>
+				<IdDocumento>38</IdDocumento>
+				<Data>2026-01-29</Data>
+			</DatiOrdineAcquisto>
+			<DatiOrdineAcquisto>
+				<RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+				<IdDocumento>38</IdDocumento>
+				<Data>2026-01-29</Data>
+			</DatiOrdineAcquisto>
+			<DatiDDT>
+				<NumeroDDT>125</NumeroDDT>
+				<DataDDT>2026-01-29</DataDDT>
+				<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+			</DatiDDT>
+			<DatiTrasporto>
+				<CausaleTrasporto>CONTO VENDITA</CausaleTrasporto>
+				<Descrizione>Scatola cartone</Descrizione>
+				<DataInizioTrasporto>2026-01-29</DataInizioTrasporto>
+				<IndirizzoResa>
+					<Indirizzo>VIA PERGOLESI 76</Indirizzo>
+					<CAP>41121</CAP>
+					<Comune>MODENA</Comune>
+					<Provincia>MO</Provincia>
+					<Nazione>IT</Nazione>
+				</IndirizzoResa>
+			</DatiTrasporto>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<Descrizione>DDT n. 125 del 29/01/26</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<Descrizione>Vs. Riferimento:  2026/SM-7 Ns. Riferimento: R0085 - H1807</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>3</NumeroLinea>
+				<Descrizione>SCHEDA MICRELB-0D</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>330.00</PrezzoUnitario>
+				<PrezzoTotale>330.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>4</NumeroLinea>
+				<TipoCessionePrestazione>AC</TipoCessionePrestazione>
+				<Descrizione>Spese Trasporto</Descrizione>
+				<PrezzoUnitario>15.00</PrezzoUnitario>
+				<PrezzoTotale>15.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>5</NumeroLinea>
+				<TipoCessionePrestazione>AC</TipoCessionePrestazione>
+				<Descrizione>Spese Imballo</Descrizione>
+				<PrezzoUnitario>4.00</PrezzoUnitario>
+				<PrezzoTotale>4.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>349.00</ImponibileImporto>
+				<Imposta>76.78</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+				<RiferimentoNormativo>22% - GENERICO</RiferimentoNormativo>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-01-30</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>90</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+				<ImportoPagamento>425.78</ImportoPagamento>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>
+

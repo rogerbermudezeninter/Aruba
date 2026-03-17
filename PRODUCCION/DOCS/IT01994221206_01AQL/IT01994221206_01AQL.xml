@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#"  xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<FatturaElettronicaHeader>
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>01994221206</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>01AQL</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>0000000</CodiceDestinatario>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01994221206</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>01994221206</CodiceFiscale>
+<Anagrafica>
+<Denominazione>Alberto Sassi S.p.A.</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>Via Guido Rossa, 1</Indirizzo>
+<CAP>40053</CAP>
+<Comune>CRESPELLANO - VALSAMOGGIA</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+<StabileOrganizzazione>
+<Indirizzo>Via Guido Rossa 1</Indirizzo>
+<CAP>40053</CAP>
+<Comune>Loc. Crespellano Valsamoggia</Comune>
+<Nazione>IT</Nazione>
+</StabileOrganizzazione>
+<IscrizioneREA>
+<Ufficio>BO</Ufficio>
+<NumeroREA>405277</NumeroREA>
+<CapitaleSociale>2600000.00</CapitaleSociale>
+<SocioUnico>SM</SocioUnico>
+<StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>01880020126</CodiceFiscale>
+<Anagrafica>
+<Denominazione>ENINTER ITALIA S.R.L. </Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>Viale Carlo Forlanini, 71 </Indirizzo>
+<CAP>20024</CAP>
+<Comune>GARBAGNATE MILANESE</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento>
+<TipoDocumento>TD01</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2026-02-10</Data>
+<Numero>SAS26VE-000839</Numero>
+</DatiGeneraliDocumento>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+<IdDocumento>06/26</IdDocumento>
+<CodiceCommessaConvenzione>004879/71 </CodiceCommessaConvenzione>
+</DatiOrdineAcquisto>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+<IdDocumento>06/26</IdDocumento>
+</DatiOrdineAcquisto>
+<DatiFattureCollegate>
+<IdDocumento>SAS26FAN000051</IdDocumento>
+<Data>2026-01-27</Data>
+</DatiFattureCollegate>
+<DatiDDT>
+<NumeroDDT>BOL2026000990</NumeroDDT>
+<DataDDT>2026-02-10</DataDDT>
+<RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+</DatiDDT>
+<DatiDDT>
+<NumeroDDT>BOL2026000990</NumeroDDT>
+<DataDDT>2026-02-10</DataDDT>
+<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+</DatiDDT>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<Descrizione>FRENO 30F0/4 COLL.SERIE  99-124V (ES) </Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>1244.60</PrezzoUnitario>
+<PrezzoTotale>1244.60</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>2</NumeroLinea>
+<Descrizione>ESTRATT.CAN.SCAN.30F0/1/2/3 </Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>15.88</PrezzoUnitario>
+<PrezzoTotale>15.88</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>3</NumeroLinea>
+<Descrizione>Spese Trasporto </Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>20.00</PrezzoUnitario>
+<PrezzoTotale>20.00</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>4</NumeroLinea>
+<Descrizione>Anticipo beni </Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>-1280.48</PrezzoUnitario>
+<PrezzoTotale>-1280.48</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>22.00</AliquotaIVA>
+<ImponibileImporto>0.00</ImponibileImporto>
+<Imposta>0.00</Imposta>
+<EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+<DatiPagamento>
+<CondizioniPagamento>TP03</CondizioniPagamento>
+<DettaglioPagamento>
+<ModalitaPagamento>MP05</ModalitaPagamento>
+<DataRiferimentoTerminiPagamento>2026-02-10</DataRiferimentoTerminiPagamento>
+<DataScadenzaPagamento>2026-02-10</DataScadenzaPagamento>
+<ImportoPagamento>0.00</ImportoPagamento>
+<IBAN>IT48Y0200805364000002753124</IBAN>
+<BIC>UNCRITMMORR</BIC>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

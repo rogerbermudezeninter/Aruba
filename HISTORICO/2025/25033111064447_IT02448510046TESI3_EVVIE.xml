@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><P:FatturaElettronica xmlns:P="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02448510046</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>EVVIE</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>04911190488</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>00879960524</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ARVAL SERVICE LEASE ITALIA SPA</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Sette Regole, 21</Indirizzo>
+        <CAP>50018</CAP>
+        <Comune>SCANDICCI</Comune>
+        <Provincia>FI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>FI</Ufficio>
+        <NumeroREA>469866</NumeroREA>
+        <CapitaleSociale>158000000.00</CapitaleSociale>
+        <SocioUnico>SU</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02187010232</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02187010232</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>GP ELEVATORI S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE DEL COMMERCIO, 18</Indirizzo>
+        <CAP>37064</CAP>
+        <Comune>POVEGLIANO VERONESE</Comune>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-03-12</Data>
+        <Numero>FC0011547810</Numero>
+        <ImportoTotaleDocumento>524.59</ImportoTotaleDocumento>
+        <Causale>Codice Cliente_G87339 / Centro Fatturazione_H11341</Causale>
+      </DatiGeneraliDocumento>
+      <DatiContratto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>1864714</IdDocumento>
+        <Data>2022-12-07</Data>
+      </DatiContratto>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>GL458ZR Canone di Locazione</Descrizione>
+        <DataInizioPeriodo>2025-04-01</DataInizioPeriodo>
+        <DataFinePeriodo>2025-04-30</DataFinePeriodo>
+        <PrezzoUnitario>254.15</PrezzoUnitario>
+        <PrezzoTotale>254.15</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>RIF CLI 2</TipoDato>
+          <RiferimentoTesto>MARCO CARLETTINI</RiferimentoTesto>
+        </AltriDatiGestionali>
+        <AltriDatiGestionali>
+          <TipoDato>TARGA</TipoDato>
+          <RiferimentoTesto>GL458ZR KIA Sportage / 2021 / 5P / SUV</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>GL458ZR Canone Servizi</Descrizione>
+        <DataInizioPeriodo>2025-04-01</DataInizioPeriodo>
+        <DataFinePeriodo>2025-04-30</DataFinePeriodo>
+        <PrezzoUnitario>175.84</PrezzoUnitario>
+        <PrezzoTotale>175.84</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>RIF CLI 2</TipoDato>
+          <RiferimentoTesto>MARCO CARLETTINI</RiferimentoTesto>
+        </AltriDatiGestionali>
+        <AltriDatiGestionali>
+          <TipoDato>TARGA</TipoDato>
+          <RiferimentoTesto>GL458ZR KIA Sportage / 2021 / 5P / SUV</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>429.99</ImponibileImporto>
+        <Imposta>94.60</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo> .</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP20</ModalitaPagamento>
+        <DataScadenzaPagamento>2025-04-01</DataScadenzaPagamento>
+        <ImportoPagamento>524.59</ImportoPagamento>
+        <IstitutoFinanziario>d</IstitutoFinanziario>
+        <IBAN>IT19S0200859670000040002399</IBAN>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+<ds:Signature Id="S-f38e0af0-8f44-49e7-9776-a476456ebebe">
+<ds:SignedInfo>
+<ds:CanonicalizationMethod Algorithm="http://www.w3.org/2006/12/xml-c14n11"/>
+<ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+<ds:Reference Id="R-8f4c7e67-7897-4488-918d-8be9cdae047d" URI="">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2">
+<dsig-xpath:XPath xmlns:dsig-xpath="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</dsig-xpath:XPath>
+</ds:Transform>
+<ds:Transform Algorithm="http://www.w3.org/2006/12/xml-c14n11"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>hdLdlHDlRnzAKHkmYl3vOjHQToFCiLRtTR71bFQPI3U=</ds:DigestValue>
+</ds:Reference>
+<ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SP-01bb4007-03b0-4d16-b0b9-6a2825451ac8">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2006/12/xml-c14n11"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>IFdt7Tj971ey9v1Kk06GudTkbb0ML2B9prUFGDnMl9U=</ds:DigestValue>
+</ds:Reference>
+</ds:SignedInfo>
+<ds:SignatureValue>
+Rogl6V6JNfXxCLN2qFPDlmQq1c2mhiRHHZYpg7C9oAs70Icu9igCGFDWxzZQ+67UAz/BEZ+uG1Jx
+llnP/g7W3U1KcaWTB3Ed8Q7Ns+pULTB/8z9CnOvXFQEvDqWYVE5z3sXDSfFFLL1WDfc16cDAV/yA
+hTa5WvSns5RLH710MYFkjyn/BoQ6M6KnEcx4HJkDMy/LYWNcjHU/gWtlBsAHKaTUOMy99o1bFojR
+N0105uWWAW0XwbDLtqMF3gF0H6H+UFK1E2rqKOpSw9sfJTzoFexZJo1PSgcPpW39Jn6oAtBDgKj9
+pFlOdTbdShkUb/4l13qjHFv5MfYZUoOHIl/uiw==
+</ds:SignatureValue>
+<ds:KeyInfo>
+<ds:X509Data>
+<ds:X509Certificate>
+MIIHWjCCBkKgAwIBAgIIV8dz/8j6wnswDQYJKoZIhvcNAQELBQAwfTELMAkGA1UEBhMCSVQxJDAi
+BgNVBAoMG05hbWlyaWFsIFMucC5BLi8wMjA0NjU3MDQyNjEgMB4GA1UECwwXQ2VydGlmaWNhdGlv
+biBBdXRob3JpdHkxJjAkBgNVBAMMHU5hbWlyaWFsIENBIEZpcm1hIFF1YWxpZmljYXRhMB4XDTIz
+MDExMjE1MDcwMFoXDTI2MDExMDIzMDAwMFowgZExCzAJBgNVBAYTAklUMREwDwYDVQQEDAhDSUND
+VUxMSTESMBAGA1UEKgwJRlJBTkNFU0NPMR8wHQYDVQQFExZUSU5JVC1DQ0NGTkM3OUgyOEU3ODNK
+MRswGQYDVQQDDBJDSUNDVUxMSSBGUkFOQ0VTQ08xHTAbBgNVBC4TFEFVQ0YyMDIzMDExMjE3MDU2
+Nzc4MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1LDP7BI/gq7brMtgkt5J5ZkOuUw4
+5ICTW1H4hkAQ57pFWuYCSg+etxvFRdXCVyIoeSeN+fDAiPYkwnO6u6QtLcm9jwA50DuiPtgi0tWp
+EuaFDSvimvL59fctxvq84MRNwciO+0t+qceGBxMBHBeXjQrfbiOhzqnOikG1JAt5qXIiGi3Otr3Q
+zLFuXa5NuFEOYSkl+mAKPqWRbK7c/6pX9rP2C69w7ddTLq8/eTmXLz2cyHKA8GGoMuHu1aS5UQtQ
+QWD1Y4eE691OuMu63l31F9mST877nNlqeaO8yuAc13vN/n5fKdNQXQQhZzCFsFdywLKBJs3Un2Mw
+zihmgMmAjwIDAQABo4IDxzCCA8MwgZwGCCsGAQUFBwEBBIGPMIGMMFEGCCsGAQUFBzAChkVodHRw
+czovL2RvY3MubmFtaXJpYWx0c3AuY29tL2RvY3VtZW50cy9OYW1pcmlhbENBRmlybWFRdWFsaWZp
+Y2F0YS5jcnQwNwYIKwYBBQUHMAGGK2h0dHA6Ly9vY3NwLm5hbWlyaWFsdHNwLmNvbS9vY3NwL2Nl
+cnRzdGF0dXMwHQYDVR0OBBYEFKppENBf74HnSbdGpqFMI9zOPGj4MB8GA1UdIwQYMBaAFGP97eaM
+YkdIz+oJQXN2EeJkYnsQMIHNBggrBgEFBQcBAwSBwDCBvTAIBgYEAI5GAQEwCwYGBACORgEDAgEU
+MAgGBgQAjkYBBDATBgYEAI5GAQYwCQYHBACORgEGATCBhAYGBACORgEFMHowOxY1aHR0cHM6Ly9k
+b2NzLm5hbWlyaWFsdHNwLmNvbS9kb2N1bWVudHMvUERTL1BEU19lbi5wZGYTAmVuMDsWNWh0dHBz
+Oi8vZG9jcy5uYW1pcmlhbHRzcC5jb20vZG9jdW1lbnRzL1BEUy9QRFNfaXQucGRmEwJpdDCCAbgG
+A1UdIASCAa8wggGrMAkGBwQAi+xAAQIwCAYGBACPegECMIIBkgYLKwYBBAGCmmsBAQMwggGBMCkG
+CCsGAQUFBwIBFh1odHRwczovL2RvY3MubmFtaXJpYWx0c3AuY29tLzCCAVIGCCsGAQUFBwICMIIB
+RB6CAUAASQBsACAAcAByAGUAcwBlAG4AdABlACAAYwBlAHIAdABpAGYAaQBjAGEAdABvACAA6AAg
+AHYAYQBsAGkAZABvACAAcwBvAGwAbwAgAHAAZQByACAAZgBpAHIAbQBlACAAYQBwAHAAbwBzAHQA
+ZQAgAGMAbwBuACAAcAByAG8AYwBlAGQAdQByAGEAIABhAHUAdABvAG0AYQB0AGkAYwBhAC4ALwBU
+AGgAaQBzACAAYwBlAHIAdABpAGYAaQBjAGEAdABlACAAbQBhAHkAIABvAG4AbAB5ACAAYgBlACAA
+dQBzAGUAZAAgAGYAbwByACAAdQBuAGEAdAB0AGUAbgBkAGUAZAAvAGEAdQB0AG8AbQBhAHQAZQBk
+ACAAZABpAGcAaQB0AGEAbAAgAHMAaQBnAG4AYQB0AHUAcgBlAHMALjBGBgNVHR8EPzA9MDugOaA3
+hjVodHRwOi8vY3JsLm5hbWlyaWFsdHNwLmNvbS9GaXJtYUNlcnRhUXVhbGlmaWNhdGExLmNybDAO
+BgNVHQ8BAf8EBAMCBkAwDQYJKoZIhvcNAQELBQADggEBAJb3Ry+ueOu9Dn5HAYg8dhROgAL/jB6M
+xmdp02cB+XJpUe8HFQTDTGrVeqvNF9582GDbbuqG84RoUcGXzXiwL7AMLR0QVz/68smF7OZtkG5B
+m9UVBsuxHexOg/Dqa33gDGdYn0+9dElHqN3njiS2PSEbm9qeS3UtftuwitQgl8Rc2RMcA6BRn3Rt
+kQDItuwge+xV4RqWeGIbFGjbO6IWmz8hPAeUAbli38WG+i29XhQoKh9RZNGtz/4fdL2CWpTzUWoB
+VXnv+8k680PHcnHYX3xpVR8u2iFoqiaRpxefA1TGXlcsrLAdN49+bfvMFZSfLHIXhyKpTv2AqlMb
+6f99gbI=
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<ds:Object>
+<xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#S-f38e0af0-8f44-49e7-9776-a476456ebebe">
+<xades:SignedProperties Id="SP-01bb4007-03b0-4d16-b0b9-6a2825451ac8">
+<xades:SignedSignatureProperties>
+<xades:SigningTime>2025-03-18T18:56:22Z</xades:SigningTime>
+<xades:SigningCertificate>
+<xades:Cert>
+<xades:CertDigest>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>I0QYVqk++WCHkpD4Y8DiOK7fKTsgAtxjF+L76Cs2qXY=</ds:DigestValue>
+</xades:CertDigest>
+<xades:IssuerSerial>
+<ds:X509IssuerName>CN=Namirial CA Firma Qualificata,OU=Certification Authority,O=Namirial S.p.A./02046570426,C=IT</ds:X509IssuerName>
+<ds:X509SerialNumber>6325151744090882683</ds:X509SerialNumber>
+</xades:IssuerSerial>
+</xades:Cert>
+</xades:SigningCertificate>
+</xades:SignedSignatureProperties>
+<xades:SignedDataObjectProperties>
+<xades:DataObjectFormat ObjectReference="#R-8f4c7e67-7897-4488-918d-8be9cdae047d">
+<xades:MimeType>application/xml</xades:MimeType>
+</xades:DataObjectFormat>
+</xades:SignedDataObjectProperties>
+</xades:SignedProperties>
+</xades:QualifyingProperties>
+</ds:Object>
+</ds:Signature></P:FatturaElettronica>

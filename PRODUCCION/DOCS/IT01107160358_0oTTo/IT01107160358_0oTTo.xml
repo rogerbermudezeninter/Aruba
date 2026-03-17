@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?><ns3:FatturaElettronica xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" versione="FPR12">
+    <FatturaElettronicaHeader>
+        <DatiTrasmissione>
+            <IdTrasmittente>
+                <IdPaese>IT</IdPaese>
+                <IdCodice>01107160358</IdCodice>
+            </IdTrasmittente>
+            <ProgressivoInvio>0oTTo</ProgressivoInvio>
+            <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+            <CodiceDestinatario>0000000</CodiceDestinatario>
+            <ContattiTrasmittente>
+                <Email>fatturapa@metodo.net</Email>
+            </ContattiTrasmittente>
+            <PECDestinatario>eninteritalia@legalmail.it</PECDestinatario>
+        </DatiTrasmissione>
+        <CedentePrestatore>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>02036780365</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>02036780365</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>GRAND FLAMBE' DI FERRARI ALFONSO E C. SAS</Denominazione>
+                </Anagrafica>
+                <RegimeFiscale>RF01</RegimeFiscale>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>VIA EMILIA OVEST N. 765/1</Indirizzo>
+                <CAP>41123</CAP>
+                <Comune>MODENA</Comune>
+                <Provincia>MO</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CedentePrestatore>
+        <CessionarioCommittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>01880020126</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>01880020126</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>VLE CARLO FORLANINI  71</Indirizzo>
+                <CAP>20024</CAP>
+                <Comune>GARBAGNATE MILANESE</Comune>
+                <Provincia>MI</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CessionarioCommittente>
+    </FatturaElettronicaHeader>
+    <FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2026-03-05</Data>
+                <Numero>662</Numero>
+                <ImportoTotaleDocumento>72.00</ImportoTotaleDocumento>
+            </DatiGeneraliDocumento>
+        </DatiGenerali>
+        <DatiBeniServizi>
+            <DettaglioLinee>
+                <NumeroLinea>1</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>Codice Interno</CodiceTipo>
+                    <CodiceValore>10014</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>Coperto</Descrizione>
+                <Quantita>5.000</Quantita>
+                <UnitaMisura>pezzo</UnitaMisura>
+                <PrezzoUnitario>1.3636</PrezzoUnitario>
+                <PrezzoTotale>6.8180</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>2</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>Codice Interno</CodiceTipo>
+                    <CodiceValore>10016</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>Acqua</Descrizione>
+                <Quantita>2.000</Quantita>
+                <UnitaMisura>pezzo</UnitaMisura>
+                <PrezzoUnitario>2.7273</PrezzoUnitario>
+                <PrezzoTotale>5.4546</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>3</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>Codice Interno</CodiceTipo>
+                    <CodiceValore>10010</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>Primo</Descrizione>
+                <Quantita>3.000</Quantita>
+                <UnitaMisura>pezzo</UnitaMisura>
+                <PrezzoUnitario>6.3636</PrezzoUnitario>
+                <PrezzoTotale>19.0908</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>4</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>Codice Interno</CodiceTipo>
+                    <CodiceValore>10011</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>Secondo</Descrizione>
+                <Quantita>2.000</Quantita>
+                <UnitaMisura>pezzo</UnitaMisura>
+                <PrezzoUnitario>8.1818</PrezzoUnitario>
+                <PrezzoTotale>16.3636</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>5</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>Codice Interno</CodiceTipo>
+                    <CodiceValore>10013</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>Dolce</Descrizione>
+                <Quantita>3.000</Quantita>
+                <UnitaMisura>pezzo</UnitaMisura>
+                <PrezzoUnitario>4.5455</PrezzoUnitario>
+                <PrezzoTotale>13.6365</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>6</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>Codice Interno</CodiceTipo>
+                    <CodiceValore>10006</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>Caffè Tavolo</Descrizione>
+                <Quantita>3.000</Quantita>
+                <UnitaMisura>pezzo</UnitaMisura>
+                <PrezzoUnitario>1.3636</PrezzoUnitario>
+                <PrezzoTotale>4.0908</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>7</NumeroLinea>
+                <Descrizione>Iban Carisma IT96Z0200812931000002945409</Descrizione>
+                <PrezzoUnitario>0.00</PrezzoUnitario>
+                <PrezzoTotale>0.00</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DatiRiepilogo>
+                <AliquotaIVA>10.00</AliquotaIVA>
+                <ImponibileImporto>65.45</ImponibileImporto>
+                <Imposta>6.55</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+            </DatiRiepilogo>
+        </DatiBeniServizi>
+    </FatturaElettronicaBody>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="S-af10ffd4-8d19-4810-b590-56596938fd3f">
+<ds:SignedInfo>
+<ds:CanonicalizationMethod Algorithm="http://www.w3.org/2006/12/xml-c14n11"/>
+<ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+<ds:Reference Id="R-494c71e7-a29f-4d1a-a8de-f5406e8f71d3" URI="">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2">
+<dsig-xpath:XPath xmlns:dsig-xpath="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</dsig-xpath:XPath>
+</ds:Transform>
+<ds:Transform Algorithm="http://www.w3.org/2006/12/xml-c14n11"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>eFmKxk6t21PMkYL9EKwokzEApw2ogstnOLkeclwEtVw=</ds:DigestValue>
+</ds:Reference>
+<ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SP-d03ba6bb-691d-4ea2-a9b5-2eb8766db8a4">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2006/12/xml-c14n11"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>QbpZcNkxtIcJTYjhub4mi4sSsQQGnEIFpWC1Vpy/GMg=</ds:DigestValue>
+</ds:Reference>
+</ds:SignedInfo>
+<ds:SignatureValue>
+GIyivnQatMc23vV6Ep3hLfeMh2uB6NkGRUKFnbOHiWnDqyvvSt6JgYvX/MjPtND9EbQxZlWP5rQE
+UUNg4HySoZ9MHccbol2l1qLXSyzdc3fUvcT22auoWFhZ+GhnMrp5dn2ATy2UcnmT4ABzhHBxXq0f
+ugHleeyGqQZFL9kpk4UudOt5bCD5W1I1dQwjkiSq9v0MySXCQdqre19TUrfKJS9fg3HlogOEhf9S
+rI9E0y0eLzgjjqyH2T3yYiPSicxL0pL9wIuGGy96ZQ3tEFGS+fEdhszeC5ixTHzLkiki33lgHr06
+p6cGVE6EXbzy8i8dFenPmafN9E2/ltErRi3GV7dSbDJhEZVuU0a43yjaFKVVyU894ZOj74UJQ4Ew
+vG3dinSPs2D/C4SrvxJPd2q3OBw/ZcJyhFpRqVIrCh+xo4g7mUFZcv3LEci24F7jbEyNjJHQ8GWz
+wB3ooogXSAMmllK9cxTWfR5T326tdtFuGSxbOni8fm488Lp2M4BRubnL
+</ds:SignatureValue>
+<ds:KeyInfo>
+<ds:X509Data>
+<ds:X509Certificate>
+MIIIyDCCBrCgAwIBAgIIVjbKt+YrNTEwDQYJKoZIhvcNAQELBQAwgYcxITAfBgNVBAMMGE5hbWly
+aWFsIEVVIFF1YWxpZmllZCBDQTEfMB0GA1UECwwWVHJ1c3QgU2VydmljZSBQcm92aWRlcjEYMBYG
+A1UECgwPTmFtaXJpYWwgUy5wLkEuMRowGAYDVQRhDBFWQVRJVC0wMjA0NjU3MDQyNjELMAkGA1UE
+BhMCSVQwHhcNMjYwMjE3MTYyODAwWhcNMjkwMjI1MjMwMDAwWjCBmzELMAkGA1UEBhMCSVQxEDAO
+BgNVBAQMB0ZFUlJBUkkxGDAWBgNVBCoMD0FMRk9OU08gTUFTU0lNTzEfMB0GA1UEBRMWVElOSVQt
+RlJSTE5TNTlSMTRENzgzRzEgMB4GA1UEAwwXRkVSUkFSSSBBTEZPTlNPIE1BU1NJTU8xHTAbBgNV
+BC4TFEFVRkEyMDI2MDIxNzU5Njk2MjYyMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA
+pT9L4mKLiF69mld4kX3VEd2BYlVM7seYw2gIi5jFaHWhaQbu6HWn0aSOvUNY4VhJ7c1i7imb9wJt
+ruG9YvhEK8BHcdgD3jV5YoZlwayytkTVwho94SbX2a3DGIFk06IRycIQ4gfxXwVaIppl9cXrOjVp
+UopJ+vQSWJcoUXGBdugqCzIX7VDKqBG9+BkP0rqy+J1AxGOgHOGGOtzSqVWnpu4/ZslPn/5FVY4/
+7nSNOwSU3JDvLbxL03XptfL4xPoD1R8Pod4H0fHxPU/LEr/I/pJewBbgjx8BH2YRdKWarbHUBDT4
+RADklJliVh6nd4IZdr5oj6bYfaewfYLn4ZaTU+m0s3SJ+Um8U3T/oYHY/GAd+mYD2bns/WyAOxzF
+hXJ2sDI61Vl75OLf9TU3Y4ZlF1nYIAEvMlGRdRkIsklvr3gtPiVEIeMgwrTKfLq6/UGp2kSAWuTK
+7LCP8EQuYPUFQTHtOVri8YC1fkTJW4y50xXbS9pRsaxXx2f26UTF/31ZAgMBAAGjggOgMIIDnDCB
+hwYIKwYBBQUHAQEEezB5MD4GCCsGAQUFBzAChjJodHRwczovL2RvY3MubmFtaXJpYWx0c3AuY29t
+L2RvY3VtZW50cy9OYW1DQTRLLmNydDA3BggrBgEFBQcwAYYraHR0cDovL29jc3AubmFtaXJpYWx0
+c3AuY29tL29jc3AvY2VydHN0YXR1czAdBgNVHQ4EFgQUo8cLKVOhu65CZFI+ozw4w+PpnVEwHwYD
+VR0jBBgwFoAUY7jNuElS5ecJe1eM+3pBDkGqeFkwgc0GCCsGAQUFBwEDBIHAMIG9MAgGBgQAjkYB
+ATALBgYEAI5GAQMCARQwCAYGBACORgEEMBMGBgQAjkYBBjAJBgcEAI5GAQYBMIGEBgYEAI5GAQUw
+ejA7FjVodHRwczovL2RvY3MubmFtaXJpYWx0c3AuY29tL2RvY3VtZW50cy9QRFMvUERTX2VuLnBk
+ZhMCZW4wOxY1aHR0cHM6Ly9kb2NzLm5hbWlyaWFsdHNwLmNvbS9kb2N1bWVudHMvUERTL1BEU19p
+dC5wZGYTAml0MIIBuAYDVR0gBIIBrzCCAaswCQYHBACL7EABAjAIBgYEAI96AQIwggGSBgsrBgEE
+AYKaawEBAzCCAYEwKQYIKwYBBQUHAgEWHWh0dHBzOi8vZG9jcy5uYW1pcmlhbHRzcC5jb20vMIIB
+UgYIKwYBBQUHAgIwggFEHoIBQABJAGwAIABwAHIAZQBzAGUAbgB0AGUAIABjAGUAcgB0AGkAZgBp
+AGMAYQB0AG8AIADoACAAdgBhAGwAaQBkAG8AIABzAG8AbABvACAAcABlAHIAIABmAGkAcgBtAGUA
+IABhAHAAcABvAHMAdABlACAAYwBvAG4AIABwAHIAbwBjAGUAZAB1AHIAYQAgAGEAdQB0AG8AbQBh
+AHQAaQBjAGEALgAvAFQAaABpAHMAIABjAGUAcgB0AGkAZgBpAGMAYQB0AGUAIABtAGEAeQAgAG8A
+bgBsAHkAIABiAGUAIAB1AHMAZQBkACAAZgBvAHIAIAB1AG4AYQB0AHQAZQBuAGQAZQBkAC8AYQB1
+AHQAbwBtAGEAdABlAGQAIABkAGkAZwBpAHQAYQBsACAAcwBpAGcAbgBhAHQAdQByAGUAcwAuMDQG
+A1UdHwQtMCswKaAnoCWGI2h0dHA6Ly9jcmwubmFtaXJpYWx0c3AuY29tL0NBNEsuY3JsMA4GA1Ud
+DwEB/wQEAwIGQDANBgkqhkiG9w0BAQsFAAOCAgEAd+SqpipwBHHgM8nncfczGjXpYXPbuUa9OLMX
+N6igSZuL3lJIGN73qCb0++hnzOPg3cwccXMbR5BrMWCLhkVFka6CoOPTP1o9WB/mhYWPBCX1INzq
+0LCAV/DfKCPuibc3VOaN98JWD5B200BjKW3zkFv6XEm+WgDFzkuEMrkO8vLkkg6LS69v8RhrKPRA
+SfjFPsWT5wDgUDlzdML5NUgE1/HRoVOWQHAdImQ8zip1OueQVy2psq9MmVf7vq4yqQQks6dZ46BB
+kBvREYWnttlplHVdMfbbZXYeWQF00GEcCkzt6q50E/Kl8Uuw9XOsx4fg8dS0m3CVrhuOW/koCzIt
+h+KY+oYM3bSv/vO3NIQ1xgvh46JRgUxqsnLyrKx8MA5DK51zkXrPPqgaOfG7tb5NmmotOINvLhnH
+UGQXiy5zWZLVpcYAF8SseSmeDF1pyh+Yl3IK4GgX+BZp4oL8ye0KeAOTiZIJtAsjyvDvl09TgmQA
+aoWczZ5iF923F97dncx+/u/NMkvFquKYpGBV64pFdj9JVW40+BVfhlAB2PZlJw3G7pX0y87wplaY
+eLmPQZ9MpgWR0qeRRXlmFE2TXJYJqe5OpfmSKJ9VQDrmWdq/MONzyzejdkuJBSDq9FH8W8DsJ8J9
+pqfZyxLjJT4QlkxPu1abb/qOXcEZbGC6qj7HGbI=
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<ds:Object>
+<xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#S-af10ffd4-8d19-4810-b590-56596938fd3f">
+<xades:SignedProperties Id="SP-d03ba6bb-691d-4ea2-a9b5-2eb8766db8a4">
+<xades:SignedSignatureProperties>
+<xades:SigningTime>2026-03-05T12:36:19Z</xades:SigningTime>
+<xades:SigningCertificate>
+<xades:Cert>
+<xades:CertDigest>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>+iCMyOPqTPPXyLDDvfB+lJqq9xKi7S18wy91mu5/cPg=</ds:DigestValue>
+</xades:CertDigest>
+<xades:IssuerSerial>
+<ds:X509IssuerName>C=IT,2.5.4.97=#0c1156415449542d3032303436353730343236,O=Namirial S.p.A.,OU=Trust Service Provider,CN=Namirial EU Qualified CA</ds:X509IssuerName>
+<ds:X509SerialNumber>6212375627193595185</ds:X509SerialNumber>
+</xades:IssuerSerial>
+</xades:Cert>
+</xades:SigningCertificate>
+</xades:SignedSignatureProperties>
+<xades:SignedDataObjectProperties>
+<xades:DataObjectFormat ObjectReference="#R-494c71e7-a29f-4d1a-a8de-f5406e8f71d3">
+<xades:MimeType>application/xml</xades:MimeType>
+</xades:DataObjectFormat>
+</xades:SignedDataObjectProperties>
+</xades:SignedProperties>
+</xades:QualifyingProperties>
+</ds:Object>
+</ds:Signature></ns3:FatturaElettronica>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns3:FatturaElettronica xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+    <FatturaElettronicaHeader>
+        <DatiTrasmissione>
+            <IdTrasmittente>
+                <IdPaese>IT</IdPaese>
+                <IdCodice>01961900246</IdCodice>
+            </IdTrasmittente>
+            <ProgressivoInvio>dX3k9</ProgressivoInvio>
+            <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+            <CodiceDestinatario>0000000</CodiceDestinatario>
+            <PECDestinatario>gp@pec.gpelevatori.it</PECDestinatario>
+        </DatiTrasmissione>
+        <CedentePrestatore>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>08539010010</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>93026890017</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>VODAFONE ITALIA S.p.A.</Denominazione>
+                </Anagrafica>
+                <RegimeFiscale>RF01</RegimeFiscale>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>Via Jervis</Indirizzo>
+                <NumeroCivico>13</NumeroCivico>
+                <CAP>10015</CAP>
+                <Comune>Ivrea</Comune>
+                <Provincia>TO</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+            <IscrizioneREA>
+                <Ufficio>TO</Ufficio>
+                <NumeroREA>974956</NumeroREA>
+                <CapitaleSociale>2305099887.30</CapitaleSociale>
+                <SocioUnico>SU</SocioUnico>
+                <StatoLiquidazione>LN</StatoLiquidazione>
+            </IscrizioneREA>
+            <Contatti>
+                <Telefono>+3901256230</Telefono>
+                <Fax>+3901256247</Fax>
+            </Contatti>
+        </CedentePrestatore>
+        <CessionarioCommittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>02187010232</IdCodice>
+                </IdFiscaleIVA>
+                <Anagrafica>
+                    <Denominazione>GP ELEVATORI SRL</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>VIALE DEL COMMERCIO</Indirizzo>
+                <NumeroCivico>18</NumeroCivico>
+                <CAP>37064</CAP>
+                <Comune>POVEGLIANO VERONESE</Comune>
+                <Provincia>VR</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CessionarioCommittente>
+    </FatturaElettronicaHeader>
+    <FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2025-04-23</Data>
+                <Numero>AR01375209</Numero>
+                <ImportoTotaleDocumento>961.65</ImportoTotaleDocumento>
+                <Causale>Periodo fatturazione: 16 febbraio 2025 - 16 aprile 2025</Causale>
+            </DatiGeneraliDocumento>
+        </DatiGenerali>
+        <DatiBeniServizi>
+            <DettaglioLinee>
+                <NumeroLinea>1</NumeroLinea>
+                <Descrizione>Traffico</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>0.38</PrezzoUnitario>
+                <PrezzoTotale>0.38</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>2</NumeroLinea>
+                <Descrizione>Spese spedizione, anticipi e bolli</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>2.50</PrezzoUnitario>
+                <PrezzoTotale>2.50</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>3</NumeroLinea>
+                <Descrizione>Ricariche</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>1617.36</PrezzoUnitario>
+                <PrezzoTotale>1617.36</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>4</NumeroLinea>
+                <TipoCessionePrestazione>SC</TipoCessionePrestazione>
+                <Descrizione>Sconti</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>-832.00</PrezzoUnitario>
+                <PrezzoTotale>-832.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DatiRiepilogo>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <ImponibileImporto>2.88</ImponibileImporto>
+                <Imposta>0.63</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+                <RiferimentoNormativo>Aliquota ord. art.16 DPR633/72(Telefonia Mobile: Traffico, Attivazioni e Canoni, Servizi Opzionali)</RiferimentoNormativo>
+            </DatiRiepilogo>
+            <DatiRiepilogo>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <ImponibileImporto>785.36</ImponibileImporto>
+                <Imposta>172.78</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+                <RiferimentoNormativo>IVA ass. Art74 c1 letD DPR 633/72 da Vodafone Italia SpA PI 08539010010 fat. DM n.366/2000 art4 c1</RiferimentoNormativo>
+            </DatiRiepilogo>
+        </DatiBeniServizi>
+        <DatiPagamento>
+            <CondizioniPagamento>TP02</CondizioniPagamento>
+            <DettaglioPagamento>
+                <ModalitaPagamento>MP16</ModalitaPagamento>
+                <DataScadenzaPagamento>2025-05-13</DataScadenzaPagamento>
+                <ImportoPagamento>961.65</ImportoPagamento>
+                <IstitutoFinanziario>UNICREDIT SPA, POVEGLIANO VERONESE</IstitutoFinanziario>
+            </DettaglioPagamento>
+        </DatiPagamento>
+    </FatturaElettronicaBody>
+</ns3:FatturaElettronica>

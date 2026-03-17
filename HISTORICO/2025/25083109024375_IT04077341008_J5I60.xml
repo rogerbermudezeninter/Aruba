@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><FatturaElettronica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" versione="FPR12" xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader xmlns="">
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>04077341008</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>J5I60</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>07242070964</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>07242070964</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>VEMAS LIFT SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>CORSO MAGENTA, 46</Indirizzo>
+        <CAP>20123</CAP>
+        <Comune>MILANO</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <Contatti>
+        <Telefono>0289750363</Telefono>
+        <Fax>0289769650</Fax>
+        <Email>info@vemaslift.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02187010232</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02187010232</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>GP ELEVATORI S.R.L</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Viale del Commercio , 18</Indirizzo>
+        <CAP>37064</CAP>
+        <Comune>POVEGLIANO VERONESE</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody xmlns="">
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-08-27</Data>
+        <Numero>250001362</Numero>
+        <ImportoTotaleDocumento>46.73</ImportoTotaleDocumento>
+        <Causale>Vendita</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>N  16  cond MONTEPEL</IdDocumento>
+        <NumItem>3</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>250002702</NumeroDDT>
+        <DataDDT>2025-08-25</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>FUNE TRAZ.SEALE Ø 9 152F 8*19 AT DX</Descrizione>
+        <Quantita>30.00000000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <DataInizioPeriodo>2025-08-25</DataInizioPeriodo>
+        <DataFinePeriodo>2025-08-25</DataFinePeriodo>
+        <PrezzoUnitario>1.11000000</PrezzoUnitario>
+        <PrezzoTotale>33.30000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>F09152FDU1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+        <Descrizione>Spese di imballo</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>5.00000000</PrezzoUnitario>
+        <PrezzoTotale>5.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>38.30</ImponibileImporto>
+        <Imposta>8.43</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>IVA 22% DPR 633/72</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2025-08-27</DataRiferimentoTerminiPagamento>
+        <DataScadenzaPagamento>2025-09-30</DataScadenzaPagamento>
+        <ImportoPagamento>46.73</ImportoPagamento>
+        <IstitutoFinanziario>UNICREDIT SPA POVEGLIANO VERONESE</IstitutoFinanziario>
+        <ABI>02008</ABI>
+        <CAB>59670</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</FatturaElettronica>

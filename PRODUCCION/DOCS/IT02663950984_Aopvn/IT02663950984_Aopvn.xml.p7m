@@ -1,0 +1,500 @@
+0Ä	*ÜHÜ˜†Ä0Ä10	`ÜHe0Ä	*ÜHÜ˜†Ä$ÄÇË<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02663950984</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>0300152894</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>00228060166</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>00228060166</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>Telmotor S.p.A.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>ÇËVia Zanica, 91</Indirizzo>
+        <CAP>24126</CAP>
+        <Comune>BERGAMO</Comune>
+        <Provincia>BG</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>BG</Ufficio>
+        <NumeroREA>142207</NumeroREA>
+        <CapitaleSociale>10000000.00</CapitaleSociale>
+        <SocioUnico>SU</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>035325111</Telefono>
+        <Fax>035325111</Fax>
+        <Email>info@telmotor.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <IndirizÇËzo>VIA XX SETTEMBRE 30</Indirizzo>
+        <CAP>20025</CAP>
+        <Comune>Legnano</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02663950984</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02663950984</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>Edok Srl</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-28</Data>
+        <Numero>6205200</Numero>
+        <ImportoTotaleDocumento>1300.78</ImportoTotaleDocumento>
+        <CausalÇËe>Corrispettivo comprensivo del Contributo ambientale CONAI gi√† assolto.</Causale>
+        <Causale>SOCIETA SOGGETTA A DIREZIONE E COORDINAMENTO DA PARTE DI INNOVA.T HOLDING SRL</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+        <IdDocumento>De marchi</IdDocumento>
+        <Data>2026-02-10</Data>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+        <IdDocumento>sig.Milli</IdDocumento>
+        <Data>2026-01-27</Data>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumerÇËoLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+        <IdDocumento>1</IdDocumento>
+        <Data>2026-02-24</Data>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>6000208</NumeroDDT>
+        <DataDDT>2026-02-10</DataDDT>
+        <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>6020606</NumeroDDT>
+        <DataDDT>2026-02-10</DataDDT>
+        <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>6014292</NumeroDDT>
+   ÇË     <DataDDT>2026-01-30</DataDDT>
+        <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>6000269</NumeroDDT>
+        <DataDDT>2026-02-24</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+     ÇË </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>721810</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>LDVDP120018840G3</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000007218103</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DP 1200 18W 840 IP65 GYLEDV </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>27.96500000</PrezzoUnitario>
+        <PrezzoTotale>27.97000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CoÇËdiceTipo>
+          <CodiceValore>46502</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>GEWGW40030</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8011564012172</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CENTRALINO PAR.S.PORTA 24M.(12X2) IP40 </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>30.58000000</PrezzoUnitario>
+        <PrezzoTotale>30.58000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>375223</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceÇËValore>SIE5SV46440</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869428017</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>"DIFF. 4P 40A 0,3MA TIPO AC" </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>109.94924000</PrezzoUnitario>
+        <PrezzoTotale>109.95000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>370481</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5SL64327BB</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869499505</CodiceValore>
+        ÇË</CodiceArticolo>
+        <Descrizione>"INT. MT ICN 6000A, ICU 6KA 4P C32" </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>76.86336000</PrezzoUnitario>
+        <PrezzoTotale>76.86000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>634434</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5SL30167</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869533643</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>INT MT 1P+N C16 4500A 1UM NEW </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>6.12500000</PrezzoUnitario>
+       ÇË <PrezzoTotale>6.13000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>634275</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5SL30107</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869533629</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>INT MT 1P+N C10 4500A 1UM NEW </Descrizione>
+        <Quantita>2.00000000</Quantita>
+        <PrezzoUnitario>6.12500000</PrezzoUnitario>
+        <PrezzoTotale>12.25000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <CodiceArticoloÇË>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>46074</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>GEWGW26410</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8011564002241</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SUPPORTO 2P.SYSTEM MONT.GUIDA EN50022 </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>1.48500000</PrezzoUnitario>
+        <PrezzoTotale>1.49000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>45692</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice ArÇËt. Fornitore</CodiceTipo>
+          <CodiceValore>GEWGW20246</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8011564025974</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PRESA 2P+T 16A BIV.ST.ITALIANO/TED.SY/WT </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>6.53750000</PrezzoUnitario>
+        <PrezzoTotale>6.54000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>713583</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5SV53120</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CoÇËdiceValore>4001869429915</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DIFF. 2P 25A 30MA TIPO AC NON ACC. </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>16.75000000</PrezzoUnitario>
+        <PrezzoTotale>16.75000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>10</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>428982</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>FIS00537646</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000004289823</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DUOPOWER 6 S </Descrizione>
+        <Quantita>100.00000000</Quantita>
+        <PrezzoUnitario>0.ÇË13263000</PrezzoUnitario>
+        <PrezzoTotale>13.26000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>11</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>46607</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>GEWGW44007</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8011564013728</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CASSETTA IP55 190X140X70 CON PASSACAVI </Descrizione>
+        <Quantita>5.00000000</Quantita>
+        <PrezzoUnitario>10.56250000</PrezzoUnitario>
+        <PrezzoTotale>52.81000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLiÇËnea>12</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>38664</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>FIN405290120000</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8012823240367</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MINI RELE' PER C.S. 2 CONTATTI </Descrizione>
+        <Quantita>50.00000000</Quantita>
+        <PrezzoUnitario>5.68010000</PrezzoUnitario>
+        <PrezzoTotale>284.01000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>13</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>516792</CodiceValore>
+        </CodiceArticolo>
+        <ÇËCodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE8WH90001PA00</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869403281</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>"PIASTRA TERMINALE GR.2,5-10 MM" </Descrizione>
+        <Quantita>10.00000000</Quantita>
+        <PrezzoUnitario>0.88088000</PrezzoUnitario>
+        <PrezzoTotale>8.81000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>14</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>527152</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE8WH10000AF00</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+  ÇË        <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869402857</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>"MORSETTO GR.2,5 COLORE GRIGIO" </Descrizione>
+        <Quantita>30.00000000</Quantita>
+        <PrezzoUnitario>1.40400000</PrezzoUnitario>
+        <PrezzoTotale>42.12000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>15</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>38666</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>FIN405290480000</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8012823240466</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MINI RELE' PER C.S. 2 CONTATTI </Descrizione>
+ÇË        <Quantita>50.00000000</Quantita>
+        <PrezzoUnitario>7.02310000</PrezzoUnitario>
+        <PrezzoTotale>351.16000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>16</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>116169</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5ST3010</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869187402</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CONT. AUS. (CA) 1NA+1NC </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>25.52270000</PrezzoUnitario>
+        <PrezzoTotale>25.52000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DetÇtaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>1066.21</ImponibileImporto>
+        <Imposta>234.57</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP01</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2026-02-28</DataRiferimentoTerminiPagamento>
+        <DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+        <ImportoPagamento>1300.78</ImportoPagamento>
+        <ABI>05034</ABI>
+        <CAB>20211</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>      †Ä0Ç˙0Ç‚†1T†⁄ß˚_Ÿ—
+#…≤qúÎ0	*ÜHÜ˜ 0Å∫10	UIT10UPonte San Pietro10U
+Actalis S.p.A.10UaVATIT-033585209671)0'U Qualified Trust Service Provider100.U'Actalis EU Qualified Certificates CA G10250519100138Z270930100038Z0ÅÖ10	UIT10UZani10U*Stefano10UTINIT-ZNASFN74A08D940V10UStefano Zani10U.WSREF-762153090428480Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ›íéº≠~º*Œ∑¿ˆ˘TúA±8ƒÍ©\*âËÑ¸%bÿ$8¿B~Õ5¥’◊Ê˚˚ˆ $îŸ==‚”é˝⁄y£c∆¥@FÔh fxπœÏ4»Áﬂ¡Ô[ÒbÛ>¬ñÆ¥‘”Äù‡Oò¸¬ÉkŸ‘út≠]*≤πm•Í„‹ˆ
+‚∂3}é;âJJ,ßÙ3Iz≈Ní«—?§e\)fz¥˙€àI∆ﬂrœ≈W‰õa;‘∑YÓJkaÿ•A>_ÜÃ∆”gú3dp´ô≤O>íET)∏´∂ﬁ””ÁÙŒ'ú_ª4€Ñ¥j*!OT<ÉÜa≥{	 £Ç-0Ç)0U#0Äÿ∑Òñsñ“i:A<.E9nÅ˛û0ÅÖ+y0w0;+0Ü/http://cacert.actalis.it/certs/actalis-eidas-g108+0Ü,http://ocsp08.actalis.it/va/actalis-eidas-g10U0Åinfo@actalis.it0Ç'U Ç0Ç0	 ãÏ@0Ç+Å
+0Å¯0D+8https://www.actalis.it/repository/actalis-qualif-cps.pdf0ÅØ+0Å¢ÅüIl presente certificato √® valido solo per firme apposte con procedura automatica. The certificate may only be used for unattended/automatic digital signature.0+L0Å≈+Å∏0Åµ0 éF0 éF0 éF0Åë éF0ÅÜ0A;https://www.actalis.it/repository/actalis-qualif-pds-it.pdfit0A;https://www.actalis.it/repository/actalis-qualif-pds-en.pdfen0@U90705†3†1Ü/http://crl08.actalis.it/va/actalis-eidas-g1/crl0UÔ†˜™›…oıÉØ$îîë[á˚kI0Uˇ@0	*ÜHÜ˜ Ç ∑Ç
+–Ë(°ΩÀÚˆ7¶ØE˚äur:KSÊÒ†©/Ei7^‡ÿ5∏73ÂΩOD›EŒ√†E~„WÉ¯9®Gnœx¿Tˆ°ømNhŒ;—Ù·jç-È†› ]dh5€Dô?« ˙,X-åSlÓö∏Ç–î_iŸªËª=≤9◊Ã¬íc}ó”é’96ê${÷n,OñÃ`N°ü´“ïm~˛_9⁄@3(Ÿ¨†˛H›p∆C\≈gR/–õï> vzoáΩëkJî…GQ»LR˝ÿ¬˙àzN°}›óÅsª™©âˆ	.Äá*ß7F"Ù'Æà©j;p%Ô∑D˝wÇ^∑K¯6–“Ì¯*Ÿq^úÓw*|ˇq~§ÙôCÖoò‹±‚˘l=u®',fÿ‹ÌöWÙùh-È!Y≈[HZ‚¡VÁ2 =ª∂ºIûÜŒ)æÎˆéÍsBM<∫nû:X˚≤ÚÒÙ˜äëqº	†J÷•∂I˛k%¸˚¸,‘ä˘≥≈r¿©—ãj\[KcQòIÀ àà»7˜qÛ´≈tΩ7¸ÉG∂kv“ÏÉ7U‹nºö[—≥%•Ömÿ/o⁄ééC•¯Mü˜áÒw˙õÁà∞8;›˝jp∑£O˛Fôñ~PôÈ4’;•°€≈∫õA9kÇSÆax:,Ù·ÃªŸ‰}  1Ç0Ç{0Åœ0Å∫10	UIT10UPonte San Pietro10U
+Actalis S.p.A.10UaVATIT-033585209671)0'U Qualified Trust Service Provider100.U'Actalis EU Qualified Certificates CA G11T†⁄ß˚_Ÿ—
+#…≤qúÎ0	`ÜHe†ÇÇ0	*ÜHÜ˜	1	*ÜHÜ˜0	*ÜHÜ˜	1260305155617Z0/	*ÜHÜ˜	1" "üÃeGıøÎ5ùR7ı›VH,!Taç2Z≥„E˝Ù80Ç*ÜHÜ˜	/1Ç0Ç 0Å˝0Å˙ 4Î‹b⁄˜ˇ<}y˝fFµëYûûﬂ	"Œk‘¡Z±°0Å’0Å¿§ÅΩ0Å∫10	UIT10UPonte San Pietro10U
+Actalis S.p.A.10UaVATIT-033585209671)0'U Qualified Trust Service Provider100.U'Actalis EU Qualified Certificates CA G11T†⁄ß˚_Ÿ—
+#…≤qúÎ0	*ÜHÜ˜ Ç  ‰çzÿû}3“9BÓF*ı<ΩVˇÃEi≥}Ïî˙%≈•›ç/ (πì¥#ËÏEMno @¸0}mÿ…'‰Ü≈t˛NòÂ™Ÿ≠[}‹E`i r≠Ò"’S©Ü⁄û.˙˘ÅıçÀ4‰‹~Õ9ùŒçé£áÒ˚áÃı@!ÅO¨Ã¡Æ⁄Ur˚Ωûó*∂ÒÃÏ¶ÒÕÇsJSÃ4º8Ù†D¬B˘ÈÙ¸"ó…ÿ©MU uÔD™’·À† ∂∂Á.#ƒkâ—ò4"ß˜%√ZZà}JÔG1yr Ô_é(ô†ÒŒlz~⁄îÒpVñSIÁ’?\ç"Å◊ü+|°ìêÑÚ‘≠Ï°*–¶ê      

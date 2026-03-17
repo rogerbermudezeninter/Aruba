@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FatturaElettronica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" versione="FPR12" xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader xmlns="">
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>04473561217</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>83M</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+      <ContattiTrasmittente>
+        <Telefono>0817678181</Telefono>
+        <Email>info@geatelevators.it</Email>
+      </ContattiTrasmittente>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>04473561217</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>04473561217</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>Geat Elevators Srl</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via dell'Epomeo</Indirizzo>
+        <NumeroCivico>72</NumeroCivico>
+        <CAP>80126</CAP>
+        <Comune>Napoli</Comune>
+        <Provincia>NA</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>NA</Ufficio>
+        <NumeroREA>695839</NumeroREA>
+        <CapitaleSociale>10400.00</CapitaleSociale>
+        <SocioUnico>SM</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>0817678181</Telefono>
+        <Fax>08119100930</Fax>
+        <Email>info@geatelevators.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA CARLO FORLANINI</Indirizzo>
+        <NumeroCivico>71</NumeroCivico>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody xmlns="">
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-01-31</Data>
+        <Numero>83M</Numero>
+        <ImportoTotaleDocumento>110.21</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+      <DatiDDT>
+        <NumeroDDT>278M</NumeroDDT>
+        <DataDDT>2026-01-30</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Canaletta Chiusa Altezza (mm): 40 - Confezione: RICHIESTA MINIMA SINGOLA CANALA DA 2 METRI O IN SCATOLA MT 24 - Larghezza (mm): 60 - Lunghezza (m): 2 </Descrizione>
+        <Quantita>26.00</Quantita>
+        <DataInizioPeriodo>2026-02-09</DataInizioPeriodo>
+        <DataFinePeriodo>2026-02-09</DataFinePeriodo>
+        <PrezzoUnitario>3.32640</PrezzoUnitario>
+        <PrezzoTotale>86.48640</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Spese bancarie 3,85 </Descrizione>
+        <Quantita>1.00</Quantita>
+        <DataInizioPeriodo>2026-02-09</DataInizioPeriodo>
+        <DataFinePeriodo>2026-02-09</DataFinePeriodo>
+        <PrezzoUnitario>3.85000</PrezzoUnitario>
+        <PrezzoTotale>3.85000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>90.34</ImponibileImporto>
+        <Imposta>19.87</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>Aliquota ordinaria</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2026-01-31</DataRiferimentoTerminiPagamento>
+        <GiorniTerminiPagamento>0</GiorniTerminiPagamento>
+        <DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+        <ImportoPagamento>110.21</ImportoPagamento>
+        <IstitutoFinanziario>BANCO BPM SPA</IstitutoFinanziario>
+        <IBAN>IT88A0503420211000000097092</IBAN>
+        <ABI>05034</ABI>
+        <CAB>20211</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</FatturaElettronica>

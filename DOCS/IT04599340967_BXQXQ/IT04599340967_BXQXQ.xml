@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?><p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+  <FatturaElettronicaHeader><DatiTrasmissione><IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>04599340967</IdCodice></IdTrasmittente><ProgressivoInvio>BXQXQ</ProgressivoInvio><FormatoTrasmissione>FPR12</FormatoTrasmissione><CodiceDestinatario>KRRH6B9</CodiceDestinatario></DatiTrasmissione>
+    
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>03799690239</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>GRZKTA71R48L781I</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>TRATTORIA DAL RAGIONIER DI GREZZANI KATIA</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA BORTOLAZZI</Indirizzo>
+        <NumeroCivico>25</NumeroCivico>
+        <CAP>37060</CAP>
+        <Comune>Castel d'Azzano</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE CARLO FORLANINI</Indirizzo>
+        <NumeroCivico>71</NumeroCivico>
+        <CAP>20024</CAP>
+        <Comune>Garbagnate milanese</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  <TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>04599340967</IdCodice></IdFiscaleIVA><CodiceFiscale>04599340967</CodiceFiscale><Anagrafica><Denominazione>Telecom Italia Trust Technologies srl</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-01-28</Data>
+        <Numero>A-1556</Numero>
+        <ImportoTotaleDocumento>215.00</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>COPERTO</Descrizione>
+        <Quantita>4.00</Quantita>
+        <PrezzoUnitario>2.727273</PrezzoUnitario>
+        <PrezzoTotale>10.909092</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>ACQUA 0,75L</Descrizione>
+        <Quantita>3.00</Quantita>
+        <PrezzoUnitario>2.727273</PrezzoUnitario>
+        <PrezzoTotale>8.181819</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>BOTTIGLIA VINO</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>31.818182</PrezzoUnitario>
+        <PrezzoTotale>31.818182</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <Descrizione>CROSTINI TOSCANI</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>7.272727</PrezzoUnitario>
+        <PrezzoTotale>7.272727</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <Descrizione>MILLEFOGIE CON STRACCIAT</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>10.909091</PrezzoUnitario>
+        <PrezzoTotale>10.909091</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <Descrizione>SALUMI ARTIGIANALI</Descrizione>
+        <Quantita>2.00</Quantita>
+        <PrezzoUnitario>11.818182</PrezzoUnitario>
+        <PrezzoTotale>23.636364</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <Descrizione>CROSTINI-LARDO</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>10.909091</PrezzoUnitario>
+        <PrezzoTotale>10.909091</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <Descrizione>RIBOLLITA</Descrizione>
+        <Quantita>2.00</Quantita>
+        <PrezzoUnitario>10.00</PrezzoUnitario>
+        <PrezzoTotale>20.00</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <Descrizione>FILETTO MANZO ACETO BALS</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>24.545455</PrezzoUnitario>
+        <PrezzoTotale>24.545455</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>10</NumeroLinea>
+        <Descrizione>FILETTO GRIGLIA</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>22.727273</PrezzoUnitario>
+        <PrezzoTotale>22.727273</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>11</NumeroLinea>
+        <Descrizione>PATATE AL SALTO</Descrizione>
+        <Quantita>2.00</Quantita>
+        <PrezzoUnitario>4.545455</PrezzoUnitario>
+        <PrezzoTotale>9.09091</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>12</NumeroLinea>
+        <Descrizione>GIARDINIERA</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>4.545455</PrezzoUnitario>
+        <PrezzoTotale>4.545455</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>13</NumeroLinea>
+        <Descrizione>DESSERT</Descrizione>
+        <Quantita>2.00</Quantita>
+        <PrezzoUnitario>5.454545</PrezzoUnitario>
+        <PrezzoTotale>10.90909</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>10.00</AliquotaIVA>
+        <ImponibileImporto>195.45</ImponibileImporto>
+        <Imposta>19.55</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP08</ModalitaPagamento>
+        <ImportoPagamento>215.00</ImportoPagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,277 @@
+0Ç1J	*ÜHÜ˜†Ç1;0Ç1710	`ÜHe0Ç$	*ÜHÜ˜†Ç#¸Ç#¯<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?><p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 https://www.fatturapa.gov.it/export/documenti/fatturapa/v1.2.1/Schema_del_file_xml_FatturaPA_versione_1.2.1.xsd">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+			<ProgressivoInvio>1</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>04188710364</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>04188710364</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>TEMPRA SRL</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA BELLE ARTI</Indirizzo>
+				<NumeroCivico>38</NumeroCivico>
+				<CAP>41121</CAP>
+				<Comune>MODENA</Comune>
+				<Provincia>MO</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<Contatti>
+				<Telefono>3665357014</Telefono>
+				<Email>amministrazione@omega.mo.it</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VLE CARLO FORLANINI,</Indirizzo>
+				<NumeroCivico>71</NumeroCivico>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+		<TerzoIntermediarioOSoggettoEmittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>10964920010</IdCodice>
+				</IdFiscaleIVA>
+				<Anagrafica>
+					<Denominazione>Scloby Srl</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+		</TerzoIntermediarioOSoggettoEmittente>
+		<SoggettoEmittente>TZ</SoggettoEmittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2025-12-30</Data>
+				<Numero>LAGHI57</Numero>
+				<ImportoTotaleDocumento>184.30</ImportoTotaleDocumento>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<Descrizione>COPERTO</Descrizione>
+				<Quantita>5.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>2.73</PrezzoUnitario>
+				<PrezzoTotale>13.65</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>119</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<Descrizione>COTECHINO/ A-S FA MENO FADIGA</Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>11.82</PrezzoUnitario>
+				<PrezzoTotale>11.82</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>617</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>3</NumeroLinea>
+				<Descrizione>BUDINO PARMIGIANO/ A TAL DEG</Descrizione>
+				<Quantita>2.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>12.73</PrezzoUnitario>
+				<PrezzoTotale>25.46</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>615</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>4</NumeroLinea>
+				<Descrizione>GNOCCO E TIGELLE</Descrizione>
+				<Quantita>2.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>5.45</PrezzoUnitario>
+				<PrezzoTotale>10.90</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>598</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>5</NumeroLinea>
+				<Descrizione>SCELTA/PEDER</Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>18.18</PrezzoUnitario>
+				<PrezzoTotale>18.18</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>613</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>6</NumeroLinea>
+				<Descrizione>CIPOLLINE</Descrizione>
+				<Quantita>2.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>4.55</PrezzoUnitario>
+				<PrezzoTotale>9.10</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>730</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>7</NumeroLinea>
+				<Descrizione>TORTELLINI</Descrizione>
+				<Quantita>3.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>14.55</PrezzoUnitario>
+				<PrezzoTotale>43.65</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<RiferimentoAmministrazione>TIPO - BRODO</RiferimentoAmministrazione>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>16</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>8</NumeroLinea>
+				<Descrizione>ACQUA LITRO NATURALE</Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>2.27</PrezzoUnitario>
+				<PrezzoTotale>2.27</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>99</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>9</NumeroLinea>
+				<Descrizione>ACQUA LITRO GASATA</Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>2.27</PrezzoUnitario>
+				<PrezzoTotale>2.27</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>100</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>10</NumeroLinea>
+				<Descrizione>CONCERTO</Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>16.36</PrezzoUnitario>
+				<PrezzoTotale>16.36</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<RiferimentoAmministrazione>TIPOLOGIA - BOTTIGLI</RiferimentoAmministrazione>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>47</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>11</NumeroLinea>
+				<Descrizione>SORBETTO AL LIMONE</Descrizione>
+				<Quantita>2.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>3.64</PrezzoUnitario>
+				<PrezzoTotale>7.28</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>288</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>12</NumeroLinea>
+				<Descrizione>ZUPPA INGLESE</Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>5.45</PrezzoUnitario>
+				<PrezzoTotale>5.45</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>41</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>13</NumeroLinea>
+				<Descrizione>CAFF√à</Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>Pezzi</UnitaMisura>
+				<PrezzoUnitario>1.18</PrezzoUnitario>
+				<PrezzoTotale>1.18</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>ItemCode</TipoDato>
+					<RiferimentoTesto>101</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<Arrotondamento>-0.02</Arrotondamento>
+				<ImponibileImporto>167.55</ImponibileImporto>
+				<Imposta>16.76</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP08</ModalitaPagamento>
+				<ImportoPagamento>184.30</ImportoPagamento>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>†Ç	Å0Ç	}0Çe†0	*ÜHÜ˜ 0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 20230306110428Z260306000000Z0Å¬10	UIT10UaVATIT-028941712021"0 U
+ZUCCHETTI HOSPITALITY SRL10UTINIT-GRGNGL64M11I849U10U.2023502924710UANGELO GUARAGNI10UGUARAGNI10U*ANGELO0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç æè4|ÜräRÆ.L &
+)˜ã≈	ã‚jWúlì—R¡Æ~¶-YƒBW˘ø;≠†∑Y;¸È≥ºá–˝∏%ò“† 0H ÒıK ¢"Í csW#ûßA?˝Í–√ÿ;ÿvëVuc˙¢aÈ|ál@Ö âΩ”VkÄﬂŸπ˚≤∑Íé´ErR—G?˙∑ ;öﬁZWz,œ0;v™ƒ@J(Œƒˇh‰Ã->Án≥Å;ﬂW	zø∏Ù.|ëü}≤ÂæYl¬Œ/Îscò˝Ωá’h(œÊ—œÅHÏ$∏ç¨Ÿ„˚by	uli≠b˙£sqwvÊFÉHf>af^Õ…ÿ]"‰Ô∏µ \ „ £Çî0Çê0	U0 0ÅÄ+t0r04+0Ü(http://ocsp.qc.ca2.zucchetticertifica.it0:+0Ü.http://crl.ca2.zucchetticertifica.it/qc/CA.crt0ÇáU Ç~0Çz0ÇÙ+L-0ÇË04+(https://ca.zucchetticertifica.it/doc/mo/0Åÿ+0ÅÀÅ»Il certificato √® valido solo per la firma automatica di: LUL, fatture, atti per previdenza, assistenza e tributi, privacy, sicurezza lavoro, ricorsi, documenti informatici, deleghe per atti predetti.0Å‘+0Å«ÅƒThis certificate is valid only for signatures on documents of kind single work ledger, bills, acts related to tributes and social security, for creation of e-documents and copies in the mentioned.0	 ãÏ@0u+L0m0k+0_]Questo certificato rispetta le raccomandazioni previste dalla Determinazione Agid N. 121/20190BU;0907†5†3Ü1http://crl.ca2.zucchetticertifica.it/qc/CRL01.crl0Å∂+Å©0Å¶0 éF0 éF0 éF0n éF0d0b\https://wwww.zucchetticertifica.it/gestionefirme/dms/doc/PKIDisclosureStatementZucchetti.pdfen0 éF0	 éF0Uˇ@0(U	!00+	119640811000000Z0U#0Ä7ÔQ+æƒ∆ ÕlDGÒ&
+Ã5íà0Uwﬁã05+#‰3ÿ©Ö7Y3IÈ Hπ0	*ÜHÜ˜ Ç xÊ	Ó<#iΩUì˚ÀC  –8”“'ëK”rE∞s´ÁxÄs∂Rm√:Ã“>‡äço/•fîäyÃ¸È£ä0ál¨m–$Öà_Ø5Ö?¯?ÙQOQˆÔrîõ™ST„√˙¿Òﬂ#S∑''•î&?vqÏOﬁóúQìˆ™Ÿé!ˇÖïÁ‡{∏xÑÆFvxAP£©q‘o©C÷∂7ıS≥§o<àÔõ0ˇÜ˜YÆÆ’ÿ*3ß≥–.&µË††Ó$◊K◊xØäåLg_Ñ ¡Vr&ÆvqT	ŸÖõg(ç}⁄û[v¶ëÜøÌ£'ˆ¢®Ωç|¯™@H[¨ÒYﬂy˝ß2‰‹Õ∆<=u=Ç~¨;€Õós†5Lè±—=3x ^4F∆äÜÊÉ«c4At∏múﬁ=s,Ω]·	4-≈7â@ü	¢t’~X’Ã˛˘r9˚ÿJyVze∆.¥”Î<±ëºPÒ∆úWcs3Z}≈Åæ˘ıM“‰0⁄F¥∂àƒ=Áè*qÆÒÿ -ë®˝£SBORèÛ˙ı+æÀ∑GÆdåéŸW´zJ-B≥Õ+\}Äï;« Ú®_ÙeN<ÛïÃÀõ¨îÙœÁË∑U/\%]ì—Êˇ…¬°∫ÒeÓ<¨l In.6î¶X
+¶∑˜t*<€90Â‡õŸ:Y1Çç0Çâ0ÅÆ0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 20	`ÜHe†Ç±0	*ÜHÜ˜	1	*ÜHÜ˜0	*ÜHÜ˜	1260109131105Z0$ çE1application/octet-stream0+	*ÜHÜ˜	4100	`ÜHe°	*ÜHÜ˜ 0/	*ÜHÜ˜	1" ¿;üDEÇhk’C$⁄-{2^¡w±ﬂﬂ`âÀö~`&0ÅÚ*ÜHÜ˜	/1Å‚0Åﬂ0Å‹0ÅŸ ˇe6éìÆ89ã∞#˙n¶A+˙∞Ä⁄ Ù}çò¨ﬂ‰¯ 0Å¥0Å≠§Å™0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 20	*ÜHÜ˜ Ç ºüDf•Q
+ìΩ¬Zzû[>Å˛"ƒÅmy„Ü£ Œp¥ªI ?/?Ùô—“´ÿúü2˝äˇ{-Z;‘®ù·ƒ»´ÂsSYGπ]ı]c[µq“ç‹Á••—dû©:açª¨;…Å…ye˚3i~˘=ﬁ∆üÈ#1ÀÌÂÕÛD€u_—»&G˚
+òkêî…}
+b_91Ωo äc{Ì£∂ƒΩ;c>˘í–‚©ÚDØ''≠Ì!Hu
+R$ﬂ&wî>Ó5hTeZHœäƒlÚ´‡º≤z}Ω{©C9Icy‡@j?gGB D†2ï™ò„‡d~*¥O~œø<\∞@àcC

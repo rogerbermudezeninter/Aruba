@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02334550288</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>006TS</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>T04ZH3R</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02119820245</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>CMUMRZ64E14C129L</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>RISTORANTE IL VERLIERO DI CUOMO MAURIZIO</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE J.DAL VERME, 158</Indirizzo>
+        <CAP>36100</CAP>
+        <Comune>VICENZA</Comune>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02187010232</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>GP ELEVATORI SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE COMMERCIO 18</Indirizzo>
+        <CAP>37064</CAP>
+        <Comune>POVEGLIANO VERONESE</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-05-06</Data>
+        <Numero>138</Numero>
+        <ImportoTotaleDocumento>56.00</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>COPERTO</Descrizione>
+        <Quantita>2.0000</Quantita>
+        <PrezzoUnitario>2.7273</PrezzoUnitario>
+        <PrezzoTotale>5.4546</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>ACQUA NAT</Descrizione>
+        <Quantita>1.0000</Quantita>
+        <PrezzoUnitario>3.1818</PrezzoUnitario>
+        <PrezzoTotale>3.1818</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>ACQUA GAS</Descrizione>
+        <Quantita>1.0000</Quantita>
+        <PrezzoUnitario>3.1818</PrezzoUnitario>
+        <PrezzoTotale>3.1818</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <Descrizione>FILETTO DI TONNO</Descrizione>
+        <Quantita>1.0000</Quantita>
+        <PrezzoUnitario>20.0000</PrezzoUnitario>
+        <PrezzoTotale>20.0000</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <Descrizione>TAGLIATA DI BLACK  A.</Descrizione>
+        <Quantita>1.0000</Quantita>
+        <PrezzoUnitario>16.3636</PrezzoUnitario>
+        <PrezzoTotale>16.3636</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <Descrizione>CAFFE</Descrizione>
+        <Quantita>2.0000</Quantita>
+        <PrezzoUnitario>1.3636</PrezzoUnitario>
+        <PrezzoTotale>2.7272</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>10.00</AliquotaIVA>
+        <ImponibileImporto>50.91</ImponibileImporto>
+        <Imposta>5.09</Imposta>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP08</ModalitaPagamento>
+        <ImportoPagamento>56.00</ImportoPagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

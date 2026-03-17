@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>08245660017</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>6117161</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>00993361005</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01406360584</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>DMG SPA</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Via delle Monachelle 84/C</Indirizzo>
+				<CAP>00071</CAP>
+				<Comune>POMEZIA</Comune>
+				<Provincia>RM</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<Contatti>
+				<Telefono>+39 06930251</Telefono>
+				<Fax>+39 06930252</Fax>
+			</Contatti>
+			<RiferimentoAmministrazione>F512;D702</RiferimentoAmministrazione>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA SRL</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE CARLO FORLANINI N°71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-02-17</Data>
+				<Numero>1105 V2</Numero>
+				<ImportoTotaleDocumento>177.63</ImportoTotaleDocumento>
+				<Causale>FATTURA</Causale>
+			</DatiGeneraliDocumento>
+			<DatiOrdineAcquisto>
+				<IdDocumento>394</IdDocumento>
+				<Data>2026-02-09</Data>
+			</DatiOrdineAcquisto>
+			<DatiOrdineAcquisto>
+				<RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+				<IdDocumento>394</IdDocumento>
+				<Data>2026-02-09</Data>
+			</DatiOrdineAcquisto>
+			<DatiTrasporto>
+				<DatiAnagraficiVettore>
+					<IdFiscaleIVA>
+						<IdPaese>IT</IdPaese>
+						<IdCodice>09399880153</IdCodice>
+					</IdFiscaleIVA>
+					<CodiceFiscale>01273040129</CodiceFiscale>
+					<Anagrafica>
+						<Denominazione>FEDEX EXPRESS ITALY S.R.L.</Denominazione>
+					</Anagrafica>
+				</DatiAnagraficiVettore>
+				<CausaleTrasporto>CONTO VENDITA</CausaleTrasporto>
+				<NumeroColli>1</NumeroColli>
+				<Descrizione>CARTONI</Descrizione>
+				<UnitaMisuraPeso>KG</UnitaMisuraPeso>
+				<PesoLordo>1.1</PesoLordo>
+				<PesoNetto>0.58</PesoNetto>
+				<IndirizzoResa>
+					<Indirizzo>VIA RAZZABONI 130/A</Indirizzo>
+					<CAP>41122</CAP>
+					<Comune>MODENA</Comune>
+					<Provincia>MO</Provincia>
+					<Nazione>IT</Nazione>
+				</IndirizzoResa>
+			</DatiTrasporto>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<Descrizione>&gt;&gt;&gt; PROGETTO 1/1 : Riferimento ordine 2026/SM-10</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>Codice Art.</CodiceTipo>
+					<CodiceValore>BFKX6B4MD.M</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>P.M.MET.1C C/LED 24V ANT.BRAILLE / METALLICO NR.0</Descrizione>
+				<Quantita>4.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>6.48</PrezzoUnitario>
+				<PrezzoTotale>25.92</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>3</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>Codice Art.</CodiceTipo>
+					<CodiceValore>BFKX6B4MD.M</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>P.M.MET.1C C/LED 24V ANT.BRAILLE / METALLICO NR.1</Descrizione>
+				<Quantita>4.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>6.48</PrezzoUnitario>
+				<PrezzoTotale>25.92</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>4</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>Codice Art.</CodiceTipo>
+					<CodiceValore>BFKX6B4MD.M</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>P.M.MET.1C C/LED 24V ANT.BRAILLE / METALLICO NR.2</Descrizione>
+				<Quantita>4.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>6.48</PrezzoUnitario>
+				<PrezzoTotale>25.92</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>5</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>Codice Art.</CodiceTipo>
+					<CodiceValore>BFKX6B4MD.M</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>P.M.MET.1C C/LED 24V ANT.BRAILLE / METALLICO NR.3</Descrizione>
+				<Quantita>4.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>6.48</PrezzoUnitario>
+				<PrezzoTotale>25.92</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>6</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>Codice Art.</CodiceTipo>
+					<CodiceValore>BFKX6B4MD.M</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>P.M.MET.1C C/LED 24V ANT.BRAILLE / METALLICO APRI-PORTA (simbolo)</Descrizione>
+				<Quantita>2.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>6.48</PrezzoUnitario>
+				<PrezzoTotale>12.96</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>7</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>Codice Art.</CodiceTipo>
+					<CodiceValore>BFKB7B4MD</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>P.MICRO 2C C/LED G.24V BR. / METALLICO ALLARME (simbolo)</Descrizione>
+				<Quantita>2.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>14.48</PrezzoUnitario>
+				<PrezzoTotale>28.96</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>8</NumeroLinea>
+				<Descrizione>Rif.:</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>9</NumeroLinea>
+				<Descrizione>_ref.order:2026/SM-10</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>10</NumeroLinea>
+				<Descrizione>Spedire presso sede Eninter ItaliaS.r.l.</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>11</NumeroLinea>
+				<Descrizione>Via Razzaboni 130/A - 41122- Modena</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>12</NumeroLinea>
+				<Descrizione>41122 - Modena</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>145.60</ImponibileImporto>
+				<Imposta>32.03</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+				<RiferimentoNormativo>22% - GENERICO</RiferimentoNormativo>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-02-17</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>103</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-05-31</DataScadenzaPagamento>
+				<ImportoPagamento>177.63</ImportoPagamento>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>
+

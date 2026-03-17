@@ -1,0 +1,809 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturaordinaria_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd ">
+<FatturaElettronicaHeader>
+ <DatiTrasmissione>
+  <IdTrasmittente>
+   <IdPaese>IT</IdPaese>
+   <IdCodice>02355260981</IdCodice>
+</IdTrasmittente>
+  <ProgressivoInvio>eIBys</ProgressivoInvio>
+  <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+  <CodiceDestinatario>P59RVA0</CodiceDestinatario><ContattiTrasmittente><Telefono>0309650688</Telefono><Email>abletech@pec.it</Email></ContattiTrasmittente>
+</DatiTrasmissione>
+ <CedentePrestatore>
+  <DatiAnagrafici>
+   <IdFiscaleIVA>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>00728910365</IdCodice>
+</IdFiscaleIVA>
+  <CodiceFiscale>00728910365</CodiceFiscale>
+   <Anagrafica>
+    <Denominazione>TAGLIATI S.R.L.</Denominazione>
+</Anagrafica>
+   <RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+  <Sede>
+   <Indirizzo>Via P. Taruffi, 110</Indirizzo>
+   <CAP>41053</CAP>
+   <Comune>Maranello</Comune>
+   <Provincia>MO</Provincia>
+   <Nazione>IT</Nazione>
+</Sede>
+  <IscrizioneREA>
+   <Ufficio>MO</Ufficio>
+   <NumeroREA>MO00728910365</NumeroREA>
+   <CapitaleSociale>99000.00</CapitaleSociale>
+   <StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+  <Contatti>
+   <Telefono>0536940114</Telefono>
+   <Fax>0536942030</Fax>
+   <Email>info@tagliatisrl.it</Email>
+</Contatti>
+</CedentePrestatore>
+ <CessionarioCommittente>
+  <DatiAnagrafici>
+   <IdFiscaleIVA>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+  <Anagrafica>
+   <Denominazione>ENINTER ITALIA SRL</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+  <Sede>
+   <Indirizzo>VIA CARLO FORLANINI, 71</Indirizzo>
+   <CAP>20024</CAP>
+   <Comune>GARBAGNATE MILANESE</Comune>
+   <Provincia>MI</Provincia>
+   <Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente><TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>02355260981</IdCodice></IdFiscaleIVA><CodiceFiscale>02355260981</CodiceFiscale><Anagrafica><Denominazione>ABLE TECH S.P.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+ <DatiGenerali>
+  <DatiGeneraliDocumento>
+   <TipoDocumento>TD24</TipoDocumento>
+   <Divisa>EUR</Divisa>
+   <Data>2026-02-28</Data>
+   <Numero>F00854</Numero>
+   <ImportoTotaleDocumento>429.34</ImportoTotaleDocumento>
+</DatiGeneraliDocumento>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+   <IdDocumento>MATTEO GIORGI</IdDocumento>
+   <Data>2026-02-04</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+   <IdDocumento>PO267/01 18/02/26</IdDocumento>
+   <Data>2026-02-18</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+   <IdDocumento>PO149/01 - GIORGI</IdDocumento>
+   <Data>2026-02-02</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+   <IdDocumento>PO149/01 - GIORGI</IdDocumento>
+   <Data>2026-02-02</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+   <IdDocumento>PO239/01 - MATTEO</IdDocumento>
+   <Data>2026-02-16</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+   <IdDocumento>PO250/01 - GIORGI</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+   <IdDocumento>PO250/01 - GIORGI</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+   <IdDocumento>PO250/01 - GIORGI</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+   <IdDocumento>PO250/01 - GIORGI</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+   <IdDocumento>PO250/01 - GIORGI</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+   <IdDocumento>PO250/01 - GIORGI</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+   <IdDocumento>PO250/01 - GIORGI</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+   <IdDocumento>PO250/01 - GIORGI</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+   <IdDocumento>PO250/01 - GIORGI</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+   <IdDocumento>PO248/01 16/02/26</IdDocumento>
+   <Data>2026-02-16</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+   <IdDocumento>PO248/01 16/02/26</IdDocumento>
+   <Data>2026-02-16</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>17</RiferimentoNumeroLinea>
+   <IdDocumento>PO248/01 16/02/26</IdDocumento>
+   <Data>2026-02-16</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>18</RiferimentoNumeroLinea>
+   <IdDocumento>PO248/01 16/02/26</IdDocumento>
+   <Data>2026-02-16</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>19</RiferimentoNumeroLinea>
+   <IdDocumento>PO248/01 16/02/26</IdDocumento>
+   <Data>2026-02-16</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>20</RiferimentoNumeroLinea>
+   <IdDocumento>PO248/01 16/02/26</IdDocumento>
+   <Data>2026-02-16</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>21</RiferimentoNumeroLinea>
+   <IdDocumento>PO252/01 - GIORGI</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>22</RiferimentoNumeroLinea>
+   <IdDocumento>PO256/01 17/02/26</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+   <RiferimentoNumeroLinea>23</RiferimentoNumeroLinea>
+   <IdDocumento>PO256/01 17/02/26</IdDocumento>
+   <Data>2026-02-17</Data>
+</DatiOrdineAcquisto>
+  <DatiDDT>
+   <NumeroDDT>2885/01BB</NumeroDDT>
+   <DataDDT>2026-02-12</DataDDT>
+   <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>3762/01BB</NumeroDDT>
+   <DataDDT>2026-02-24</DataDDT>
+   <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>572/01BD</NumeroDDT>
+   <DataDDT>2026-02-03</DataDDT>
+   <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>572/01BD</NumeroDDT>
+   <DataDDT>2026-02-03</DataDDT>
+   <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>17</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>18</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>19</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>20</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>21</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>22</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>915/01BD</NumeroDDT>
+   <DataDDT>2026-02-17</DataDDT>
+   <RiferimentoNumeroLinea>23</RiferimentoNumeroLinea>
+</DatiDDT>
+</DatiGenerali>
+ <DatiBeniServizi>
+  <DettaglioLinee>
+   <NumeroLinea>1</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00038843</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>CARCA00308</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>MORSETTO A CAVALLOTTO ZINC MM  8 ; Ns.ordine 1700 del 4/02/26 Rif MATTEO GIORGI del 4/02/26</Descrizione>
+   <Quantita>100.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>0.07250</PrezzoUnitario>
+   <PrezzoTotale>7.25</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>2</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00031745</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>BG123.385</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>PORTA SCOPINO WC COMPLETO  ; Ns.ordine 2527 del 18/02/26 Rif PO267/01 18/02/26 del 18/02/26</Descrizione>
+   <Quantita>1.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>20.12000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>28.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>14.49</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>3</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00179027</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>STORTI10049</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>PEZZAME COLORATO ART.10049 KG.20 ; Saldo   Ns.ordine 1535 del 2/02/26 Rif PO149/01 - GIORGI del 2/02/26</Descrizione>
+   <Quantita>2.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>68.00000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>56.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>59.84</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>4</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00140195</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>MACOTABOMB1023</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>BOMBOL. MACOTA GIALLO TRAFFICO RAL 1023</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>8.10000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>35.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>15.80</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>5</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00141789</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>MAKITAB-58257</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>PUNTA SDS PLUS D.10X455 ; Saldo   Ns.ordine 2313 del 16/02/26 Rif PO239/01 - MATTEO del 16/02/26</Descrizione>
+   <Quantita>1.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>20.13000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>13.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>17.51</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>6</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00235983</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>ZB65930520</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>RONDELLA F/L ZINC 5X20 SP.1,5 ; Saldo   Ns.ordine 2390 del 17/02/26 Rif PO250/01 - GIORGI del 17/02/26</Descrizione>
+   <Quantita>2000.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>0.01446</PrezzoUnitario>
+   <PrezzoTotale>28.92</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>7</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00236560</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>ZB679808</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>RONDELLA DENTELLATA EST. ZINC D. 8</Descrizione>
+   <Quantita>1000.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>0.01890</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>44.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>10.58</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>8</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00220415</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>ZB175108</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>GROWER ZINC D. 8</Descrizione>
+   <Quantita>2500.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>0.01190</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>19.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>24.10</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>9</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00237130</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>ZB692308</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>DADO FLANGIATO ZIGRINATO ZINC M  8</Descrizione>
+   <Quantita>1000.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>0.03600</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>39.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>21.96</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>10</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00222143</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>ZB55886S08</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>DADO ZINC 5588 6S MEDIO M  8</Descrizione>
+   <Quantita>500.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>0.01280</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>8.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>5.89</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>11</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00222112</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>ZB55886S05</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>DADO ZINC 5588 6S MEDIO M  5</Descrizione>
+   <Quantita>1000.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>0.00460</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>8.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>4.23</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>12</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00240628</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>ZB7504P3519</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>AUTOFORANTE TSP+ ZINC 3,5X19</Descrizione>
+   <Quantita>1000.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>0.02184</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>59.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>8.95</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>13</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00151221</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>NI79813916</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>AUTOFIL. NICH. TC+ 3,9X16</Descrizione>
+   <Quantita>1000.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>0.02054</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>54.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>9.45</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>14</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00152143</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>NI79824813</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>AUTOFIL. NICH. TSP+ 4,8X13</Descrizione>
+   <Quantita>200.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>0.03542</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>54.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>3.26</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>15</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00203722</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>USAU02850700</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>CHIAVE COMBINATA 285/ 5,5 ; Acconto Ns.ordine 2384 del 16/02/26 Rif PO248/01 16/02/26 del 16/02/26</Descrizione>
+   <Quantita>2.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>5.90000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>25.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>8.85</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>16</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00205054</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>USAU02890112</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>CHIAVE A PIPA 289 N 15</Descrizione>
+   <Quantita>1.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>11.60000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>30.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>8.12</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>17</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00205405</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>USAU02910012</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>CHIAVE A PIPA 291/17</Descrizione>
+   <Quantita>1.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>22.10000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>30.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>15.47</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>18</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00205412</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>USAU02910014</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>CHIAVE A PIPA 291/19</Descrizione>
+   <Quantita>1.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>25.30000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>30.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>17.71</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>19</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00205740</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>USAU02980252</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>CHIAVE BUSSOLA ESAG. C/IMPUGN. 298/ 5</Descrizione>
+   <Quantita>1.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>11.40000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>30.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>7.98</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>20</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00203586</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>USAU02850603</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>CH.COMBINATA CORTA 285 C 5</Descrizione>
+   <Quantita>2.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>12.50000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>25.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>18.75</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>21</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00010856</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>AREXONS4245</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>DETERGENTE CONTATTI ED245 ML.400 SYSTEM 4245; Saldo   Ns.ordine 2424 del 17/02/26 Rif PO252/01 - GIORGI del 17/02/26</Descrizione>
+   <Quantita>1.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>12.03000</PrezzoUnitario>
+   <PrezzoTotale>12.03</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>22</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00010917</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>AREXONS4300</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>TANICA ADBLUE + BECCUCCIO LT.10 ; Saldo   Ns.ordine 2441 del 17/02/26 Rif PO256/01 17/02/26 del 17/02/26</Descrizione>
+   <Quantita>2.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>8.33000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>7.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>15.49</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>23</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00048354</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>CL676800</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>SEGATURA SACCO LT.40</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>7.32000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>28.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>15.81</PrezzoTotale>
+   <AliquotaIVA>10.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>24</NumeroLinea>
+   <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+   <Descrizione>Spese d'incasso               </Descrizione>
+   <PrezzoUnitario>1.03</PrezzoUnitario>
+   <PrezzoTotale>1.03</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DatiRiepilogo>
+   <AliquotaIVA>22.00</AliquotaIVA>
+   <ImponibileImporto>337.66</ImponibileImporto>
+   <Imposta>74.29</Imposta>
+   <EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+  <DatiRiepilogo>
+   <AliquotaIVA>10.00</AliquotaIVA>
+   <ImponibileImporto>15.81</ImponibileImporto>
+   <Imposta>1.58</Imposta>
+   <EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+ <DatiPagamento>
+  <CondizioniPagamento>TP02</CondizioniPagamento>
+  <DettaglioPagamento>
+   <ModalitaPagamento>MP12</ModalitaPagamento>
+   <DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+   <ImportoPagamento>429.34</ImportoPagamento>
+   <IstitutoFinanziario>B.POP.DELL'EMILIA ROMAGNA AG.3.MERC.BEST</IstitutoFinanziario>
+   <ABI>05387</ABI>
+   <CAB>12903</CAB>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><FatturaElettronicaHeader><DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>06628860964</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>1792187220</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>P59RVAD</CodiceDestinatario>
+</DatiTrasmissione><CedentePrestatore><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>03515120362</IdCodice></IdFiscaleIVA><CodiceFiscale>03515120362</CodiceFiscale><Anagrafica><Denominazione>STUDIO ARCA SRL AMMINISTRAZIONI</Denominazione></Anagrafica><RegimeFiscale>RF01</RegimeFiscale></DatiAnagrafici><Sede><Indirizzo>VIA G. OMBONI, 1</Indirizzo><CAP>41126</CAP><Comune>MODENA</Comune><Provincia>MO</Provincia><Nazione>IT</Nazione></Sede><IscrizioneREA><Ufficio>MO</Ufficio><NumeroREA>394444</NumeroREA><CapitaleSociale>10000.00</CapitaleSociale><SocioUnico>SM</SocioUnico><StatoLiquidazione>LN</StatoLiquidazione></IscrizioneREA><Contatti><Email>STUDIOARCA.CANOVI@REGISTERPEC.IT</Email></Contatti></CedentePrestatore><CessionarioCommittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>01880020126</IdCodice></IdFiscaleIVA><CodiceFiscale>01880020126</CodiceFiscale><Anagrafica><Denominazione>ENINTER ITALIA SRL</Denominazione></Anagrafica></DatiAnagrafici><Sede><Indirizzo>VIALE CARLO FORLANINI, 71</Indirizzo><CAP>20024</CAP><Comune>GARBAGNATE MILANESE</Comune><Provincia>MI</Provincia><Nazione>IT</Nazione></Sede></CessionarioCommittente><TerzoIntermediarioOSoggettoEmittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>06628860964</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>06628860964</CodiceFiscale>
+<Anagrafica>
+<Denominazione>PA DIGITALE S.P.A.</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+</TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader><FatturaElettronicaBody><DatiGenerali><DatiGeneraliDocumento><TipoDocumento>TD01</TipoDocumento><Divisa>EUR</Divisa><Data>2026-02-02</Data><Numero>6E</Numero><ImportoTotaleDocumento>1464.00</ImportoTotaleDocumento></DatiGeneraliDocumento></DatiGenerali><DatiBeniServizi><DettaglioLinee><NumeroLinea>1</NumeroLinea><Descrizione>Descrizione: Competenze per collaborazione e consulenza</Descrizione><Quantita>1.00</Quantita><UnitaMisura>N</UnitaMisura><PrezzoUnitario>1200.00</PrezzoUnitario><PrezzoTotale>1200.00</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee><DatiRiepilogo><AliquotaIVA>22.00</AliquotaIVA><ImponibileImporto>1200.00</ImponibileImporto><Imposta>264.00</Imposta><EsigibilitaIVA>I</EsigibilitaIVA></DatiRiepilogo></DatiBeniServizi></FatturaElettronicaBody></p:FatturaElettronica>

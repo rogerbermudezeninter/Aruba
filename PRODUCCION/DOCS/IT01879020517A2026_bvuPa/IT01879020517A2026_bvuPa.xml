@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<p:FatturaElettronica
+  versione="FPR12" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01879020517</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>BA233</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>04122630231</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>04122630231</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ITALB S.R.L.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA ROSA MORANDO</Indirizzo>
+        <NumeroCivico>18/A</NumeroCivico>
+        <CAP>37131</CAP>
+        <Comune>VERONA</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>VR</Ufficio>
+        <NumeroREA>393971</NumeroREA>
+        <CapitaleSociale>10000.00</CapitaleSociale>
+        <SocioUnico>SU</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>045 564097</Telefono>
+        <Email>verona.ag1@postaexpress.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE CARLO FORLANINI</Indirizzo>
+        <NumeroCivico>71</NumeroCivico>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-27</Data>
+        <Numero>183/P</Numero>
+        <ImportoTotaleDocumento>70.47</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Foglio di lavoro n. 37131260860130 del 05-02-2026</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>4.20</PrezzoUnitario>
+        <PrezzoTotale>4.20</PrezzoTotale>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N1</Natura>
+        <RiferimentoAmministrazione>37131260860130</RiferimentoAmministrazione>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Foglio di lavoro n. 37131260860130 del 05-02-2026</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>37.93</PrezzoUnitario>
+        <PrezzoTotale>37.93</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <RiferimentoAmministrazione>37131260860130</RiferimentoAmministrazione>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>Foglio di lavoro n. 37131260861340 del 18-02-2026</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>16.39</PrezzoUnitario>
+        <PrezzoTotale>16.39</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <RiferimentoAmministrazione>37131260861340</RiferimentoAmministrazione>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N1</Natura>
+        <ImponibileImporto>4.20</ImponibileImporto>
+        <Imposta>0.00</Imposta>
+        <RiferimentoNormativo>Escluse ex art.15.3 DPR 633/72</RiferimentoNormativo>
+      </DatiRiepilogo>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>54.32</ImponibileImporto>
+        <Imposta>11.95</Imposta>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2026-02-27</DataRiferimentoTerminiPagamento>
+        <DataScadenzaPagamento>2026-02-27</DataScadenzaPagamento>
+        <ImportoPagamento>70.47</ImportoPagamento>
+        <IBAN>IT04G0306911714100000016745</IBAN>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>08245660017</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>112599</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>05086910238</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>05086910238</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>SALVAGNO GIOVANNI S.R.L.</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>CONTRADA GAZZEGO,1</Indirizzo>
+				<CAP>37142</CAP>
+				<Comune>VERONA</Comune>
+				<Provincia>VR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>VR</Ufficio>
+				<NumeroREA>VR - 469472</NumeroREA>
+				<CapitaleSociale>10000.00</CapitaleSociale>
+				<SocioUnico>SM</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>02187010232</IdCodice>
+				</IdFiscaleIVA>
+				<Anagrafica>
+					<Denominazione>GP ELEVATORI SRL</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE DEL COMMERCIO</Indirizzo>
+				<CAP>37064</CAP>
+				<Comune>POVEGLIANO VERONESE</Comune>
+				<Provincia>VR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2025-11-22</Data>
+				<Numero>3342</Numero>
+				<ImportoTotaleDocumento>2931.50</ImportoTotaleDocumento>
+				<Causale>FATTURA</Causale>
+			</DatiGeneraliDocumento>
+			<DatiTrasporto>
+				<IndirizzoResa>
+					<Indirizzo>VIALE DEL COMMERCIO</Indirizzo>
+					<CAP>37064</CAP>
+					<Comune>POVEGLIANO VERONESE</Comune>
+					<Provincia>VR</Provincia>
+					<Nazione>IT</Nazione>
+				</IndirizzoResa>
+			</DatiTrasporto>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<Descrizione>M3 - COFANETTO VALPANTENA</Descrizione>
+				<Quantita>65.00</Quantita>
+				<UnitaMisura>N.</UnitaMisura>
+				<PrezzoUnitario>41.00</PrezzoUnitario>
+				<PrezzoTotale>2665.00</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<Descrizione>BOTT. LT 1 OLIO EXTRAV. DI OLIVA    LOTTO: L010771</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>3</NumeroLinea>
+				<Descrizione>BOTT. LT 1 OLIO EXTRAV. DI OLIVA COL ZACC. FIL.</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>4</NumeroLinea>
+				<Descrizione>VAS. GR 160 POLPA DI OLIVE NERE IN OLIO EXTR. OLIVA  LOTTO: .L180925</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>5</NumeroLinea>
+				<Descrizione>VAS. GR 180 OLIVE SNOCC. IN OLIO EXTRAV. DI OLIVA  LOTTO: .L201025</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>6</NumeroLinea>
+				<Descrizione>VAS. GR 130 PATE&apos; DI OLIVE VERDI    LOTTO: .L0325</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>7</NumeroLinea>
+				<Descrizione>Prodotto a freddo. Olio prodotto in Italia da olive coltivate in Italia.</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<ImponibileImporto>2665.00</ImponibileImporto>
+				<Imposta>266.50</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+				<RiferimentoNormativo>10% - GENERICO</RiferimentoNormativo>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP01</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2025-11-22</DataRiferimentoTerminiPagamento>
+				<DataScadenzaPagamento>2025-11-22</DataScadenzaPagamento>
+				<ImportoPagamento>2931.50</ImportoPagamento>
+				<IstitutoFinanziario>BANCO POPOLARE SOCIETA&apos; COOPERATIVA</IstitutoFinanziario>
+				<IBAN>IT14F0503411720000000041923</IBAN>
+				<ABI>05034</ABI>
+				<CAB>11720</CAB>
+				<BIC>BAPPIT21138</BIC>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>
+

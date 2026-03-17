@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><FatturaElettronica xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+<FatturaElettronicaHeader xmlns="">
+  <DatiTrasmissione>
+    <IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+    <ProgressivoInvio>03YRJ</ProgressivoInvio>
+    <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+    <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+  </DatiTrasmissione>
+  <CedentePrestatore>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>11981740159</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>08347260153</CodiceFiscale>
+      <Anagrafica>
+      <Denominazione>TELCAL SRL</Denominazione>
+        <CodEORI>IT11981740159</CodEORI>
+      </Anagrafica>
+      <RegimeFiscale>RF01</RegimeFiscale>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA STEFANO DELLA BELLA 5/7</Indirizzo>
+      <CAP>00133</CAP>
+      <Comune>ROMA</Comune>
+      <Provincia>RM</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+    <IscrizioneREA>
+      <Ufficio>RM</Ufficio>
+      <NumeroREA>1123736</NumeroREA>
+      <CapitaleSociale>100000.00</CapitaleSociale>
+      <SocioUnico>SM</SocioUnico>
+      <StatoLiquidazione>LN</StatoLiquidazione>
+    </IscrizioneREA>
+  </CedentePrestatore>
+  <CessionarioCommittente>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01880020126</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>01880020126</CodiceFiscale>
+      <Anagrafica>
+        <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        <CodEORI>IT01880020126</CodEORI>
+      </Anagrafica>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA CARLO FORLANINI 71</Indirizzo>
+      <CAP>20024</CAP>
+      <Comune>GARBAGNATE MILANESE</Comune>
+      <Provincia>MI</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+  </CessionarioCommittente>
+<TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdFiscaleIVA><CodiceFiscale>05006900962</CodiceFiscale><Anagrafica><Denominazione>Zucchetti S.p.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+<FatturaElettronicaBody xmlns="">
+  <DatiGenerali>
+    <DatiGeneraliDocumento>
+      <TipoDocumento>TD24</TipoDocumento>
+      <Divisa>EUR</Divisa>
+      <Data>2025-12-31</Data>
+      <Numero>31354</Numero>
+      <ImportoTotaleDocumento>151.44</ImportoTotaleDocumento>
+      <Causale>VENDITA</Causale>
+    </DatiGeneraliDocumento>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>10</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>20</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>30</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>40</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiDDT>
+      <NumeroDDT>7535/M</NumeroDDT>
+      <DataDDT>2025-12-23</DataDDT>
+      <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+    </DatiDDT>
+  </DatiGenerali>
+  <DatiBeniServizi>
+    <DettaglioLinee>
+      <NumeroLinea>1</NumeroLinea>
+      <Descrizione>PIASTRINA ATTACCO CATENA</Descrizione>
+      <Quantita>1.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2025-12-23</DataInizioPeriodo>
+      <DataFinePeriodo>2025-12-23</DataFinePeriodo>
+      <PrezzoUnitario>12.23000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>7.95000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>810.274</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2025/5329/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>2</NumeroLinea>
+      <Descrizione>FOTOCELLULA TELCO Vcc  NPN PNP 12-30V ac - 12-36V dc Completa di alimentatore e zoccolo</Descrizione>
+      <Quantita>1.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2025-12-23</DataInizioPeriodo>
+      <DataFinePeriodo>2025-12-23</DataFinePeriodo>
+      <PrezzoUnitario>82.55000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>53.66000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>860.401</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2025/5329/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>3</NumeroLinea>
+      <Descrizione>SERRATURA SEMIAUTOMATICA TIEFFE 2000 omologata</Descrizione>
+      <Quantita>1.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2025-12-23</DataInizioPeriodo>
+      <DataFinePeriodo>2025-12-23</DataFinePeriodo>
+      <PrezzoUnitario>86.03000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>55.92000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>860.071/1</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2025/5329/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>4</NumeroLinea>
+      <Descrizione>PULSANTE BF LIGHT  12/24 V dic. 2 DMG corona metallizzata</Descrizione>
+      <Quantita>1.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2025-12-23</DataInizioPeriodo>
+      <DataFinePeriodo>2025-12-23</DataFinePeriodo>
+      <PrezzoUnitario>10.16000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>6.60000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>710.039/02</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2025/5329/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DatiRiepilogo>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <ImponibileImporto>124.13</ImponibileImporto>
+      <Imposta>27.31</Imposta>
+      <EsigibilitaIVA>I</EsigibilitaIVA>
+      <RiferimentoNormativo>IVA 22%</RiferimentoNormativo>
+    </DatiRiepilogo>
+  </DatiBeniServizi>
+  <DatiPagamento>
+    <CondizioniPagamento>TP02</CondizioniPagamento>
+    <DettaglioPagamento>
+      <ModalitaPagamento>MP12</ModalitaPagamento>
+      <DataRiferimentoTerminiPagamento>2025-12-31</DataRiferimentoTerminiPagamento>
+      <DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+      <ImportoPagamento>151.44</ImportoPagamento>
+      <IstitutoFinanziario>BANCO POPOLARE SOC. COOP. LEGNANO</IstitutoFinanziario>
+      <ABI>05034</ABI>
+      <CAB>20211</CAB>
+    </DettaglioPagamento>
+  </DatiPagamento>
+</FatturaElettronicaBody>
+</FatturaElettronica>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/xsl" href="fatturaordinaria_v1.2.1.xsl"?><p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd ">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+			<ProgressivoInvio>202600624</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+			<PECDestinatario>eninteritalia@legalmail.it</PECDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01235510193</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01235510193</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>Poster srl</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Via Bergamo</Indirizzo>
+				<NumeroCivico>9</NumeroCivico>
+				<CAP>26016</CAP>
+				<Comune>Spino d'Adda</Comune>
+				<Provincia>CR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<Contatti>
+				<Telefono>0373980687</Telefono>
+				<Fax>0373981298</Fax>
+				<Email>postersrl@legalmail.it</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>Eninter Italia S.r.l.</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Via Carlo Forlanini</Indirizzo>
+				<NumeroCivico>71</NumeroCivico>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<StabileOrganizzazione>
+				<Indirizzo>Via Carlo Forlanini</Indirizzo>
+				<NumeroCivico>71</NumeroCivico>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</StabileOrganizzazione>
+		</CessionarioCommittente>
+		<TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdFiscaleIVA><CodiceFiscale>05006900962</CodiceFiscale><Anagrafica><Denominazione>Zucchetti S.p.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-01-23</Data>
+				<Numero>624</Numero>
+				<ImportoTotaleDocumento>479.31</ImportoTotaleDocumento>
+				<Causale>Fattura relativa al contratto n. 8598 del 08/11/2019, per il periodo dal 01/01/2026 al 31/12/2026, per i seguenti impianti pubblicitari:</Causale>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<Descrizione>N.1 Transenna Salvapedoni Cm.180X74 installato in COMO (CO), ROTATORIA SP 35 ANGOLO VIA P. PAOLI LATO 2 (8)</Descrizione>
+				<Quantita>1.00</Quantita>
+				<PrezzoUnitario>392.88</PrezzoUnitario>
+				<PrezzoTotale>392.88</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<SpeseAccessorie>0.00</SpeseAccessorie>
+				<Arrotondamento>0.00</Arrotondamento>
+				<ImponibileImporto>392.88</ImponibileImporto>
+				<Imposta>86.43</Imposta>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP01</CondizioniPagamento>
+			<DettaglioPagamento>
+				<Beneficiario>Poster srl</Beneficiario>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-01-23</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>60</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+				<ImportoPagamento>159.77</ImportoPagamento>
+				<IstitutoFinanziario>BANCO BPM AGENZIA DI LEGNANO</IstitutoFinanziario>
+				<IBAN>IT88A0503420211000000097092</IBAN>
+				<ABI>05034</ABI>
+				<CAB>20211</CAB>
+				<ScontoPagamentoAnticipato>0.00</ScontoPagamentoAnticipato>
+			</DettaglioPagamento>
+		</DatiPagamento>
+		<DatiPagamento>
+			<CondizioniPagamento>TP01</CondizioniPagamento>
+			<DettaglioPagamento>
+				<Beneficiario>Poster srl</Beneficiario>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-01-23</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>150</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-06-30</DataScadenzaPagamento>
+				<ImportoPagamento>159.77</ImportoPagamento>
+				<IstitutoFinanziario>BANCO BPM AGENZIA DI LEGNANO</IstitutoFinanziario>
+				<IBAN>IT88A0503420211000000097092</IBAN>
+				<ABI>05034</ABI>
+				<CAB>20211</CAB>
+				<ScontoPagamentoAnticipato>0.00</ScontoPagamentoAnticipato>
+			</DettaglioPagamento>
+		</DatiPagamento>
+		<DatiPagamento>
+			<CondizioniPagamento>TP01</CondizioniPagamento>
+			<DettaglioPagamento>
+				<Beneficiario>Poster srl</Beneficiario>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-01-23</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>240</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-09-30</DataScadenzaPagamento>
+				<ImportoPagamento>159.77</ImportoPagamento>
+				<IstitutoFinanziario>BANCO BPM AGENZIA DI LEGNANO</IstitutoFinanziario>
+				<IBAN>IT88A0503420211000000097092</IBAN>
+				<ABI>05034</ABI>
+				<CAB>20211</CAB>
+				<ScontoPagamentoAnticipato>0.00</ScontoPagamentoAnticipato>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

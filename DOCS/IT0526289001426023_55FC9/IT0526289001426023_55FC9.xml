@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<FatturaElettronicaHeader>
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>05262890014</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>D0260123</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>09771701001</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>Telepass SpA - IMEL</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>Via Laurentina n.  449</Indirizzo>
+<CAP>00142</CAP>
+<Comune>ROMA</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+<IscrizioneREA>
+<Ufficio>RM</Ufficio>
+<NumeroREA>1494076</NumeroREA>
+<CapitaleSociale>702983.00</CapitaleSociale>
+<StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>VIALE CARLO FORLANINI,71</Indirizzo>
+<CAP>20024</CAP>
+<Comune>GARBAGNATE MILANESE</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente>
+<TerzoIntermediarioOSoggettoEmittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>09771701001</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>Telepass S.p.A. - Patrimonio Destin</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+</TerzoIntermediarioOSoggettoEmittente>
+<SoggettoEmittente>TZ</SoggettoEmittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento>
+<TipoDocumento>TD01</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2026-01-23</Data>
+<Numero>0000000000015874</Numero>
+<ImportoTotaleDocumento>24.32</ImportoTotaleDocumento>
+<Causale>Codice cliente: 311846321</Causale>
+</DatiGeneraliDocumento>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<Descrizione>SERVIZIO SOSTE A RASO</Descrizione>
+<Quantita>1.00</Quantita>
+<PrezzoUnitario>24.32</PrezzoUnitario>
+<PrezzoTotale>24.32</PrezzoTotale>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N2.2</Natura>
+<AltriDatiGestionali>
+<TipoDato>SCONTRINO</TipoDato>
+</AltriDatiGestionali>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N2.2</Natura>
+<ImponibileImporto>24.32</ImponibileImporto>
+<Imposta>0.00</Imposta>
+<RiferimentoNormativo>ART.74</RiferimentoNormativo>
+</DatiRiepilogo>
+</DatiBeniServizi>
+<DatiPagamento>
+<CondizioniPagamento>TP02</CondizioniPagamento>
+<DettaglioPagamento>
+<Beneficiario>TELEPASS</Beneficiario>
+<ModalitaPagamento>MP19</ModalitaPagamento>
+<DataScadenzaPagamento>2026-01-23</DataScadenzaPagamento>
+<ImportoPagamento>24.32</ImportoPagamento>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

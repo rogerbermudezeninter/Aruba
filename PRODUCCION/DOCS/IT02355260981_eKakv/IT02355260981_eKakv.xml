@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02355260981</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>eKakv</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario><ContattiTrasmittente><Telefono>0309650688</Telefono><Email>abletech@pec.it</Email></ContattiTrasmittente>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>00758850358</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>00596150201</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>VIMEC SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Parri, 7</Indirizzo>
+        <CAP>42045</CAP>
+        <Comune>Luzzara</Comune>
+        <Provincia>RE</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>RE</Ufficio>
+        <NumeroREA>185748</NumeroREA>
+        <CapitaleSociale>1000000.00</CapitaleSociale>
+        <SocioUnico>SM</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE CARLO FORLANINI, 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+ <FatturaElettronicaBody>
+  <DatiGenerali>
+   <DatiGeneraliDocumento>
+    <TipoDocumento>TD02</TipoDocumento>
+    <Divisa>EUR</Divisa>
+    <Data>2026-02-27</Data>
+    <Numero>001725</Numero>
+    <ImportoTotaleDocumento>3328.00</ImportoTotaleDocumento>
+    <Causale>CONTRIBUTO CONAI ASSOLTO OVE DOVUTO</Causale>
+   </DatiGeneraliDocumento>
+   <DatiOrdineAcquisto>
+    <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+    <IdDocumento>AED768</IdDocumento>
+    <Data>2026-02-20</Data>
+    <CodiceCommessaConvenzione>AED768</CodiceCommessaConvenzione>
+   </DatiOrdineAcquisto>
+   <DatiTrasporto>
+    <IndirizzoResa>
+        <Indirizzo>VIA POMA 48</Indirizzo>
+        <CAP>20100</CAP>
+        <Comune>MILANO</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+    </IndirizzoResa>
+   </DatiTrasporto>
+  </DatiGenerali>
+  <DatiBeniServizi>
+   <DettaglioLinee>
+    <NumeroLinea>1</NumeroLinea>
+    <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+<CodiceArticolo><CodiceTipo>Codice articolo fornitore</CodiceTipo><CodiceValore>A65CURAED768</CodiceValore></CodiceArticolo>
+    <Descrizione>Anticipo per la fornitura Spesa</Descrizione>
+    <Quantita>1.00000000</Quantita>
+    <UnitaMisura>NR</UnitaMisura>
+    <PrezzoUnitario>3200.00000000</PrezzoUnitario>
+    <PrezzoTotale>3200.00000000</PrezzoTotale>
+    <AliquotaIVA>4.00</AliquotaIVA>
+   </DettaglioLinee>
+   <DatiRiepilogo>
+    <AliquotaIVA>4.00</AliquotaIVA>
+    <ImponibileImporto>3200.00</ImponibileImporto>
+    <Imposta>128.00</Imposta>
+    <EsigibilitaIVA>I</EsigibilitaIVA>
+    <RiferimentoNormativo>Iva  4%</RiferimentoNormativo>
+   </DatiRiepilogo>
+  </DatiBeniServizi>
+   <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-02-27</DataScadenzaPagamento>
+        <ImportoPagamento>3328.00</ImportoPagamento>
+        <IstitutoFinanziario>Banca Popolare dell'Emilia Rom</IstitutoFinanziario>
+        <IBAN>IT23X0538766360000001974789</IBAN>
+        <BIC>BPMOIT22XXX</BIC>
+        <CodicePagamento>Avvenuto</CodicePagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

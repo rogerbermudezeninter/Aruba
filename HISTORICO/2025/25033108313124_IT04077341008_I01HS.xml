@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><FatturaElettronica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" versione="FPR12" xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader xmlns="">
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>04077341008</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>I01HS</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>07242070964</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>07242070964</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>VEMAS LIFT SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>CORSO MAGENTA, 46</Indirizzo>
+        <CAP>20123</CAP>
+        <Comune>MILANO</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <Contatti>
+        <Telefono>0289750363</Telefono>
+        <Fax>0289769650</Fax>
+        <Email>info@vemaslift.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02187010232</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02187010232</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>GP ELEVATORI S.R.L</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Viale del Commercio , 18</Indirizzo>
+        <CAP>37064</CAP>
+        <Comune>POVEGLIANO VERONESE</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody xmlns="">
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-03-20</Data>
+        <Numero>250000431</Numero>
+        <ImportoTotaleDocumento>483.78</ImportoTotaleDocumento>
+        <Causale>Vendita</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <IdDocumento>19  cond TRIVELLIN P</IdDocumento>
+        <NumItem>12</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <IdDocumento>19  cond TRIVELLIN P</IdDocumento>
+        <NumItem>15</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <IdDocumento>19  cond TRIVELLIN P</IdDocumento>
+        <NumItem>3</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <IdDocumento>19  cond TRIVELLIN P</IdDocumento>
+        <NumItem>6</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <IdDocumento>19  cond TRIVELLIN P</IdDocumento>
+        <NumItem>9</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>N  16  cond MONTEPEL</IdDocumento>
+        <NumItem>3</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <IdDocumento>N  16  cond MONTEPEL</IdDocumento>
+        <NumItem>6</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>250000814</NumeroDDT>
+        <DataDDT>2025-03-10</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>250000870</NumeroDDT>
+        <DataDDT>2025-03-13</DataDDT>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>FUNE TRAZ.SEALE Ø 9 152F 8*19 AT DX</Descrizione>
+        <Quantita>30.00000000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <DataInizioPeriodo>2025-02-28</DataInizioPeriodo>
+        <DataFinePeriodo>2025-02-28</DataFinePeriodo>
+        <PrezzoUnitario>1.11000000</PrezzoUnitario>
+        <PrezzoTotale>33.30000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>F09152FDU1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>FUNE TRAZ.SEALE Ø 9 152F 8*19 AT SX</Descrizione>
+        <Quantita>30.00000000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <DataInizioPeriodo>2025-02-28</DataInizioPeriodo>
+        <DataFinePeriodo>2025-02-28</DataFinePeriodo>
+        <PrezzoUnitario>1.11000000</PrezzoUnitario>
+        <PrezzoTotale>33.30000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>F09152FSU1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>FUNE TRAZ.SEALE Ø 11 114F 6*19 AT DX</Descrizione>
+        <Quantita>80.00000000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <DataInizioPeriodo>2025-03-03</DataInizioPeriodo>
+        <DataFinePeriodo>2025-03-03</DataFinePeriodo>
+        <PrezzoUnitario>1.34000000</PrezzoUnitario>
+        <ScontoMaggiorazione>
+          <Tipo>SC</Tipo>
+          <Percentuale>20.00</Percentuale>
+        </ScontoMaggiorazione>
+        <PrezzoTotale>85.76000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>F11114FDU1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <Descrizione>FUNE TRAZ.SEALE Ø 11 114F 6*19 AT SX</Descrizione>
+        <Quantita>80.00000000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <DataInizioPeriodo>2025-03-03</DataInizioPeriodo>
+        <DataFinePeriodo>2025-03-03</DataFinePeriodo>
+        <PrezzoUnitario>1.34000000</PrezzoUnitario>
+        <ScontoMaggiorazione>
+          <Tipo>SC</Tipo>
+          <Percentuale>20.00</Percentuale>
+        </ScontoMaggiorazione>
+        <PrezzoTotale>85.76000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>F11114FSU1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <Descrizione>TIRANTE FUNE M16 Ø 9/11 L.400 ZNC/GALV EN 13411-7</Descrizione>
+        <Quantita>2.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-03-03</DataInizioPeriodo>
+        <DataFinePeriodo>2025-03-03</DataFinePeriodo>
+        <PrezzoUnitario>6.64000000</PrezzoUnitario>
+        <PrezzoTotale>13.28000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>CFM16400SM</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <Descrizione>TIRANTE FUNE M16 Ø 9/11 L.400+MOLLA ZNC/GALV EN 13411-7</Descrizione>
+        <Quantita>2.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-03-03</DataInizioPeriodo>
+        <DataFinePeriodo>2025-03-03</DataFinePeriodo>
+        <PrezzoUnitario>7.72000000</PrezzoUnitario>
+        <PrezzoTotale>15.44000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>CFM16400CM</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <Descrizione>FUNE LIMITATORE SEALE Ø 6 114F 6*19 AT GALV. DX</Descrizione>
+        <Quantita>55.00000000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <DataInizioPeriodo>2025-03-03</DataInizioPeriodo>
+        <DataFinePeriodo>2025-03-03</DataFinePeriodo>
+        <PrezzoUnitario>0.54000000</PrezzoUnitario>
+        <PrezzoTotale>29.70000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>F06114FDG1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+        <Descrizione>Spese di trasporto</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>80.00000000</PrezzoUnitario>
+        <PrezzoTotale>80.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+        <Descrizione>Spese di imballo</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>20.00000000</PrezzoUnitario>
+        <PrezzoTotale>20.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>396.54</ImponibileImporto>
+        <Imposta>87.24</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>IVA 22% DPR 633/72</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2025-03-20</DataRiferimentoTerminiPagamento>
+        <DataScadenzaPagamento>2025-04-30</DataScadenzaPagamento>
+        <ImportoPagamento>483.78</ImportoPagamento>
+        <IstitutoFinanziario>UNICREDIT SPA POVEGLIANO VERONESE</IstitutoFinanziario>
+        <ABI>02008</ABI>
+        <CAB>59670</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</FatturaElettronica>

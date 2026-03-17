@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ns0:FatturaElettronica xmlns:ns0="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02046570426</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>F16352</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>0000000</CodiceDestinatario>
+      <PECDestinatario>eninteritalia@legalmail.it</PECDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01961560123</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>DATA CONSULT S.R.L.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Piermarini 1/A</Indirizzo>
+        <CAP>21100</CAP>
+        <Comune>Varese</Comune>
+        <Provincia>VA</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>VA</Ufficio>
+        <NumeroREA>220828</NumeroREA>
+        <CapitaleSociale>11440.00</CapitaleSociale>
+        <SocioUnico>SM</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.r.l.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Viale Carlo Fontanini n.71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>Garbagnate Milanese</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02046570426</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Namirial S.p.A</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-28</Data>
+        <Numero>400</Numero>
+        <ImportoTotaleDocumento>3792.85</ImportoTotaleDocumento>
+        <Causale>Rif. Prestazione n. 909/775 del 16/02/2026</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Prestazione consulenziale di igiene industriale mediante definizione, esecuzione, archiviazione ed interpretazione di indicatori di rischio e/o di effetto metabolico quali strumenti per la definizione dell'idoneità del posto di lavoro e personale.Valutazione complessiva statistica dei dati provenienti dall'attività di sorveglianza sanitaria. Sopralluogo presso il Vs. insediamento produttivo in ottemperanza a quanto previsto dall' art.25 c.1 D.Lgs. 81/08, redazione del verbale. Rivalutazione ed adeguamento del PSA e del protocollo degli accertamenti periodici. Esame della documentazione aziendale. Preparazione dati per comunicazione annuale all'Inail sulla sorveglianza sanitaria dell'anno 2025. Accesso telematico al portale Inail, acquisizione e conservazione dell'attestato Inail dell'adempimento di cui all'art.40 c.1 D.Lgs 81/08 Invio di copia all'azienda da archiviare a disposizione degli enti preposti a vigilanza</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>nr</UnitaMisura>
+        <PrezzoUnitario>3108.90</PrezzoUnitario>
+        <PrezzoTotale>3108.90</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Prest. Accessorie: 1° Visite: 7 - Visite periodiche: 17 - Audiometrie: 21 - Spirometrie: 21 - Antitetaniche/altro: 4 - VDT: 3 - Sopralluogo: si - Alcol test: 21 - </Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>nr</UnitaMisura>
+        <PrezzoUnitario>0.00</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>3108.90</ImponibileImporto>
+        <Imposta>683.95</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+        <ImportoPagamento>3792.85</ImportoPagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</ns0:FatturaElettronica>

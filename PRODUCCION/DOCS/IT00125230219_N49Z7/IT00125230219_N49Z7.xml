@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+<FatturaElettronicaHeader>
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>00125230219</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>12406821</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>00125230219</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>00125230219</CodiceFiscale>
+<Anagrafica>
+<Denominazione>Wuerth S.r.l</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>Via Stazione 51</Indirizzo>
+<CAP>39044</CAP>
+<Comune>Egna</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+<IscrizioneREA>
+<Ufficio>BZ</Ufficio>
+<NumeroREA>BZ-56205</NumeroREA>
+<CapitaleSociale>25000000.00</CapitaleSociale>
+<SocioUnico>SU</SocioUnico>
+<StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+<Contatti>
+<Telefono>0471828000</Telefono>
+<Email>servizioclienti@wuerth.it</Email>
+</Contatti>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>Azienda ENINTER ITALIA S.R.L.</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>VIALE CARLO FORLANINI 71</Indirizzo>
+<CAP>20024</CAP>
+<Comune>GARBAGNATE MILANESE</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento>
+<TipoDocumento>TD24</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2026-02-26</Data>
+<Numero>4503868143</Numero>
+<ImportoTotaleDocumento>128.83</ImportoTotaleDocumento>
+<Causale>Contributo ambientale CONAI assolto</Causale>
+</DatiGeneraliDocumento>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+<IdDocumento>modena razzaboni</IdDocumento>
+</DatiOrdineAcquisto>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>9996</RiferimentoNumeroLinea>
+<RiferimentoNumeroLinea>9997</RiferimentoNumeroLinea>
+<IdDocumento>modena razzaboni</IdDocumento>
+</DatiOrdineAcquisto>
+<DatiDDT>
+<NumeroDDT>8834008932</NumeroDDT>
+<DataDDT>2026-02-26</DataDDT>
+<RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+</DatiDDT>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<CodiceArticolo>
+<CodiceTipo>AswArtFor</CodiceTipo>
+<CodiceValore>090344 180061  200</CodiceValore>
+</CodiceArticolo>
+<Descrizione>BUSSOLA A RETE SPIKE MAXI 18X95</Descrizione>
+<Quantita>20.00</Quantita>
+<UnitaMisura>PZ</UnitaMisura>
+<PrezzoUnitario>1.330000</PrezzoUnitario>
+<PrezzoTotale>26.600000</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+<AltriDatiGestionali>
+<TipoDato>COD_CLI</TipoDato>
+<RiferimentoTesto>511233427</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>NUM_ORD</TipoDato>
+<RiferimentoTesto>2260875329</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>IND_SPE</TipoDato>
+<RiferimentoTesto>VIA CESARE RAZZABONI 130 A 41122 MODENA</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>SCONTO_APP</TipoDato>
+<RiferimentoTesto>59%</RiferimentoTesto>
+</AltriDatiGestionali>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>2</NumeroLinea>
+<CodiceArticolo>
+<CodiceTipo>AswArtFor</CodiceTipo>
+<CodiceValore>0905461211961   10</CodiceValore>
+</CodiceArticolo>
+<Descrizione>BARRA-FIL-(W-VI-A S)-5.8-(A2K)-M12X135</Descrizione>
+<Quantita>40.00</Quantita>
+<UnitaMisura>PZ</UnitaMisura>
+<PrezzoUnitario>1.900000</PrezzoUnitario>
+<PrezzoTotale>76.000000</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+<AltriDatiGestionali>
+<TipoDato>COD_CLI</TipoDato>
+<RiferimentoTesto>511233427</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>NUM_ORD</TipoDato>
+<RiferimentoTesto>2260875329</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>IND_SPE</TipoDato>
+<RiferimentoTesto>VIA CESARE RAZZABONI 130 A 41122 MODENA</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>SCONTO_APP</TipoDato>
+<RiferimentoTesto>53%</RiferimentoTesto>
+</AltriDatiGestionali>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>9995</NumeroLinea>
+<CodiceArticolo>
+<CodiceTipo>AswArtFor</CodiceTipo>
+<CodiceValore>0996000120090    1</CodiceValore>
+</CodiceArticolo>
+<Descrizione>SERVIZIO ESPRESSO S24</Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>PZ</UnitaMisura>
+<PrezzoUnitario>0.000000</PrezzoUnitario>
+<PrezzoTotale>0.000000</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+<AltriDatiGestionali>
+<TipoDato>COD_CLI</TipoDato>
+<RiferimentoTesto>511233427</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>NUM_ORD</TipoDato>
+<RiferimentoTesto>8834008932</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>IND_SPE</TipoDato>
+<RiferimentoTesto>VIA CESARE RAZZABONI 130 A 41122 MODENA</RiferimentoTesto>
+</AltriDatiGestionali>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>9996</NumeroLinea>
+<CodiceArticolo>
+<CodiceTipo>AswArtFor</CodiceTipo>
+<CodiceValore>0996000150090    1</CodiceValore>
+</CodiceArticolo>
+<Descrizione>AFFRANCATURA</Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>PZ</UnitaMisura>
+<PrezzoUnitario>0.000000</PrezzoUnitario>
+<PrezzoTotale>0.000000</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+<AltriDatiGestionali>
+<TipoDato>COD_CLI</TipoDato>
+<RiferimentoTesto>511233427</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>NUM_ORD</TipoDato>
+<RiferimentoTesto>2260875329</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>IND_SPE</TipoDato>
+<RiferimentoTesto>VIA CESARE RAZZABONI 130 A 41122 MODENA</RiferimentoTesto>
+</AltriDatiGestionali>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>9997</NumeroLinea>
+<CodiceArticolo>
+<CodiceTipo>AswArtFor</CodiceTipo>
+<CodiceValore>0996000160090    1</CodiceValore>
+</CodiceArticolo>
+<Descrizione>SPESE-GESTIONE-INCASSO</Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>PZ</UnitaMisura>
+<PrezzoUnitario>3.000000</PrezzoUnitario>
+<PrezzoTotale>3.000000</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+<AltriDatiGestionali>
+<TipoDato>COD_CLI</TipoDato>
+<RiferimentoTesto>511233427</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>NUM_ORD</TipoDato>
+<RiferimentoTesto>2260875329</RiferimentoTesto>
+</AltriDatiGestionali>
+<AltriDatiGestionali>
+<TipoDato>IND_SPE</TipoDato>
+<RiferimentoTesto>VIA CESARE RAZZABONI 130 A 41122 MODENA</RiferimentoTesto>
+</AltriDatiGestionali>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>22.00</AliquotaIVA>
+<ImponibileImporto>105.60</ImponibileImporto>
+<Imposta>23.23</Imposta>
+</DatiRiepilogo>
+</DatiBeniServizi>
+<DatiPagamento>
+<CondizioniPagamento>TP02</CondizioniPagamento>
+<DettaglioPagamento>
+<ModalitaPagamento>MP12</ModalitaPagamento>
+<DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+<ImportoPagamento>128.83</ImportoPagamento>
+<IBAN>IT24W0310411700000000210039</IBAN>
+<BIC>DEUTITM1780</BIC>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

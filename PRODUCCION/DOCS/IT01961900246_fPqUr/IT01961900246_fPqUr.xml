@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns3:FatturaElettronica xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+    <FatturaElettronicaHeader>
+        <DatiTrasmissione>
+            <IdTrasmittente>
+                <IdPaese>IT</IdPaese>
+                <IdCodice>01961900246</IdCodice>
+            </IdTrasmittente>
+            <ProgressivoInvio>fPqUr</ProgressivoInvio>
+            <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+            <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+        </DatiTrasmissione>
+        <CedentePrestatore>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>12878470157</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>12878470157</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>Fastweb S.p.A.</Denominazione>
+                </Anagrafica>
+                <RegimeFiscale>RF01</RegimeFiscale>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>Piazza Adriano Olivetti</Indirizzo>
+                <NumeroCivico>1</NumeroCivico>
+                <CAP>20139</CAP>
+                <Comune>Milano</Comune>
+                <Provincia>MI</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+            <IscrizioneREA>
+                <Ufficio>MI</Ufficio>
+                <NumeroREA>12878470157</NumeroREA>
+                <CapitaleSociale>41344209.40</CapitaleSociale>
+                <SocioUnico>SU</SocioUnico>
+                <StatoLiquidazione>LN</StatoLiquidazione>
+            </IscrizioneREA>
+        </CedentePrestatore>
+        <CessionarioCommittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>01880020126</IdCodice>
+                </IdFiscaleIVA>
+                <Anagrafica>
+                    <Denominazione>ENINTER ITALIA SRL</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>VIALE CARLO FORLANINI</Indirizzo>
+                <NumeroCivico>71</NumeroCivico>
+                <CAP>20024</CAP>
+                <Comune>GARBAGNATE MILANESE</Comune>
+                <Provincia>MI</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CessionarioCommittente>
+    </FatturaElettronicaHeader>
+    <FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2026-01-15</Data>
+                <Numero>AS00079086</Numero>
+                <ImportoTotaleDocumento>5039.26</ImportoTotaleDocumento>
+                <Causale>Periodo fatturazione: 10 novembre 2025 - 09 gennaio 2026</Causale>
+            </DatiGeneraliDocumento>
+        </DatiGenerali>
+        <DatiBeniServizi>
+            <DettaglioLinee>
+                <NumeroLinea>1</NumeroLinea>
+                <Descrizione>Telefoni, tablet e altri dispositivi</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>636.84</PrezzoUnitario>
+                <PrezzoTotale>636.84</PrezzoTotale>
+                <AliquotaIVA>0.00</AliquotaIVA>
+                <Natura>N1</Natura>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>2</NumeroLinea>
+                <Descrizione>Contributi e servizi</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>20.00</PrezzoUnitario>
+                <PrezzoTotale>20.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>3</NumeroLinea>
+                <Descrizione>Contributi e servizi</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>-20.00</PrezzoUnitario>
+                <PrezzoTotale>-20.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>4</NumeroLinea>
+                <Descrizione>Spese spedizione, anticipi e bolli</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>2.50</PrezzoUnitario>
+                <PrezzoTotale>2.50</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>5</NumeroLinea>
+                <Descrizione>Contributi e servizi</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>26404.00</PrezzoUnitario>
+                <PrezzoTotale>26404.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>6</NumeroLinea>
+                <Descrizione>Traffico</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>6.17</PrezzoUnitario>
+                <PrezzoTotale>6.17</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>7</NumeroLinea>
+                <TipoCessionePrestazione>SC</TipoCessionePrestazione>
+                <Descrizione>Sconti</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>-24307.17</PrezzoUnitario>
+                <PrezzoTotale>-24307.17</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>8</NumeroLinea>
+                <Descrizione>Costi di Attivazione</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>50.00</PrezzoUnitario>
+                <PrezzoTotale>50.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>9</NumeroLinea>
+                <Descrizione>Ricariche</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>2306.00</PrezzoUnitario>
+                <PrezzoTotale>2306.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>10</NumeroLinea>
+                <TipoCessionePrestazione>SC</TipoCessionePrestazione>
+                <Descrizione>Sconti</Descrizione>
+                <Quantita>1.00</Quantita>
+                <PrezzoUnitario>-852.96</PrezzoUnitario>
+                <PrezzoTotale>-852.96</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DatiRiepilogo>
+                <AliquotaIVA>0.00</AliquotaIVA>
+                <Natura>N1</Natura>
+                <ImponibileImporto>636.84</ImponibileImporto>
+                <Imposta>0.00</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+                <RiferimentoNormativo>Fuori Campo Iva (pagamenti rateali)</RiferimentoNormativo>
+            </DatiRiepilogo>
+            <DatiRiepilogo>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <ImponibileImporto>2.50</ImponibileImporto>
+                <Imposta>0.55</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+                <RiferimentoNormativo>Aliquota ord. art.16 DPR633/72(Telefonia Mobile: Traffico, Attivazioni e Canoni, Servizi Opzionali)</RiferimentoNormativo>
+            </DatiRiepilogo>
+            <DatiRiepilogo>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <ImponibileImporto>2103.00</ImponibileImporto>
+                <Imposta>462.66</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+                <RiferimentoNormativo>Aliquota ordinaria art. 16 DPR633/72 (Rete Fissa, Servizi di Elaborazione e Trasmissione Dati)</RiferimentoNormativo>
+            </DatiRiepilogo>
+            <DatiRiepilogo>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <ImponibileImporto>1503.04</ImponibileImporto>
+                <Imposta>330.67</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+                <RiferimentoNormativo>IVA ass. Art74 c1 letD DPR 633/72 da Fastweb SpA PI 12878470157 fat. DM n.366/2000 art4 c1</RiferimentoNormativo>
+            </DatiRiepilogo>
+        </DatiBeniServizi>
+        <DatiPagamento>
+            <CondizioniPagamento>TP02</CondizioniPagamento>
+            <DettaglioPagamento>
+                <ModalitaPagamento>MP16</ModalitaPagamento>
+                <DataScadenzaPagamento>2026-02-04</DataScadenzaPagamento>
+                <ImportoPagamento>5039.26</ImportoPagamento>
+                <IstitutoFinanziario>BPER BANCA S.P.A., AGENZIA N.3 MODENA</IstitutoFinanziario>
+            </DettaglioPagamento>
+        </DatiPagamento>
+    </FatturaElettronicaBody>
+</ns3:FatturaElettronica>

@@ -1,0 +1,30 @@
+{
+  "username": "FEP.EN1NT3R2026",
+  "password": "ENinter_2026",
+  "download_path": "C:\\workspace\\Aruba\\DOCS", 
+  "is_production": true,
+  "receiver_country": "IT",
+  "receiver_vatcode": "01880020126",
+  "sql_server": {
+    "server": "192.168.199.196",
+    "database": "ERPCompras",
+    "username": "ErpCompras",
+    "password": "vaQA8QxGx755Th6K"
+  },
+  "documents_network_path": "\\\\192.168.199.100\\FilesERP\\DocumentosProveedores70\\Facturas",
+  "email": {
+    "provider": "arsys",
+    "smtp_server": "smtp.eninter.com",
+    "smtp_port": 25,
+    "use_tls": true,
+    "use_ssl": false,
+    "username": "notificacionesinternas@eninter.com",
+    "password": "NoW89Hk",
+    "from_email": "notificacionesinternas@eninter.com",
+    "to_emails": ["carolinagamez@eninter.com", "alexrodrigo@eninter.com", "marikacassano@eninter.it", "marcoverganti@eninter.it"],
+    "cc_emails": ["danielamat@eninter.com", "rogerbermudez@eninter.com"],
+    "language": "it"
+  }
+}
+
+

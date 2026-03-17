@@ -1,0 +1,9 @@
+{
+  "email": {
+    "provider": "arsys",
+    "username": "tu_email@tudominio.com",
+    "password": "tu_password",
+    "from_email": "tu_email@tudominio.com",
+    "to_emails": ["destinatario1@empresa.com", "destinatario2@empresa.com"]
+  }
+}

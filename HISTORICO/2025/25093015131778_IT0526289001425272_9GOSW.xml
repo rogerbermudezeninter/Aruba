@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FatturaElettronica versione="FPR12" xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader xmlns="">
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>04494960968</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>10829119</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+      <ContattiTrasmittente>
+        <Telefono>0238093552</Telefono>
+        <Email>trksrl@lamiapec.it</Email>
+      </ContattiTrasmittente>
+            
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>04494960968</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>04494960968</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>TRK Srl</Denominazione>
+          <CodEORI>IT04494960968</CodEORI>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Vincenzo Monti, 51</Indirizzo>
+        <CAP>20123</CAP>
+        <Comune>Milano</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>MI</Ufficio>
+        <NumeroREA>1752348</NumeroREA>
+        <CapitaleSociale>10000.00</CapitaleSociale>
+        <SocioUnico>SU</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>0238093552</Telefono>
+        <Fax>0238093287</Fax>
+        <Email>trksrl@lamiapec.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02187010232</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>GP ELEVATORI S.r.l.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>18 Viale del Commercio</Indirizzo>
+        <CAP>37064</CAP>
+        <Comune>Verona</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+
+
+  <FatturaElettronicaBody xmlns="">
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-07-29</Data>
+        <Numero>IT2326809</Numero>
+        <ImportoTotaleDocumento>    122.00</ImportoTotaleDocumento>
+        <Arrotondamento>0.00</Arrotondamento>
+        <Causale>SERVIZI CONTRATTUALI FORNITI</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>IT2326809</IdDocumento>
+        <Data>2025-07-29</Data>
+        <NumItem>1</NumItem>
+      </DatiOrdineAcquisto>
+    </DatiGenerali>
+        <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Custom</CodiceTipo>
+          <CodiceValore>CANONE-SERVIZIO</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>C2508-3308906 - Smontaggi FE482EP_04/09/2025 10:00  -  C2508-3308906</Descrizione>
+        <Quantita>1.000</Quantita>
+        <PrezzoUnitario>100.00000000</PrezzoUnitario>
+        <PrezzoTotale>100.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        
+        <SpeseAccessorie>0.00</SpeseAccessorie>
+        <ImponibileImporto>100.00</ImponibileImporto>
+        <Imposta>22.00</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>Iva 22 vendite</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <Beneficiario>TRK Srl</Beneficiario>
+        <ModalitaPagamento>MP09</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2025-07-29</DataRiferimentoTerminiPagamento>
+        <GiorniTerminiPagamento>30</GiorniTerminiPagamento>
+        <DataScadenzaPagamento>2025-08-28</DataScadenzaPagamento>
+        <ImportoPagamento>122.00</ImportoPagamento>
+        <IstitutoFinanziario>Banca Nazionale Del Lavoro S.P.A. (In Forma Contratta BNL S.P.A.)</IstitutoFinanziario>
+        <IBAN>IT44A0100501600000000019379</IBAN>
+        <ABI>05696</ABI>
+        <CAB>01622</CAB>
+        <BIC>BNLIITRRXXX</BIC>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</FatturaElettronica>

@@ -1,0 +1,11 @@
+{
+  "email": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "tu_email@gmail.com",
+    "password": "tu_password_app",
+    "from_email": "tu_email@gmail.com",
+    "to_emails": ["destinatario1@empresa.com", "destinatario2@empresa.com"],
+    "use_tls": true
+  }
+}

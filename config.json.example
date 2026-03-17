@@ -1,0 +1,18 @@
+{
+  "username": "tu_usuario_aruba",
+  "password": "tu_contraseña_aruba",
+  "download_path": "",
+  "is_production": true,
+  "receiver_country": "",
+  "receiver_vatcode": "",
+  "import_path": "",
+  "sql_server": {
+    "connection_string": "",
+    "server": "tu_servidor_sql",
+    "database": "tu_base_datos",
+    "username": "tu_usuario_sql",
+    "password": "tu_contraseña_sql"
+  }
+}
+
+

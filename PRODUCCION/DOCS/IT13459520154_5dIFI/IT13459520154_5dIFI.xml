@@ -1,0 +1,177 @@
+<?xml version="1.0"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>13459520154</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>8474</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+			<ContattiTrasmittente>
+				<Telefono>0341450007</Telefono>
+				<Email>amministrazione@cmf-frigerio.it</Email>
+			</ContattiTrasmittente>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>02028460133</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>02028460133</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>CMF SRL </Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA G.VERDI 3</Indirizzo>
+				<CAP>23843</CAP>
+				<Comune>DOLZAGO</Comune>
+				<Provincia>LC</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<Contatti>
+				<Telefono>0341450007</Telefono>
+				<Fax>0341451316</Fax>
+				<Email>amministrazione@cmf-frigerio.it</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA SRL </Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE CARLO FORLANINI 71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+		<TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>13459520154</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Open Source Italia S.r.l.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD24</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-02-27</Data>
+				<Numero>339</Numero>
+				<ImportoTotaleDocumento>651.48</ImportoTotaleDocumento>
+				<Causale>FATTURA DIFFERITA</Causale>
+				<Causale>** CONTRIBUTO AMBIENTALE CONAI ASSOLTO OVE DOVUTO **</Causale>
+			</DatiGeneraliDocumento>
+			<DatiOrdineAcquisto>
+				<RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+				<IdDocumento>388</IdDocumento>
+				<Data>2026-02-19</Data>
+				<NumItem>1</NumItem>
+			</DatiOrdineAcquisto>
+			<DatiOrdineAcquisto>
+				<RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+				<IdDocumento>388</IdDocumento>
+				<Data>2026-02-19</Data>
+				<NumItem>2</NumItem>
+			</DatiOrdineAcquisto>
+			<DatiOrdineAcquisto>
+				<RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+				<IdDocumento>388</IdDocumento>
+				<Data>2026-02-19</Data>
+				<NumItem>3</NumItem>
+			</DatiOrdineAcquisto>
+			<DatiDDT>
+				<NumeroDDT>VEN/339</NumeroDDT>
+				<DataDDT>2026-02-26</DataDDT>
+				<RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+			</DatiDDT>
+			<DatiDDT>
+				<NumeroDDT>VEN/339</NumeroDDT>
+				<DataDDT>2026-02-26</DataDDT>
+				<RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+			</DatiDDT>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<Descrizione>DDT N. VEN-339 26/02/2026</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<Descrizione>ORD.CLI. IM-388 19/02/2026</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>3</NumeroLinea>
+				<Descrizione>R015-23 NOVARA VIA ROMA 17</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>4</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE</CodiceTipo>
+					<CodiceValore>06.09/000655</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>KIT SOSTITUZIONE FORSID-MONITOR SEMIAUTOMATICO</Descrizione>
+				<Quantita>6.00</Quantita>
+				<UnitaMisura>N.</UnitaMisura>
+				<PrezzoUnitario>84.00</PrezzoUnitario>
+				<PrezzoTotale>504.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>5</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE</CodiceTipo>
+					<CodiceValore>TRASPORTO</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>SPESE DI TRASPORTO</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>N.</UnitaMisura>
+				<PrezzoUnitario>30.00</PrezzoUnitario>
+				<PrezzoTotale>30.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>6</NumeroLinea>
+				<Descrizione>Riepilogo nomenclature
+Nomenclatura: 84313100 P.Lordo (Kg): 0,000 P.Netto (Kg): 0,000 Numero colli: 0</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<SpeseAccessorie>0.00</SpeseAccessorie>
+				<ImponibileImporto>534.00</ImponibileImporto>
+				<Imposta>117.48</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+				<ImportoPagamento>651.48</ImportoPagamento>
+				<IstitutoFinanziario>BANCO BPM S.P.A. LEGNANO</IstitutoFinanziario>
+				<ABI>05034</ABI>
+				<CAB>20211</CAB>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

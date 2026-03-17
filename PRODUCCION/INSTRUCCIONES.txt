@@ -1,0 +1,116 @@
+================================================================================
+INSTRUCCIONES RAPIDAS DE INSTALACION Y EJECUCION
+================================================================================
+
+1. INSTALAR DEPENDENCIAS
+   ---------------------
+   Abrir PowerShell o CMD en esta carpeta y ejecutar:
+   
+   pip install -r requirements.txt
+   
+   O manualmente:
+   pip install requests pyodbc pymssql
+
+
+2. VERIFICAR CONFIGURACION
+   ------------------------
+   Antes de ejecutar en produccion, verificar que todo funciona:
+   
+   python test_produccion.py
+   
+   Este script verifica:
+   - Que todos los modulos se pueden importar
+   - Que la configuracion es correcta
+   - Que la conexion a Aruba funciona
+   - Que la conexion a SQL Server funciona
+   - Que las rutas estan accesibles
+
+
+3. CONFIGURAR config.json
+   -----------------------
+   IMPORTANTE: Usar config.json.example como base y reemplazar con credenciales reales.
+   
+   Verificar que config.json tiene las credenciales correctas:
+   - Usuario y password de Aruba
+   - Configuracion de SQL Server
+   - Rutas de descarga y red
+   - Configuracion de email (OPCIONAL):
+     Se soportan dos proveedores: Arsys y Office365
+     
+     Para Office365:
+     {
+       "provider": "office365",
+       "username": "tu_email@empresa.com",
+       "password": "tu_password_app",  // Contraseña de aplicación
+       "from_email": "tu_email@empresa.com",
+       "to_emails": ["destinatario@empresa.com"],
+       "cc_emails": ["copia@empresa.com"],  // Opcional
+       "language": "it"  // "es" (español) o "it" (italiano)
+     }
+     
+     Para Arsys:
+     {
+       "provider": "arsys",
+       "username": "tu_email@tudominio.com",
+       "password": "tu_password",
+       "from_email": "tu_email@tudominio.com",
+       "to_emails": ["destinatario@empresa.com"],
+       "cc_emails": ["copia@empresa.com"],  // Opcional
+       "language": "it"  // "es" (español) o "it" (italiano)
+     }
+     
+     Si no se configura email, el script funcionara normalmente pero no enviara notificaciones.
+
+
+4. EJECUTAR EN PRODUCCION
+   -----------------------
+   Ejecucion manual:
+   
+   python aruba_produccion.py
+   
+   El script busca automaticamente facturas de los ultimos 7 dias.
+
+
+5. PROGRAMAR EN TASK SCHEDULER (Windows)
+   ---------------------------------------
+   1. Abrir "Programador de tareas" (Task Scheduler)
+   2. Crear nueva tarea basica
+   3. Configurar:
+      - Nombre: Importacion Facturas Aruba
+      - Trigger: Diario (o segun necesidad)
+      - Accion: Iniciar un programa
+      - Programa: python.exe
+      - Argumentos: aruba_produccion.py
+      - Iniciar en: [Ruta completa de esta carpeta PRODUCCION]
+   
+   Ejemplo de "Iniciar en":
+   C:\workspace\Aruba\PRODUCCION
+
+
+NOTAS IMPORTANTES:
+------------------
+- El script SIEMPRE busca los ultimos 7 dias
+- NO usa DownloadedInvoices.txt (el stored procedure maneja duplicados)
+- Se puede ejecutar diariamente sin problemas
+- Los archivos .zip se excluyen automaticamente
+- Los documentos se copian automaticamente a la red
+- Envia email automatico con resumen al finalizar (si esta configurado)
+
+
+ARCHIVOS INCLUIDOS:
+-------------------
+- aruba_produccion.py       : Script principal
+- aruba_downloader.py        : Modulo para descargar de Aruba
+- fpa_importer.py            : Modulo para importar a SQL Server
+- email_notifier.py          : Modulo para enviar emails
+- config.json.example        : Ejemplo de configuracion (usar como base)
+- config.json                : Configuracion real (crear desde ejemplo)
+- test_produccion.py         : Script de verificacion
+- test_email.py              : Script de prueba de email
+- requirements.txt           : Dependencias Python
+- README_PRODUCCION.md       : Documentacion completa
+- ARCHIVOS_PRODUCCION.txt    : Lista de archivos
+- CHECKLIST_PRODUCCION.txt   : Checklist para entrega a sistemas
+
+
+Para mas detalles, consultar README_PRODUCCION.md

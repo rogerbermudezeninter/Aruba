@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FatturaElettronica versione="FPR12" xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader xmlns="">
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>04494960968</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>443223</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+      <ContattiTrasmittente>
+        <Telefono>0238093552</Telefono>
+        <Email>trksrl@lamiapec.it</Email>
+      </ContattiTrasmittente>
+            
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>04494960968</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>04494960968</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>TRK Srl</Denominazione>
+          <CodEORI>IT04494960968</CodEORI>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Vincenzo Monti, 51</Indirizzo>
+        <CAP>20123</CAP>
+        <Comune>Milano</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>MI</Ufficio>
+        <NumeroREA>1752348</NumeroREA>
+        <CapitaleSociale>10000.00</CapitaleSociale>
+        <SocioUnico>SU</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>0238093552</Telefono>
+        <Fax>0238093287</Fax>
+        <Email>trksrl@lamiapec.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02187010232</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>GP ELEVATORI S.r.l.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>18 Viale del Commercio</Indirizzo>
+        <CAP>37064</CAP>
+        <Comune>Verona</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+
+
+  <FatturaElettronicaBody xmlns="">
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-10-01</Data>
+        <Numero>CI_443223</Numero>
+        <ImportoTotaleDocumento>145.94</ImportoTotaleDocumento>
+        <Arrotondamento>0.00</Arrotondamento>
+        <Causale>SERVIZI CONTRATTUALI FORNITI</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>CI_443223</IdDocumento>
+        <Data>2025-10-01</Data>
+        <NumItem>2</NumItem>
+      </DatiOrdineAcquisto>
+    </DatiGenerali>
+        <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Custom</CodiceTipo>
+          <CodiceValore>CANONE-SERVIZIO</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Connected Fleet Premium 1/10/2025 - 31/10/2025 202001071200</Descrizione>
+        <Quantita>2.000</Quantita>
+        <PrezzoUnitario>20.0500000</PrezzoUnitario>
+        <PrezzoTotale>40.1000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Custom</CodiceTipo>
+          <CodiceValore>CANONE-SERVIZIO</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Connected Fleet Premium 1/10/2025 - 31/10/2025 201817011451</Descrizione>
+        <Quantita>7.000</Quantita>
+        <PrezzoUnitario>11.3600000</PrezzoUnitario>
+        <PrezzoTotale>79.5200000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        
+        <SpeseAccessorie>0.00</SpeseAccessorie>
+        <ImponibileImporto>119.62</ImponibileImporto>
+        <Imposta>26.32</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>Iva 22.00 vendite</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <Beneficiario>TRK Srl</Beneficiario>
+        <ModalitaPagamento>MP09</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2025-10-01</DataRiferimentoTerminiPagamento>
+        <GiorniTerminiPagamento>30</GiorniTerminiPagamento>
+        <DataScadenzaPagamento>2025-10-31</DataScadenzaPagamento>
+        <ImportoPagamento>145.93</ImportoPagamento>
+        <IstitutoFinanziario>Banca Nazionale Del Lavoro S.P.A. (In Forma Contratta BNL S.P.A.)</IstitutoFinanziario>
+        <IBAN>IT44A0100501600000000019379</IBAN>
+        <ABI>05696</ABI>
+        <CAB>01622</CAB>
+        <BIC>BNLIITRRXXX</BIC>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</FatturaElettronica>

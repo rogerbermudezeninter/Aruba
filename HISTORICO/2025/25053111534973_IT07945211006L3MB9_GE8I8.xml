@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><FatturaElettronica xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" versione="FPR12">
+<FatturaElettronicaHeader xmlns="">
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>07945211006</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>KSMOy</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+</DatiTrasmissione>
+<CedentePrestatore>
+            <DatiAnagrafici xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>02642040238</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>02642040238</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>EVIT S.R.L.</Denominazione>
+                </Anagrafica>
+                <RegimeFiscale>RF01</RegimeFiscale>
+            </DatiAnagrafici>
+            <Sede xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+                <Indirizzo>STRADA DELL' ALPO 20</Indirizzo>
+                <CAP>37136</CAP>
+                <Comune>VERONA</Comune>
+                <Provincia>VR</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+            <IscrizioneREA xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+                <Ufficio>VR</Ufficio>
+                <NumeroREA>0251849</NumeroREA>
+                <CapitaleSociale>50000.00</CapitaleSociale>
+                <SocioUnico>SM</SocioUnico>
+                <StatoLiquidazione>LN</StatoLiquidazione>
+            </IscrizioneREA>
+            <Contatti xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+                <Telefono>0458203639</Telefono>
+                <Fax>0458231175</Fax>
+                <Email>revisioni@evitsrl.it</Email>
+            </Contatti>
+        </CedentePrestatore>
+<CessionarioCommittente>
+            <DatiAnagrafici xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>02187010232</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>02187010232</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>GP ELEVATORI SRL</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+            <Sede xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+                <Indirizzo>VIALE DEL COMMERCIO 18</Indirizzo>
+                <CAP>37064</CAP>
+                <Comune>POVEGLIANO VERONESE</Comune>
+                <Provincia>VR</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CessionarioCommittente>
+<TerzoIntermediarioOSoggettoEmittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>02619140391</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>02619140391</CodiceFiscale>
+<Anagrafica>
+<Denominazione>M.M.B. S.R.L.</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+</TerzoIntermediarioOSoggettoEmittente>
+<SoggettoEmittente>TZ</SoggettoEmittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody xmlns="">
+        <DatiGenerali xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2025-05-29</Data>
+                <Numero>1069/R</Numero>
+                <ImportoTotaleDocumento>78.30</ImportoTotaleDocumento>
+            </DatiGeneraliDocumento>
+        </DatiGenerali>
+        <DatiBeniServizi xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+            <DettaglioLinee>
+                <NumeroLinea>5</NumeroLinea>
+                <Descrizione>Targa: FW536VW - Fabbrica e tipo: OPEL VIVARO «B» - KM: 156.900</Descrizione>
+                <PrezzoUnitario>0.00</PrezzoUnitario>
+                <PrezzoTotale>0.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>1</NumeroLinea>
+                <Descrizione>REVISIONE</Descrizione>
+                <PrezzoUnitario>0.00</PrezzoUnitario>
+                <PrezzoTotale>0.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>2</NumeroLinea>
+                <Descrizione>REVISIONE PERIODICA OBBLIGATORIA</Descrizione>
+                <Quantita>1.00</Quantita>
+                <UnitaMisura>NR</UnitaMisura>
+                <PrezzoUnitario>54.95</PrezzoUnitario>
+                <PrezzoTotale>54.95</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>3</NumeroLinea>
+                <Descrizione>VERSAMENTO MCTC</Descrizione>
+                <Quantita>1.00</Quantita>
+                <UnitaMisura>NR</UnitaMisura>
+                <PrezzoUnitario>10.20</PrezzoUnitario>
+                <PrezzoTotale>10.20</PrezzoTotale>
+                <AliquotaIVA>0.00</AliquotaIVA>
+                <Natura>N1</Natura>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>4</NumeroLinea>
+                <Descrizione>COMMISSIONI PER PAGAMENTO DIRITTI</Descrizione>
+                <Quantita>1.00</Quantita>
+                <UnitaMisura>NR</UnitaMisura>
+                <PrezzoUnitario>1.06</PrezzoUnitario>
+                <PrezzoTotale>1.06</PrezzoTotale>
+                <AliquotaIVA>0.00</AliquotaIVA>
+                <Natura>N1</Natura>
+            </DettaglioLinee>
+            <DatiRiepilogo>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <ImponibileImporto>54.95</ImponibileImporto>
+                <Imposta>12.09</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+            </DatiRiepilogo>
+            <DatiRiepilogo>
+                <AliquotaIVA>0.00</AliquotaIVA>
+                <Natura>N1</Natura>
+                <ImponibileImporto>11.26</ImponibileImporto>
+                <Imposta>0.00</Imposta>
+                <RiferimentoNormativo>Escluso Art.15 DPR633/72</RiferimentoNormativo>
+            </DatiRiepilogo>
+        </DatiBeniServizi>
+        <DatiPagamento xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+            <CondizioniPagamento>TP02</CondizioniPagamento>
+            <DettaglioPagamento>
+                <ModalitaPagamento>MP01</ModalitaPagamento>
+                <DataScadenzaPagamento>2025-05-29</DataScadenzaPagamento>
+                <ImportoPagamento>78.30</ImportoPagamento>
+            </DettaglioPagamento>
+        </DatiPagamento>
+    </FatturaElettronicaBody>
+<ds:Signature Id="id-584ac42f37e406e06f416cdf1e859ecb"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="r-id-584ac42f37e406e06f416cdf1e859ecb-1" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><dsig-filter2:XPath xmlns:dsig-filter2="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</dsig-filter2:XPath></ds:Transform><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>PLU6YSYlkbViA7UAAs4XNvvVzUud8I85mv6HImo3OcE=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xades-id-584ac42f37e406e06f416cdf1e859ecb"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>LLpeyP/o8BX2Y5G3vZY98h/2Zm7zqxaV/oFHFkkRZe0=</ds:DigestValue></ds:Reference><ds:Reference URI="#keyInfo-id-584ac42f37e406e06f416cdf1e859ecb"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>4nIiOnTAJriRsCp6/rUdQ6LNr1cspdNUL4KYDMzDXJ4=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="value-id-584ac42f37e406e06f416cdf1e859ecb">fY7NjHoRVrzOJZI16hkUUNSpj8ym/hy1KKB+zHl5IZlXQFgto5Wi4Q8MDaZWFJZbEcwqfn9/cuyEmcUCUQd+v7W3uk2lNyxNMddPxVQlAZQgp2NCqJYCc+BtBKqNKImEvtdVxP1p0k/o6vrKNIqTWEvXL/X/FMMoHuLvPb25gdGZiTkAIB5m6H1/mm6Rb9owLZrjPeQ+SV/MeZGbUCv1/weEmXsl5+9N+9kPY5lQCvCDrJy7Ji6pvWs0iT1LUVHwuE+gtzkgOdtPBl9/JprIV44Z7XfXe+puv11PdXBXfy84uxT2qinDlQ0bEnNMSkA00QDNQSf2LaXqbVntlN5CxQ==</ds:SignatureValue><ds:KeyInfo Id="keyInfo-id-584ac42f37e406e06f416cdf1e859ecb"><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#id-584ac42f37e406e06f416cdf1e859ecb"><xades:SignedProperties Id="xades-id-584ac42f37e406e06f416cdf1e859ecb"><xades:SignedSignatureProperties><xades:SigningTime>2025-05-29T14:17:30Z</xades:SigningTime><xades:SigningCertificateV2><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>dS3wpDqLH0dSymvHyIYA/F50z39zh9K/dASiK0c3Pkk=</ds:DigestValue></xades:CertDigest><xades:IssuerSerialV2>MIG0MIGrpIGoMIGlMQswCQYDVQQGEwJJVDEYMBYGA1UECgwPSW5mb0NlcnQgUy5wLkEuMSkwJwYDVQQLDCBRdWFsaWZpZWQgVHJ1c3QgU2VydmljZSBQcm92aWRlcjEaMBgGA1UEYQwRVkFUSVQtMDc5NDUyMTEwMDYxNTAzBgNVBAMMLEluZm9DZXJ0IFF1YWxpZmllZCBFbGVjdHJvbmljIFNpZ25hdHVyZSBDQSAzAgQBA8il</xades:IssuerSerialV2></xades:Cert></xades:SigningCertificateV2></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#r-id-584ac42f37e406e06f416cdf1e859ecb-1"><xades:MimeType>application/octet-stream</xades:MimeType></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FatturaElettronica>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+<FatturaElettronicaHeader>
+  <DatiTrasmissione>
+    <IdTrasmittente>
+      <IdPaese>IT</IdPaese>
+      <IdCodice>04839740489</IdCodice>
+    </IdTrasmittente>
+    <ProgressivoInvio>001B70675E</ProgressivoInvio>
+    <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+    <CodiceDestinatario>0000000</CodiceDestinatario>
+  </DatiTrasmissione>
+  <CedentePrestatore>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>13455940158</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>97081660157</CodiceFiscale>
+      <Anagrafica>
+        <Denominazione>BNP PARIBAS LEASE GROUP SA</Denominazione>
+      </Anagrafica>
+      <RegimeFiscale>RF01</RegimeFiscale>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>PIAZZA LINA BO BARDI</Indirizzo>
+      <NumeroCivico>3</NumeroCivico>
+      <CAP>20124</CAP>
+      <Comune>Milano</Comune>
+      <Provincia>MI</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+    <IscrizioneREA>
+      <Ufficio>MI</Ufficio>
+      <NumeroREA>MI - 1649804</NumeroREA>
+      <CapitaleSociale>285079248.00</CapitaleSociale>
+      <SocioUnico>SU</SocioUnico>
+      <StatoLiquidazione>LN</StatoLiquidazione>
+    </IscrizioneREA>
+    <Contatti>
+      <Telefono>02673331</Telefono>
+      <Fax>0267333400</Fax>
+    </Contatti>
+  </CedentePrestatore>
+  <CessionarioCommittente>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01880020126</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>01880020126</CodiceFiscale>
+      <Anagrafica>
+        <Denominazione>ENINTER ITALIA S.R.L. </Denominazione>
+      </Anagrafica>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA XX SETTEMBRE 30</Indirizzo>
+      <CAP>20025</CAP>
+      <Comune>LEGNANO</Comune>
+      <Provincia>MI</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+  </CessionarioCommittente>
+</FatturaElettronicaHeader><FatturaElettronicaBody>
+  <DatiGenerali>
+    <DatiGeneraliDocumento>
+      <TipoDocumento>TD01</TipoDocumento>
+      <Divisa>EUR</Divisa>
+      <Data>2026-02-23</Data>
+      <Numero>JNB49889</Numero>
+      <ImportoTotaleDocumento>171.65</ImportoTotaleDocumento>
+      <Causale>Contratto di: Locazione Operativa Cliente: 11787906 Codice fiscale: 0000001880020126 Partita IVA: IT01880020126 Locatario:  </Causale>
+    </DatiGeneraliDocumento>
+    <DatiContratto>
+      <IdDocumento>A1C72151</IdDocumento>
+    </DatiContratto>
+  </DatiGenerali>
+  <DatiBeniServizi>
+    <DettaglioLinee>
+      <NumeroLinea>1</NumeroLinea>
+      <Descrizione>N. ctr:A1C72151 Lotto:1 Canone (rif. Interno FLL 38T07316) dal 2026-03-15 al 2026-06-14</Descrizione>
+      <DataInizioPeriodo>2026-03-15</DataInizioPeriodo>
+      <DataFinePeriodo>2026-06-14</DataFinePeriodo>
+      <PrezzoUnitario>132.65</PrezzoUnitario>
+      <PrezzoTotale>132.65</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <RiferimentoAmministrazione>A1C72151</RiferimentoAmministrazione>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>2</NumeroLinea>
+      <Descrizione>Servizio Assicurativo Sinistri Bene IT OPZIONE BENI FISSI OFFICE dal 2026-03-15 al 2026-06-14</Descrizione>
+      <DataInizioPeriodo>2026-03-15</DataInizioPeriodo>
+      <DataFinePeriodo>2026-06-14</DataFinePeriodo>
+      <PrezzoUnitario>2.35</PrezzoUnitario>
+      <PrezzoTotale>2.35</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <RiferimentoAmministrazione>A1C72151</RiferimentoAmministrazione>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>3</NumeroLinea>
+      <Descrizione>EASY PACK (rif interno FPS 38T07317)</Descrizione>
+      <PrezzoUnitario>5.70</PrezzoUnitario>
+      <PrezzoTotale>5.70</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <RiferimentoAmministrazione>A1C72151</RiferimentoAmministrazione>
+    </DettaglioLinee>
+    <DatiRiepilogo>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <ImponibileImporto>140.70</ImponibileImporto>
+      <Imposta>30.95</Imposta>
+      <EsigibilitaIVA>I</EsigibilitaIVA>
+      <RiferimentoNormativo>Imponibile</RiferimentoNormativo>
+    </DatiRiepilogo>
+  </DatiBeniServizi>
+  <DatiPagamento>
+    <CondizioniPagamento>TP02</CondizioniPagamento>
+    <DettaglioPagamento>
+      <ModalitaPagamento>MP19</ModalitaPagamento>
+      <DataScadenzaPagamento>2026-03-15</DataScadenzaPagamento>
+      <ImportoPagamento>171.65</ImportoPagamento>
+      <IstitutoFinanziario>BANCO POPOLARE SOC.COOP.</IstitutoFinanziario>
+      <IBAN>IT88A0503420211000000097092</IBAN>
+    </DettaglioPagamento>
+  </DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns3:FatturaElettronica xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+    <FatturaElettronicaHeader>
+        <DatiTrasmissione>
+            <IdTrasmittente>
+                <IdPaese>IT</IdPaese>
+                <IdCodice>01961900246</IdCodice>
+            </IdTrasmittente>
+            <ProgressivoInvio>fucUJ</ProgressivoInvio>
+            <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+            <CodiceDestinatario>0000000</CodiceDestinatario>
+        </DatiTrasmissione>
+        <CedentePrestatore>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>08539010010</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>93026890017</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>VODAFONE ITALIA S.p.A.</Denominazione>
+                </Anagrafica>
+                <RegimeFiscale>RF08</RegimeFiscale>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>Via Jervis</Indirizzo>
+                <NumeroCivico>13</NumeroCivico>
+                <CAP>10015</CAP>
+                <Comune>Ivrea</Comune>
+                <Provincia>TO</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+            <IscrizioneREA>
+                <Ufficio>TO</Ufficio>
+                <NumeroREA>974956</NumeroREA>
+                <CapitaleSociale>2305099887.30</CapitaleSociale>
+                <SocioUnico>SM</SocioUnico>
+                <StatoLiquidazione>LN</StatoLiquidazione>
+            </IscrizioneREA>
+            <Contatti>
+                <Telefono>+3901256230</Telefono>
+                <Fax>+3901256247</Fax>
+            </Contatti>
+        </CedentePrestatore>
+        <CessionarioCommittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>02187010232</IdCodice>
+                </IdFiscaleIVA>
+                <Anagrafica>
+                    <Denominazione>GP ELEVATORI SRL</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>VIALE DEL COMMERCIO</Indirizzo>
+                <NumeroCivico>18</NumeroCivico>
+                <CAP>37064</CAP>
+                <Comune>POVEGLIANO VERONESE</Comune>
+                <Provincia>VR</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CessionarioCommittente>
+    </FatturaElettronicaHeader>
+    <FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2025-11-26</Data>
+                <Numero>2504208043</Numero>
+                <ImportoTotaleDocumento>1060.00</ImportoTotaleDocumento>
+                <Causale>Num. SIM Master: 3453383070</Causale>
+            </DatiGeneraliDocumento>
+        </DatiGenerali>
+        <DatiBeniServizi>
+            <DettaglioLinee>
+                <NumeroLinea>1</NumeroLinea>
+                <Descrizione>Ricarica di importo 5.00</Descrizione>
+                <Quantita>212.00</Quantita>
+                <UnitaMisura>SIM</UnitaMisura>
+                <DataInizioPeriodo>2025-11-26</DataInizioPeriodo>
+                <PrezzoUnitario>4.09834906</PrezzoUnitario>
+                <PrezzoTotale>868.85</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DatiRiepilogo>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <ImponibileImporto>868.85</ImponibileImporto>
+                <Imposta>191.15</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+                <RiferimentoNormativo>Art74 c1 letD DPR 633/72 IVA ass. da Vodafone Italia SpA PI 08539010010 fat. DM n.366/2000 art4 c1</RiferimentoNormativo>
+            </DatiRiepilogo>
+        </DatiBeniServizi>
+    </FatturaElettronicaBody>
+</ns3:FatturaElettronica>

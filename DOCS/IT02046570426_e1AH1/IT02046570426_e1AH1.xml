@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02046570426</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>39849</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+      <PECDestinatario>eninteritalia@legalmail.it</PECDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01811400132</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01811400132</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>CASA DELLA GOMMA SRL </Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA DEI MULINI 31</Indirizzo>
+        <CAP>22100</CAP>
+        <Comune>COMO</Comune>
+        <Provincia>CO</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <Contatti>
+        <Telefono>031 526615</Telefono>
+        <Fax>031 5001060</Fax>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L. </Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA CARLO FORLANINI,71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02046570426</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Namirial S.p.A</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-01-28</Data>
+        <Numero>56/I</Numero>
+        <ImportoTotaleDocumento>54.66</ImportoTotaleDocumento>
+        <Causale>VENDITA ACCOMPAGNATORIA</Causale>
+        <Causale>Consegna effettuata presso:</Causale>
+        <Causale>eninter italia s.r.l.</Causale>
+        <Causale>VIA ANTONIO MAGNI,7D</Causale>
+        <Causale>22100 COMO (CO)</Causale>
+      </DatiGeneraliDocumento>
+      <DatiTrasporto>
+        <CausaleTrasporto>VENDITA ACCOMPAGNATORIA</CausaleTrasporto>
+        <Descrizione>VISTA</Descrizione>
+        <UnitaMisuraPeso>KG</UnitaMisuraPeso>
+        <DataInizioTrasporto>2026-01-28</DataInizioTrasporto>
+      </DatiTrasporto>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CODICE</CodiceTipo>
+          <CodiceValore>PVMROLLFLOOR</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TAPPETO BOLLE GOMMA ROLLFLOOR</Descrizione>
+        <Quantita>0.64</Quantita>
+        <UnitaMisura>MQ</UnitaMisura>
+        <PrezzoUnitario>70.000</PrezzoUnitario>
+        <PrezzoTotale>44.80</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <SpeseAccessorie>0.00</SpeseAccessorie>
+        <ImponibileImporto>44.80</ImponibileImporto>
+        <Imposta>9.86</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP09</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-01-28</DataScadenzaPagamento>
+        <ImportoPagamento>54.66</ImportoPagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

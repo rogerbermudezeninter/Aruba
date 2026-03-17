@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#"  xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<FatturaElettronicaHeader>
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>01879020517</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>00004</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>ES</IdPaese>
+<IdCodice>B60066222</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>DALVIER, S.L. </Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>GENERAL MANSO 33</Indirizzo>
+<CAP>00000</CAP>
+<Comune>CORNELLA  DE LLOBREGAT</Comune>
+<Nazione>ES</Nazione>
+</Sede>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>01880020126</CodiceFiscale>
+<Anagrafica>
+<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>VIA CARLO FORLANINI, 71</Indirizzo>
+<CAP>20024</CAP>
+<Comune>GARBAGNATE MILANESE</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento>
+<TipoDocumento>TD17</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2026-02-11</Data>
+<Numero>2026-70-286</Numero>
+</DatiGeneraliDocumento>
+<DatiFattureCollegate>
+<IdDocumento>R 56</IdDocumento>
+<Data>2026-01-01</Data>
+</DatiFattureCollegate>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<Descrizione>Imponibile</Descrizione>
+<PrezzoUnitario>9300.00</PrezzoUnitario>
+<PrezzoTotale>9300.00</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>22.00</AliquotaIVA>
+<ImponibileImporto>9300.00</ImponibileImporto>
+<Imposta>2046.00</Imposta>
+<EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

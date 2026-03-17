@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02355260981</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>dk1VQ</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario><ContattiTrasmittente><Telefono>0309650688</Telefono><Email>abletech@pec.it</Email></ContattiTrasmittente>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>00758850358</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>00596150201</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>VIMEC SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Parri, 7</Indirizzo>
+        <CAP>42045</CAP>
+        <Comune>Luzzara</Comune>
+        <Provincia>RE</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>RE</Ufficio>
+        <NumeroREA>185748</NumeroREA>
+        <CapitaleSociale>1000000.00</CapitaleSociale>
+        <SocioUnico>SM</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE CARLO FORLANINI, 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+ <FatturaElettronicaBody>
+  <DatiGenerali>
+   <DatiGeneraliDocumento>
+    <TipoDocumento>TD24</TipoDocumento>
+    <Divisa>EUR</Divisa>
+    <Data>2026-01-27</Data>
+    <Numero>000296</Numero>
+    <ImportoTotaleDocumento>15466.00</ImportoTotaleDocumento>
+    <Causale>CONTRIBUTO CONAI ASSOLTO OVE DOVUTO</Causale>
+    <Causale>RIF.ORDINE D'ACQUISTO 2025/OM-334 DEL 29/09/2025</Causale>
+   </DatiGeneraliDocumento>
+   <DatiOrdineAcquisto>
+    <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+    <IdDocumento>ACT041</IdDocumento>
+    <Data>2025-09-29</Data>
+    <CodiceCommessaConvenzione>ACT041</CodiceCommessaConvenzione>
+   </DatiOrdineAcquisto>
+   <DatiOrdineAcquisto>
+    <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+    <IdDocumento>ACT041</IdDocumento>
+    <Data>2025-09-29</Data>
+    <CodiceCommessaConvenzione>ACT041</CodiceCommessaConvenzione>
+   </DatiOrdineAcquisto>
+   <DatiDDT>
+    <NumeroDDT>000529</NumeroDDT>
+    <DataDDT>2026-01-20</DataDDT>
+    <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+    <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+   </DatiDDT>
+   <DatiTrasporto>
+    <IndirizzoResa>
+        <Indirizzo>VIA CAVOUR 38 A</Indirizzo>
+        <CAP>21040</CAP>
+        <Comune>ORIGGIO</Comune>
+        <Provincia>VA</Provincia>
+        <Nazione>IT</Nazione>
+    </IndirizzoResa>
+   </DatiTrasporto>
+  </DatiGenerali>
+  <DatiBeniServizi>
+   <DettaglioLinee>
+    <NumeroLinea>1</NumeroLinea>
+<CodiceArticolo><CodiceTipo>Codice articolo fornitore</CodiceTipo><CodiceValore>V59IACT041</CodiceValore></CodiceArticolo>
+    <Descrizione>SERVOSCALA MOD.V59 INTERNO</Descrizione>
+    <Quantita>1.00000000</Quantita>
+    <UnitaMisura>NR</UnitaMisura>
+    <PrezzoUnitario>20900.00000000</PrezzoUnitario>
+    <PrezzoTotale>20900.00000000</PrezzoTotale>
+    <AliquotaIVA>4.00</AliquotaIVA>
+    <AltriDatiGestionali>
+     <TipoDato>NOTE</TipoDato>
+     <RiferimentoTesto>Matricola    : V5909749</RiferimentoTesto>
+    </AltriDatiGestionali>
+   </DettaglioLinee>
+   <DettaglioLinee>
+    <NumeroLinea>2</NumeroLinea>
+<CodiceArticolo><CodiceTipo>Codice articolo fornitore</CodiceTipo><CodiceValore>V59IACT041</CodiceValore></CodiceArticolo>
+    <Descrizione>SERVOSCALA MOD.V59 INTERNO</Descrizione>
+    <UnitaMisura>NR</UnitaMisura>
+    <PrezzoUnitario>-6028.85000000</PrezzoUnitario>
+    <PrezzoTotale>-6028.85000000</PrezzoTotale>
+    <AliquotaIVA>4.00</AliquotaIVA>
+    <AltriDatiGestionali>
+     <TipoDato>NOTE</TipoDato>
+     <RiferimentoTesto>Anticipo come da ns.FT.010034 del 07/10/2025 di 6.028,85</RiferimentoTesto>
+    </AltriDatiGestionali>
+   </DettaglioLinee>
+   <DatiRiepilogo>
+    <AliquotaIVA>4.00</AliquotaIVA>
+    <ImponibileImporto>14871.15</ImponibileImporto>
+    <Imposta>594.85</Imposta>
+    <EsigibilitaIVA>I</EsigibilitaIVA>
+    <RiferimentoNormativo>Iva  4%</RiferimentoNormativo>
+   </DatiRiepilogo>
+  </DatiBeniServizi>
+   <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+        <ImportoPagamento>15466.00</ImportoPagamento>
+        <IstitutoFinanziario>Banca Popolare dell'Emilia Rom</IstitutoFinanziario>
+        <IBAN>IT23X0538766360000001974789</IBAN>
+        <BIC>BPMOIT22XXX</BIC>
+        <CodicePagamento>Bonifico/RD a 60 gg.df fm</CodicePagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

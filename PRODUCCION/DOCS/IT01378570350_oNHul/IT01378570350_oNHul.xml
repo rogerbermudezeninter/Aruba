@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><?xml-stylesheet type="text/xsl" href="fatturaordinaria_v1.2.xsl"?><p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01378570350</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>3447760031</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02698210404</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02698210404</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ELFI S.P.A.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA COPERNICO 107</Indirizzo>
+        <CAP>47122</CAP>
+        <Comune>FORLI'</Comune>
+        <Provincia>FC</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>FC</Ufficio>
+        <NumeroREA>FO-285547</NumeroREA>
+        <CapitaleSociale>7831472.00</CapitaleSociale>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>0543802311</Telefono>
+        <Fax>0543777343</Fax>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA CARLO FORLANINI 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-28</Data>
+        <Numero>26/008405/FE</Numero>
+        <ImportoTotaleDocumento>576.22</ImportoTotaleDocumento>
+        <Causale>** Riferim.N.GIORGI</Causale>
+        <Causale>***PER BONIFICI: BNL -SEDE FORLI'</Causale>
+        <Causale>IBAN  IT65A0100513200000000220821***</Causale>
+        <Causale>**************************************************</Causale>
+        <Causale>**CONTRIBUTO CONAI ASSOLTO OVE DOVUTO**</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+        <IdDocumento>GIORGI</IdDocumento>
+        <Data>2026-02-19</Data>
+        <NumItem>1</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+        <IdDocumento>GIORGI</IdDocumento>
+        <Data>2026-02-19</Data>
+        <NumItem>1</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+        <IdDocumento>GIORGI</IdDocumento>
+        <Data>2026-02-26</Data>
+        <NumItem>1</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>26/001606/MD</NumeroDDT>
+        <DataDDT>2026-02-12</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/001606/MD</NumeroDDT>
+        <DataDDT>2026-02-12</DataDDT>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/001606/MD</NumeroDDT>
+        <DataDDT>2026-02-12</DataDDT>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/001606/MD</NumeroDDT>
+        <DataDDT>2026-02-12</DataDDT>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/001827/MD</NumeroDDT>
+        <DataDDT>2026-02-17</DataDDT>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/001916/MD</NumeroDDT>
+        <DataDDT>2026-02-19</DataDDT>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/001916/MD</NumeroDDT>
+        <DataDDT>2026-02-19</DataDDT>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/002140/MD</NumeroDDT>
+        <DataDDT>2026-02-25</DataDDT>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/002140/MD</NumeroDDT>
+        <DataDDT>2026-02-25</DataDDT>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/002140/MD</NumeroDDT>
+        <DataDDT>2026-02-25</DataDDT>
+        <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/002140/MD</NumeroDDT>
+        <DataDDT>2026-02-25</DataDDT>
+        <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/002240/MD</NumeroDDT>
+        <DataDDT>2026-02-26</DataDDT>
+        <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>26/028622/RE</NumeroDDT>
+        <DataDDT>2026-02-26</DataDDT>
+        <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>ARNB116</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0000002816364</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MORSETTIERA 12P 450V 16 mmq BI</Descrizione>
+        <Quantita>10.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>2.18000</PrezzoUnitario>
+        <PrezzoTotale>21.80</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>ARNB100</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85369010</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0000000939652</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MORSETTO 1X10 MMQ 10PZ (SCAT.10) // ++</Descrizione>
+        <Quantita>5.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>2.15000</PrezzoUnitario>
+        <PrezzoTotale>10.75</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>ARNB160</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0000000939669</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MORSETTO 1X16 MMQ 5PZ (SCAT.10) ++//</Descrizione>
+        <Quantita>4.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>2.50000</PrezzoUnitario>
+        <PrezzoTotale>10.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>FLKTL175</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0095969521543</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PUNTALI CON TWISTGUARD</Descrizione>
+        <Quantita>1.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>48.00000</PrezzoUnitario>
+        <PrezzoTotale>48.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>HTIHT25N</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8033100183160</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>HT25N MULTIMETRO DIGITALE MULTIFUNZIONE COM</Descrizione>
+        <Quantita>1.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>62.56000</PrezzoUnitario>
+        <PrezzoTotale>62.56</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>TCI122320</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8010703350304</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ALIMENTAT.LED 12V DC 20W &gt;&gt; *E*</Descrizione>
+        <Quantita>3.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>12.06000</PrezzoUnitario>
+        <PrezzoTotale>36.18</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>ART45200GS</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000000148889</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CERCAFASE 140mm LAMA 65x3mm c/CLIP</Descrizione>
+        <Quantita>6.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1.13000</PrezzoUnitario>
+        <PrezzoTotale>6.78</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>TCI122320</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8010703350304</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ALIMENTAT.LED 12V DC 20W &gt;&gt; *E*</Descrizione>
+        <Quantita>4.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>12.06000</PrezzoUnitario>
+        <PrezzoTotale>48.24</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>TCI122320</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8010703350304</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ALIMENTAT.LED 12V DC 20W &gt;&gt; *E*</Descrizione>
+        <Quantita>3.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>12.06000</PrezzoUnitario>
+        <PrezzoTotale>36.18</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>10</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>LEG387107</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>3245063871076</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>FASCETTA BIANCA 280X3,5 (SINGOLA) ^^</Descrizione>
+        <Quantita>500.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.07770</PrezzoUnitario>
+        <PrezzoTotale>38.85</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>11</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>LEG387106</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000000785084</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>FASCETTA BIANCA 200X3,5 (SINGOLA) ^^</Descrizione>
+        <Quantita>500.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.05570</PrezzoUnitario>
+        <PrezzoTotale>27.85</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>12</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>HTIHT25N</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8033100183160</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>HT25N MULTIMETRO DIGITALE MULTIFUNZIONE COM</Descrizione>
+        <Quantita>1.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>62.56000</PrezzoUnitario>
+        <PrezzoTotale>62.56</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>13</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>HTIHT25N</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8033100183160</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>HT25N MULTIMETRO DIGITALE MULTIFUNZIONE COM</Descrizione>
+        <Quantita>1.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>62.56000</PrezzoUnitario>
+        <PrezzoTotale>62.56</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>472.31</ImponibileImporto>
+        <Imposta>103.91</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+        <ImportoPagamento>576.22</ImportoPagamento>
+        <IstitutoFinanziario>BNL FORLI' SEDE  BNL</IstitutoFinanziario>
+        <IBAN>IT65A0100513200000000220821</IBAN>
+        <ABI>01005</ABI>
+        <CAB>13200</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+<ds:Signature Id="Signer-T-1772476646285"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2006/12/xml-c14n11"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="r-doc-Signer-T-1772476646285" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><XPath xmlns="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</XPath></ds:Transform></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>qxWnuY4w+O63Sn3TjvNXblsHgXeJaZJ4wqc+ZLHAGZA=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signer-T-1772476646285"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>D2t+GroxuIduG4oBa7r96Q3F/D6fxDfooU9rsRi76QM=</ds:DigestValue></ds:Reference><ds:Reference Id="r-keyinfo-Signer-T-1772476646285" URI="#KeyInfo-Signer-T-1772476646285"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Y2R95HtTwSmVVLj9K2C2c2YLK9Prgt8r5lwf6hhNi0g=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-Signer-T-1772476646285">r6Eyxnf5mEWB1daDryfxGd4foEiMGjIzJuaIPWwwXqXjukP/tIP00q4kQ7yQdio3M1I10tlrG5DG
+zSAuZCaF/RycFhmL6OQZkhbNnwGhAsVlr21sG2YA73C26jV2xVxYkwEQ8rg57hgs5mQda2poQ+4I
+PM9D9BWsrdl1YJ8DZ/XE4idSF+/rdBj4d5ezp/Ilr6MKfiM6ggbVfCtg/UDEwUBxiB/BtGIFuicq
+VabMjZBFYz1uiVft57CYRWHnlKlkEUBjFHLfqQKyPnkOK4JfJFVCgQSzm/bXWCMfCzMNa8v1y/0V
+gYwIINGw0itWRN9knCwfNd3ECDmB9jao4RU6Zg==</ds:SignatureValue><ds:KeyInfo Id="KeyInfo-Signer-T-1772476646285"><ds:X509Data><ds:X509Certificate>MIIH6TCCBdGgAwIBAgIQM266FJcRNX+3X+9wbvZHlzANBgkqhkiG9w0BAQsFADCBsjELMAkGA1UE
+BhMCSVQxDzANBgNVBAcMBkFyZXp6bzEYMBYGA1UECgwPQXJ1YmFQRUMgUy5wLkEuMRowGAYDVQRh
+DBFWQVRJVC0wMTg3OTAyMDUxNzEpMCcGA1UECwwgUXVhbGlmaWVkIFRydXN0IFNlcnZpY2UgUHJv
+dmlkZXIxMTAvBgNVBAMMKEFydWJhUEVDIEVVIFF1YWxpZmllZCBDZXJ0aWZpY2F0ZXMgQ0EgRzEw
+HhcNMjMxMTI4MTMxNjE0WhcNMjYxMTI4MTMxNjE0WjCBiTELMAkGA1UEBhMCSVQxEDAOBgNVBAQM
+B0xPUkVOWkkxDzANBgNVBCoMBlNFUkdJTzEfMB0GA1UEBRMWVElOSVQtTFJOU1JHNjBCMTdENzA1
+SjEXMBUGA1UEAwwOU0VSR0lPIExPUkVOWkkxHTAbBgNVBC4TFFdTUkVGLTE2MDczMDExOTM5ODEz
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsU6j86NuAzEbB9QTdg2oiEHt+IRgH7Ao
+beYOHUOtOhYjxVBLSDVLA/SncFL73G4BMjP6SaJq85QED07t0J66LIr24Y+m8UiZK4zPddrxjfFJ
+YNwf+p2BKak9Hxsd2OhewiSCJyjCV3SMr1+wSPxDvwrtnwiQ/fTdO40Z7UjPS7jHOYp1gmfHZevr
+q87YdNQrFqCg6EWy4iYLPBcKkLlC2Qvm04LUPSnQGcl5dPOJY0XDUKGI9cNzbA4E5+QO9kqsNXxe
+brv/j/92A6z6X8QoLPLzPag/N/nT7pPDqWeOJGE5xfLw1TdWx3bHzIDchAQ0xG8rgGmtyBUDhC0w
+fhfM9wIDAQABo4IDIDCCAxwwHwYDVR0jBBgwFoAUxm87hXvRJrF4mkKkJWkM9v96oGcwfwYIKwYB
+BQUHAQEEczBxMDgGCCsGAQUFBzAChixodHRwOi8vY2FjZXJ0LnBlYy5pdC9jZXJ0cy9hcnViYXBl
+Yy1laWRhcy1nMTA1BggrBgEFBQcwAYYpaHR0cDovL29jc3AwMS5wZWMuaXQvdmEvYXJ1YmFwZWMt
+ZWlkYXMtZzEwGwYDVR0SBBQwEoEQaW5mb0BhcnViYXBlYy5pdDCCASkGA1UdIASCASAwggEcMAkG
+BwQAi+xAAQIwggEFBgsrBgEEAYHoLQEHAjCB9TBBBggrBgEFBQcCARY1aHR0cHM6Ly93d3cucGVj
+Lml0L3JlcG9zaXRvcnkvYXJ1YmFwZWMtcXVhbGlmLWNwcy5wZGYwga8GCCsGAQUFBwICMIGiDIGf
+SWwgcHJlc2VudGUgY2VydGlmaWNhdG8gw6ggdmFsaWRvIHNvbG8gcGVyIGZpcm1lIGFwcG9zdGUg
+Y29uIHByb2NlZHVyYSBhdXRvbWF0aWNhLiBUaGUgY2VydGlmaWNhdGUgbWF5IG9ubHkgYmUgdXNl
+ZCBmb3IgdW5hdHRlbmRlZC9hdXRvbWF0aWMgZGlnaXRhbCBzaWduYXR1cmUuMAYGBCtMEAYwgb8G
+CCsGAQUFBwEDBIGyMIGvMAgGBgQAjkYBATALBgYEAI5GAQMCARQwCAYGBACORgEEMIGLBgYEAI5G
+AQUwgYAwPhY4aHR0cHM6Ly93d3cucGVjLml0L3JlcG9zaXRvcnkvYXJ1YmFwZWMtcXVhbGlmLXBk
+cy1pdC5wZGYTAml0MD4WOGh0dHBzOi8vd3d3LnBlYy5pdC9yZXBvc2l0b3J5L2FydWJhcGVjLXF1
+YWxpZi1wZHMtZW4ucGRmEwJlbjA9BgNVHR8ENjA0MDKgMKAuhixodHRwOi8vY3JsMDEucGVjLml0
+L3ZhL2FydWJhcGVjLWVpZGFzLWcxL2NybDAdBgNVHQ4EFgQU3rCcrKyAYVyF8HYzwROC+PDkFScw
+DgYDVR0PAQH/BAQDAgZAMA0GCSqGSIb3DQEBCwUAA4ICAQCeLuUoBSq6fuDuUlzhH9You/JvNiNz
+ehfMj4amTZrlKRJIe/XSFcQEnH2JJW9XBgeL613H4kxRUDXhbKaXF2jrYNZ0gCsz9N4Vrj/6qs0q
+hORd7Am74z5cVpQawv6CqcmwSp3MTedVNZK+pB4PhN8LSqbcc+2KmSg5R40rx8BJiCku+PSY/wfX
+XrimmL6N6IB8DJHSw3EOukv7FHQhzeVAh1O2DJ9rawUi4lmXGFaWnYHnYZZqHNcdTUrfC5dnQZhh
+KBUYta9xxeWOCpIbTL0aob6pdCI83PMgND+7E3kt/BgeqLv2bQn0ZFVdue9zoAvkn/Dc0aNfUaGu
+LIIube1NhOOD1eE3D+xMREeiZrUCPZFpiH3X8vcx4Ds7VqPZtLU9qa8lLxubqhLk64j00HbD5OhM
+YCHcV6QqgZqEczyS9f5pnkonODUg3fhW65jW02W2gffvssa5AiiJSWcxZ5G/x3qFUcC+VuRBmfQK
+EQAbHSScj2WouiQ/MoD9xo4jM0AfkztxxYmcFkqTjmmZd2tZ+qW4jMtE4wCnso8zs6lUAbePiZAQ
+tjtwCDnCRpF0V3twv1a87rXE2wA+6G96CChzX6Af3J2VU6La3oaONJsUwfJEcNMwiQHuun8E4gTD
++5GCG3pkbJW/RZbPhfofU4yLsh9e9akQpP5r9VEUaf75oA==</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#Signer-T-1772476646285">
+		<xades:SignedProperties Id="SignedProperties-Signer-T-1772476646285">
+			<xades:SignedSignatureProperties>
+				<xades:SigningTime>2026-03-02T19:37:26+01:00</xades:SigningTime>
+				<xades:SigningCertificate>
+					<xades:Cert>
+						<xades:CertDigest>
+							<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+							<ds:DigestValue>dYim1feaHnb4b1T9osYMlRkLTMIAXaGTtmHn9axAaeI=</ds:DigestValue>
+						</xades:CertDigest>
+						<xades:IssuerSerial><ds:X509IssuerName>CN=ArubaPEC EU Qualified Certificates CA G1,OU=Qualified Trust Service Provider,2.5.4.97=#0c1156415449542d3031383739303230353137,O=ArubaPEC S.p.A.,L=Arezzo,C=IT</ds:X509IssuerName><ds:X509SerialNumber>68365554598972110916548307353756649367</ds:X509SerialNumber></xades:IssuerSerial>
+					</xades:Cert>
+				</xades:SigningCertificate>
+			</xades:SignedSignatureProperties>
+		
+			<xades:SignedDataObjectProperties>
+				<xades:DataObjectFormat ObjectReference="#r-doc-Signer-T-1772476646285">
+					<xades:MimeType>text/xml</xades:MimeType>
+				</xades:DataObjectFormat>
+			
+				<xades:DataObjectFormat ObjectReference="#r-keyinfo-Signer-T-1772476646285">
+					<xades:MimeType>text/xml</xades:MimeType>
+				</xades:DataObjectFormat>
+			</xades:SignedDataObjectProperties>
+		</xades:SignedProperties>
+	</xades:QualifyingProperties></ds:Object></ds:Signature></p:FatturaElettronica>

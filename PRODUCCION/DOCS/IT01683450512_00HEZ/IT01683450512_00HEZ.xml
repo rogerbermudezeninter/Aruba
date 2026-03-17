@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd ">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>05006900962</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>heike1251A</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+			<ContattiTrasmittente>
+				<Telefono>03715942531</Telefono>
+			</ContattiTrasmittente>
+			<PECDestinatario>eninteritalia@legalmail.it</PECDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01683450512</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01683450512</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>TELESAN SRL</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA A. MORAVIA 19</Indirizzo>
+				<CAP>52024</CAP>
+				<Comune>SAN GIUSTINO VALDARNO</Comune>
+				<Provincia>AR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>AR</Ufficio>
+				<NumeroREA>AR131104</NumeroREA>
+				<CapitaleSociale>80000.00</CapitaleSociale>
+				<SocioUnico>SM</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+			<Contatti>
+				<Telefono>0559772511</Telefono>
+				<Fax>0559772722</Fax>
+				<Email>amministrazione@telesan.it</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Viale Carlo Forlanini 71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>Garbagnate Milanese</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2025-12-31</Data>
+				<Numero>5716</Numero>
+				<ImportoTotaleDocumento>3356.89</ImportoTotaleDocumento>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>0002</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>PRESIDIOLIFT</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Presidio Centrale Lift  </Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>21.00000000</PrezzoUnitario>
+				<PrezzoTotale>21.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0004</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>LINEA DEDI</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Linea Telefonica Dedicata  </Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>9.00000000</PrezzoUnitario>
+				<PrezzoTotale>9.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0006</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>VERDE BASE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Canone Mensile Numero Verde  </Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>9.00000000</PrezzoUnitario>
+				<PrezzoTotale>9.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0008</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>BIDI BASE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Impianto con Bidirezionale NO 81.28  </Descrizione>
+				<Quantita>92.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.02000000</PrezzoUnitario>
+				<PrezzoTotale>93.8400</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0010</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>BIDI EN 81.28</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Impianto con Bidirezionale a norma 81.28  </Descrizione>
+				<Quantita>558.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.53000000</PrezzoUnitario>
+				<PrezzoTotale>853.7400</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0012</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>SUPPL BIDI</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Supplemento Profilo Call Center su impianto con bidirezionale </Descrizione>
+				<Quantita>650.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>0.56000000</PrezzoUnitario>
+				<ScontoMaggiorazione>
+					<Tipo>SC</Tipo>
+					<Percentuale>10.00</Percentuale>
+				</ScontoMaggiorazione>
+				<PrezzoTotale>327.6000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0014</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>PROFILO FULL TIME</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Impianto Call Center copertura Full Time  </Descrizione>
+				<Quantita>386.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.28000000</PrezzoUnitario>
+				<ScontoMaggiorazione>
+					<Tipo>SC</Tipo>
+					<Percentuale>10.00</Percentuale>
+				</ScontoMaggiorazione>
+				<PrezzoTotale>444.6700</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0016</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>AZIONE UFF VIRT</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Azione chiamata Ufficio Virtuale  </Descrizione>
+				<Quantita>7.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>2.20000000</PrezzoUnitario>
+				<PrezzoTotale>15.4000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0018</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>SIM_VOCE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Telesan SIM CARD voce collegata a centrale. </Descrizione>
+				<Quantita>300.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.60000000</PrezzoUnitario>
+				<PrezzoTotale>480.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0020</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>SIM_VOCE_SCAGLIONE_2</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Telesan SIM CARD voce collegata a centrale 2  scaglione </Descrizione>
+				<Quantita>347.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.30000000</PrezzoUnitario>
+				<PrezzoTotale>451.1000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0022</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>SMS</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Servizio SMS cadauno  </Descrizione>
+				<Quantita>40.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>0.30000000</PrezzoUnitario>
+				<PrezzoTotale>12.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0024</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>TELE_PROG</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Servizio di tele programmazione da remoto. </Descrizione>
+				<Quantita>3.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>6.00000000</PrezzoUnitario>
+				<PrezzoTotale>18.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0026</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>MODIFICA DATABASE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Inserimento modifica eliminazione impianto in database </Descrizione>
+				<Quantita>11.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.20000000</PrezzoUnitario>
+				<PrezzoTotale>13.2000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0027</NumeroLinea>
+				<TipoCessionePrestazione>AC</TipoCessionePrestazione>
+				<Descrizione>SPESE EMISSIONE PER RIBA</Descrizione>
+				<PrezzoUnitario>3.00000000</PrezzoUnitario>
+				<PrezzoTotale>3.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<SpeseAccessorie>3.00</SpeseAccessorie>
+				<ImponibileImporto>2751.55</ImponibileImporto>
+				<Imposta>605.34</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2025-12-31</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>31</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-01-31</DataScadenzaPagamento>
+				<ImportoPagamento>3356.89</ImportoPagamento>
+				<ABI>05034</ABI>
+				<CAB>20211</CAB>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

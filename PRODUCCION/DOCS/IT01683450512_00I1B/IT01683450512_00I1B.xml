@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd ">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>05006900962</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>heike126DF</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+			<ContattiTrasmittente>
+				<Telefono>03715942531</Telefono>
+			</ContattiTrasmittente>
+			<PECDestinatario>eninteritalia@legalmail.it</PECDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01683450512</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01683450512</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>TELESAN SRL</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA A. MORAVIA 19</Indirizzo>
+				<CAP>52024</CAP>
+				<Comune>SAN GIUSTINO VALDARNO</Comune>
+				<Provincia>AR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>AR</Ufficio>
+				<NumeroREA>AR131104</NumeroREA>
+				<CapitaleSociale>80000.00</CapitaleSociale>
+				<SocioUnico>SM</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+			<Contatti>
+				<Telefono>0559772511</Telefono>
+				<Fax>0559772722</Fax>
+				<Email>amministrazione@telesan.it</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Viale Carlo Forlanini 71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>Garbagnate Milanese</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-01-31</Data>
+				<Numero>46</Numero>
+				<ImportoTotaleDocumento>488.00</ImportoTotaleDocumento>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>0010</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>PLAFOND_NPS</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Plafond Mensile GENNAIO 2026  Compreso nel costo Plafond:
+-Numero Totale di 100 chiamate mensili, gestite e chiuse con somministrazione della domanda con valutazione risposta.
+-Chiamate dove non e stato accettato il questionario, rifiutate.
+-Chiamate lavorate senza nessun esito tracciate.
+-Report settimanale di tutte le chiamate gestite.
+-Archiviazione chiamate vocali effettuate su File wav.</Descrizione>
+				<Quantita>1.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>400.00000000</PrezzoUnitario>
+				<PrezzoTotale>400.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>400.00</ImponibileImporto>
+				<Imposta>88.00</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP05</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-01-31</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>28</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-02-28</DataScadenzaPagamento>
+				<ImportoPagamento>488.00</ImportoPagamento>
+				<IBAN>IT85N0881171660000000203545</IBAN>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

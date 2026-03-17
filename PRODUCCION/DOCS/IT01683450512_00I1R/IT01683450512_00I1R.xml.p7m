@@ -1,0 +1,241 @@
+0‚-£	*†H†÷ ‚-”0‚-10	`†He0‚ q	*†H†÷ ‚ b‚ ^<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd ">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>05006900962</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>heike12781</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+			<ContattiTrasmittente>
+				<Telefono>03715942531</Telefono>
+			</ContattiTrasmittente>
+			<PECDestinatario>eninteritalia@legalmail.it</PECDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01683450512</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01683450512</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>TELESAN SRL</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA A. MORAVIA 19</Indirizzo>
+				<CAP>52024</CAP>
+				<Comune>SAN GIUSTINO VALDARNO</Comune>
+				<Provincia>AR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>AR</Ufficio>
+				<NumeroREA>AR131104</NumeroREA>
+				<CapitaleSociale>80000.00</CapitaleSociale>
+				<SocioUnico>SM</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+			<Contatti>
+				<Telefono>0559772511</Telefono>
+				<Fax>0559772722</Fax>
+				<Email>amministrazione@telesan.it</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Viale Carlo Forlanini 71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>Garbagnate Milanese</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-01-31</Data>
+				<Numero>207</Numero>
+				<ImportoTotaleDocumento>3255.69</ImportoTotaleDocumento>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>0008</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>BIDI BASE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Impianto con Bidirezionale NO 81.28  </Descrizione>
+				<Quantita>89.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.85000000</PrezzoUnitario>
+				<PrezzoTotale>164.6500</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0010</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>BIDI EN 81.28</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Impianto con Bidirezionale a norma 81.28  </Descrizione>
+				<Quantita>569.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.85000000</PrezzoUnitario>
+				<PrezzoTotale>1052.6500</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0014</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>PROFILO FULL TIME</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Impianto Call Center copertura Full Time  </Descrizione>
+				<Quantita>397.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.10000000</PrezzoUnitario>
+				<PrezzoTotale>436.7000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0016</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>AZIONE IMP NODATABASE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Azione Call Center su impianti non presenti in Database </Descrizione>
+				<Quantita>4.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>2.20000000</PrezzoUnitario>
+				<PrezzoTotale>8.8000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0018</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>AZIONE UFF VIRT</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Azione chiamata Ufficio Virtuale  </Descrizione>
+				<Quantita>11.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>2.20000000</PrezzoUnitario>
+				<PrezzoTotale>24.2000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0020</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>SIM_VOCE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Telesan SIM CARD voce collegata a centrale. </Descrizione>
+				<Quantita>662.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.30000000</PrezzoUnitario>
+				<PrezzoTotale>860.6000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0024</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>SMS</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Servizio SMS cadauno  </Descrizione>
+				<Quantita>22.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>0.10000000</PrezzoUnitario>
+				<PrezzoTotale>2.2000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0026</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>TELE_PROG</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Servizio di tele programmazione da remoto. </Descrizione>
+				<Quantita>7.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>9.00000000</PrezzoUnitario>
+				<PrezzoTotale>63.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0028</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE ARTICOLO</CodiceTipo>
+					<CodiceValore>MODIFICA DATABASE</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Inserimento modifica eliminazione impianto in database </Descrizione>
+				<Quantita>44.0000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>1.20000000</PrezzoUnitario>
+				<PrezzoTotale>52.8000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>0029</NumeroLinea>
+				<TipoCessionePrestazione>AC</TipoCessionePrestazione>
+				<Descrizione>SPESE EMISSIONE PER RIBA</Descrizione>
+				<PrezzoUnitario>3.00000000</PrezzoUnitario>
+				<PrezzoTotale>3.0000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<SpeseAccessorie>3.00</SpeseAccessorie>
+				<ImponibileImporto>2668.60</ImponibileImporto>
+				<Imposta>587.09</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-01-31</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>28</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-02-28</DataScadenzaPagamento>
+				<ImportoPagamento>3255.69</ImportoPagamento>
+				<ABI>05034</ABI>
+				<CAB>20211</CAB>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>
+ ‚	t0‚	p0‚X r0	*†H†÷ 0§10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 20241209113257Z271209000000Z0µ10	UIT10UaVATIT-0347744096410U
+GESTIONALE OPEN SRL10UTINIT-CMAPLA64H04B910C10U.20245029243410UPAOLO CAMIA10UCAMIA10U*PAOLO0‚"0	*†H†÷ ‚ 0‚
+‚ èrÁˆ±Ö2k*¢$]¶ H:0!ñ=³®¢RYšÀd_·¥A¼"&¹(hålš3TĞWÊ=3è*//ˆ¯P½ø†qlñú^Üeä îg`;Y¶ã:hOü˜íxû)#‚Z©nq£e|1s¦ÖÊåZGÎlÕ%Íøyû#û®€ ]ı1û1İR\æ	NîMş¨fĞõo¿Ÿ>R¯…üóç†ÿ›(G7±P3a²‘ è$Q…Ê¨@©¾û¯
+íû¶X®Œr,îÒò¹5¾›º•ˆf˜8Ã¯ŸØŸÁ¦‹V
+¢÷óÇû3gœl÷=p£Knüó±œ.MÔ > £‚”0‚0	U0 0€+t0r04+0†(http://ocsp.qc.ca2.zucchetticertifica.it0:+0†.http://crl.ca2.zucchetticertifica.it/qc/CA.crt0‚‡U ‚~0‚z0‚ô+L-0‚è04+(https://ca.zucchetticertifica.it/doc/mo/0Ø+0ËÈIl certificato Ã¨ valido solo per la firma automatica di: LUL, fatture, atti per previdenza, assistenza e tributi, privacy, sicurezza lavoro, ricorsi, documenti informatici, deleghe per atti predetti.0Ô+0ÇÄThis certificate is valid only for signatures on documents of kind single work ledger, bills, acts related to tributes and social security, for creation of e-documents and copies in the mentioned.0	 ‹ì@0u+L0m0k+0_]Questo certificato rispetta le raccomandazioni previste dalla Determinazione Agid N. 121/20190BU;0907 5 3†1http://crl.ca2.zucchetticertifica.it/qc/CRL01.crl0¶+©0¦0 F0 F0 F0n F0d0b\https://wwww.zucchetticertifica.it/gestionefirme/dms/doc/PKIDisclosureStatementZucchetti.pdfen0 F0	 F0Uÿ@0(U	!00+	101640604000000Z0U#0€7ïQ+¾ÄÆÊÍlDGñ&
+Ì5’ˆ0UsÈ)A{¨õ"­Õ<Ş›KA¶+¢^0	*†H†÷ ‚ Û„S/\ÀËoÍÄt«‹WQ Ÿ)]ê÷ß–;ùïµû>f£fMiSÆéC£+µXÕƒFÜcf3e„é8´í°2Ò²:tT¨ÓÖl9^ùİBÀØ¤ñ×3Ş}
+˜gµĞ_ËOF
+ZN#ÂëR: ù6>÷º´©“i²y½Ö¾KaÆQæåÌwø{àîB‹‹‹ô@ÛÙ^Û­f
+:ãè¶ìUĞ}ı
+ù&"{¨Ğƒ(Mô„ûšªB«Lêq°Z]¹_Õ*º3£:t‹€3tS*6ïçÃ1¥¼'rÎ9’Ş{·EUw4Å<´½&¿F%n~ Ù2‚Á²BÎ(bV‹ËyuÍã¸š!ç–6:V‡Ó9„A«ÜcŠ@®äè»N¤ú'ïÖ+Q½Np;ÅS
+Íäè1Â™jë]ÚËíĞÒ÷ë²sàZ\å€à%'LW[U°fúÓÏ>ƒ³@ÏtDó¥ÃLÂ0¶±íGho%GDØ|³©#îşÎ9’š l¢$n®TÄïFpå×½K7íFŠf'~,Ùw2÷í£¶7$ëÀÌ¸–$PRŞNQb¨ê³¿±Ú¡¹¸#Ñ‘ù^Ê5~&¸Ûå¦D«/ãÏ,A ¾J?&‡é#/8èu°Wfx~¤üN1‚0‚‰0®0§10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 2r0	`†He ‚±0	*†H†÷	1	*†H†÷0	*†H†÷	1260206140204Z0$ E1application/octet-stream0+	*†H†÷	4100	`†He¡	*†H†÷ 0/	*†H†÷	1" -oQ©w'vixrú}œÇˆÅ+½È‹wxmÃŠ÷í0ò*†H†÷	/1â0ß0Ü0Ù é‰~õÿÅZ¯½—›vîCŞ…òª 1Eîùp­_¢?°0´0­¤ª0§10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 2r0	*†H†÷ ‚ Ù:†2Èÿ,=&“ğhçlH†µ†vŞ5$`ÂT=8x]‹£4Xäô£^	t Rœà‚\ûp›º4Ë|œ¿d…–#O¨smÕêà²¥…áÃø^üä¿ÚèÆ»nŸ´Ô‡gh÷í ¾÷c°«3	…sï3fUÛP {+v~:™C$¨'4óÏ/ö,b™#Éô²T¯b«Vc‰hç½ŞÒ[FÖ¥%gß®u£,_/$ùŒrF´S™‰û”r„Ë6ŒÈZ®·	Ö]ò·I5W†ts²œ¢{W»iÃö=ñãÜ½ÿŒãÏ·³LÙ.(J(L¡
+Ÿ&Hyn¿uÂ&Ş¦

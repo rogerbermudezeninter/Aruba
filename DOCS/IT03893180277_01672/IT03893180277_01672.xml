@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+<p:FatturaElettronica 
+xmlns:ds="http://www.w3.org/2000/09/xmldsig#"
+xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+ <FatturaElettronicaHeader>
+  <DatiTrasmissione>
+   <IdTrasmittente>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>03893180277</IdCodice>
+   </IdTrasmittente>
+   <ProgressivoInvio>01672</ProgressivoInvio>
+   <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+   <CodiceDestinatario>0000000</CodiceDestinatario>
+   <ContattiTrasmittente>
+    <Telefono>0415381385</Telefono>
+   </ContattiTrasmittente>
+  </DatiTrasmissione>
+  <CedentePrestatore>
+   <DatiAnagrafici>
+    <IdFiscaleIVA>
+     <IdPaese>IT</IdPaese>
+     <IdCodice>03893180277</IdCodice>
+    </IdFiscaleIVA>
+    <CodiceFiscale>03893180277</CodiceFiscale>
+    <Anagrafica>
+     <Denominazione>Eleco Lift S.r.l</Denominazione>
+    </Anagrafica>
+    <RegimeFiscale>RF01</RegimeFiscale>
+   </DatiAnagrafici>
+   <Sede>
+    <Indirizzo>Via dell'Avena, 4</Indirizzo>
+    <CAP>30175</CAP>
+    <Comune>MARGHERA</Comune>
+    <Provincia>VE</Provincia>
+    <Nazione>IT</Nazione>
+   </Sede>
+   <IscrizioneREA>
+    <Ufficio>VE</Ufficio>
+    <NumeroREA>347356</NumeroREA>
+    <CapitaleSociale>10000.00</CapitaleSociale>
+    <SocioUnico>SM</SocioUnico>
+    <StatoLiquidazione>LN</StatoLiquidazione>
+   </IscrizioneREA>
+   <Contatti>
+    <Telefono>0415381385</Telefono>
+   </Contatti>
+  </CedentePrestatore>
+  <CessionarioCommittente>
+   <DatiAnagrafici>
+    <IdFiscaleIVA>
+     <IdPaese>IT</IdPaese>
+     <IdCodice>01880020126</IdCodice>
+    </IdFiscaleIVA>
+    <Anagrafica>
+     <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+    </Anagrafica>
+   </DatiAnagrafici>
+   <Sede>
+    <Indirizzo>VIALE CARLO FORLANINI, 71</Indirizzo>
+    <CAP>20024</CAP>
+    <Comune>GARBAGNATE MILANESE</Comune>
+    <Provincia>MI</Provincia>
+    <Nazione>IT</Nazione>
+   </Sede>
+  </CessionarioCommittente>
+ </FatturaElettronicaHeader>
+ <FatturaElettronicaBody>
+  <DatiGenerali>
+   <DatiGeneraliDocumento>
+    <TipoDocumento>TD24</TipoDocumento>
+    <Divisa>EUR</Divisa>
+    <Data>2026-01-12</Data>
+    <Numero>000002/2026</Numero>
+    <ImportoTotaleDocumento>1229.76</ImportoTotaleDocumento>
+   </DatiGeneraliDocumento>
+   <DatiOrdineAcquisto>
+    <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+    <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+    <IdDocumento>Mail del 09/01/26</IdDocumento>
+    <Data>2026-01-09</Data>
+   </DatiOrdineAcquisto>
+   <DatiDDT>
+    <NumeroDDT>6</NumeroDDT>
+    <DataDDT>2026-01-12</DataDDT>
+    <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+    <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+    <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+    <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+   </DatiDDT>
+  </DatiGenerali>
+  <DatiBeniServizi>
+   <DettaglioLinee>
+    <NumeroLinea>1</NumeroLinea>
+    <Descrizione>MATERIALE PER SOSTITUZIONE INVERTER OMRON L7</Descrizione>
+    <Quantita>1.0000</Quantita>
+    <UnitaMisura>n</UnitaMisura>
+    <PrezzoUnitario>990.00000</PrezzoUnitario>
+    <PrezzoTotale>990.00</PrezzoTotale>
+    <AliquotaIVA>22.00</AliquotaIVA>
+   </DettaglioLinee>
+   <DettaglioLinee>
+    <NumeroLinea>2</NumeroLinea>
+    <Descrizione>CON FUJI FRENIC-LIFT LM2C SU QUADRO E500SVA</Descrizione>
+    <Quantita>1.0000</Quantita>
+    <UnitaMisura>n</UnitaMisura>
+    <PrezzoUnitario>0.00000</PrezzoUnitario>
+    <PrezzoTotale>0.00</PrezzoTotale>
+    <AliquotaIVA>22.00</AliquotaIVA>
+   </DettaglioLinee>
+   <DettaglioLinee>
+    <NumeroLinea>3</NumeroLinea>
+    <Descrizione>Rif. Ns. C.O.: 260109.0303.01</Descrizione>
+    <PrezzoUnitario>0.00000</PrezzoUnitario>
+    <PrezzoTotale>0.00</PrezzoTotale>
+    <AliquotaIVA>22.00</AliquotaIVA>
+    <AltriDatiGestionali>
+     <TipoDato>AswTRiga</TipoDato>
+     <RiferimentoTesto>Descrittivo #DE#</RiferimentoTesto>
+    </AltriDatiGestionali>
+   </DettaglioLinee>
+   <DettaglioLinee>
+    <NumeroLinea>4</NumeroLinea>
+    <Descrizione>Rif.Vs. Ordine Mail del 09/01/26</Descrizione>
+    <PrezzoUnitario>0.00000</PrezzoUnitario>
+    <PrezzoTotale>0.00</PrezzoTotale>
+    <AliquotaIVA>22.00</AliquotaIVA>
+    <AltriDatiGestionali>
+     <TipoDato>AswTRiga</TipoDato>
+     <RiferimentoTesto>Descrittivo #DE#</RiferimentoTesto>
+    </AltriDatiGestionali>
+   </DettaglioLinee>
+   <DettaglioLinee>
+    <NumeroLinea>5</NumeroLinea>
+    <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+    <Descrizione>Sp.Trasporto DdT N. 6</Descrizione>
+    <PrezzoUnitario>18.00000</PrezzoUnitario>
+    <PrezzoTotale>18.00</PrezzoTotale>
+    <AliquotaIVA>22.00</AliquotaIVA>
+    <AltriDatiGestionali>
+     <TipoDato>AswSpAcces</TipoDato>
+     <RiferimentoTesto>Altre spese accessorie #SP99#</RiferimentoTesto>
+    </AltriDatiGestionali>
+   </DettaglioLinee>
+   <DettaglioLinee>
+    <NumeroLinea>6</NumeroLinea>
+    <Descrizione>Riga ausiliaria contenente informazioni tecniche e aggiuntive del documento</Descrizione>
+    <PrezzoUnitario>0.00000</PrezzoUnitario>
+    <PrezzoTotale>0.00</PrezzoTotale>
+    <AliquotaIVA>22.00</AliquotaIVA>
+    <AltriDatiGestionali>
+     <TipoDato>AswTRiga</TipoDato>
+     <RiferimentoTesto>Informazioni documento #ID#</RiferimentoTesto>
+    </AltriDatiGestionali>
+    <AltriDatiGestionali>
+     <TipoDato>AswRelStd</TipoDato>
+     <RiferimentoTesto>Versione #Asw0107#</RiferimentoTesto>
+    </AltriDatiGestionali>
+    <AltriDatiGestionali>
+     <TipoDato>AswSwHouse</TipoDato>
+     <RiferimentoTesto>Multysoft srl/Metodo Gestionale/4.0.0.1029</RiferimentoTesto>
+    </AltriDatiGestionali>
+    <AltriDatiGestionali>
+     <TipoDato>AswTratSco</TipoDato>
+     <RiferimentoTesto>Percentuali come righe sconto #PRS#</RiferimentoTesto>
+    </AltriDatiGestionali>
+   </DettaglioLinee>
+   <DatiRiepilogo>
+    <AliquotaIVA>22.00</AliquotaIVA>
+    <SpeseAccessorie>18.00</SpeseAccessorie>
+    <ImponibileImporto>1008.00</ImponibileImporto>
+    <Imposta>221.76</Imposta>
+    <EsigibilitaIVA>I</EsigibilitaIVA>
+   </DatiRiepilogo>
+  </DatiBeniServizi>
+  <DatiPagamento>
+   <CondizioniPagamento>TP02</CondizioniPagamento>
+   <DettaglioPagamento>
+    <ModalitaPagamento>MP05</ModalitaPagamento>
+    <DataScadenzaPagamento>2026-01-12</DataScadenzaPagamento>
+    <ImportoPagamento>1229.76</ImportoPagamento>
+    <IstitutoFinanziario>INTESA SANPAOLO SPA</IstitutoFinanziario>
+    <IBAN>IT83B0306902119100000005542</IBAN>
+    <ABI>03069</ABI>
+    <CAB>02119</CAB>
+   </DettaglioPagamento>
+  </DatiPagamento>
+ </FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,118 @@
+<?xml version="1.0" standalone="no"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>08567210961</IdCodice></IdTrasmittente>
+			<ProgressivoInvio>yP9HQ</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+			<ContattiTrasmittente>
+				<Telefono>0376371059</Telefono>
+				<Email>fatture@korasistemi.com</Email>
+			</ContattiTrasmittente>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>02048930206</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>02048930206</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>KORA SISTEMI INFORMATICI S.R.L. unipersonale</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Via Cavour</Indirizzo>
+				<NumeroCivico>1</NumeroCivico>
+				<CAP>46051</CAP>
+				<Comune>San Giorgio Bigarello</Comune>
+				<Provincia>MN</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>MN</Ufficio>
+				<NumeroREA>219993</NumeroREA>
+				<CapitaleSociale>135000.00</CapitaleSociale>
+				<SocioUnico>SU</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+			<Contatti>
+				<Telefono>0376371059</Telefono>
+				<Fax>0376371059</Fax>
+				<Email>fatture@korasistemi.com</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>02187010232</IdCodice>
+				</IdFiscaleIVA>
+				<Anagrafica>
+					<Denominazione>GP ELEVATORI srl</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Viale del Commercio, 18</Indirizzo>
+				<CAP>37064</CAP>
+				<Comune>Povegliano</Comune>
+				<Provincia>VR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	<TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>08567210961</IdCodice></IdFiscaleIVA><CodiceFiscale>08567210961</CodiceFiscale><Anagrafica><Denominazione>UNIFIEDPOST s.r.l.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2025-09-03</Data>
+				<Numero>2125/2025</Numero>
+				<ImportoTotaleDocumento>376.00</ImportoTotaleDocumento>
+				<Causale>Rif. ft 2811/2024</Causale>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>Nostro Codice</CodiceTipo>
+					<CodiceValore>Q5Y-00003</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>OFFICE365PLANE3 OLP NL 1YEAR SUB Rinnovo Nuova Licenza</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>301.20</PrezzoUnitario>
+				<PrezzoTotale>301.20</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<Descrizione>SPESE DI INCASSO</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>7.00</PrezzoUnitario>
+				<PrezzoTotale>7.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>308.20</ImponibileImporto>
+				<Imposta>67.80</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataScadenzaPagamento>2026-01-10</DataScadenzaPagamento>
+				<ImportoPagamento>376.00</ImportoPagamento>
+				<IstitutoFinanziario>VOSTRO ABI 02008 - CAB 11715</IstitutoFinanziario>
+				<CodicePagamento>rb. 90 gg . f.m.</CodicePagamento>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

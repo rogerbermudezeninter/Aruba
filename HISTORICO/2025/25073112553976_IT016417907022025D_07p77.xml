@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?><ns3:FatturaElettronica xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" versione="FPR12">
+    <FatturaElettronicaHeader>
+        <DatiTrasmissione>
+            <IdTrasmittente>
+                <IdPaese>IT</IdPaese>
+                <IdCodice>01641790702</IdCodice>
+            </IdTrasmittente>
+            <ProgressivoInvio>415</ProgressivoInvio>
+            <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+            <CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+            <ContattiTrasmittente>
+                <Telefono>0874-60561</Telefono>
+            </ContattiTrasmittente>
+            <PECDestinatario>GP@PEC.GPELEVATORI.IT</PECDestinatario>
+        </DatiTrasmissione>
+        <CedentePrestatore>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>02566020232</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>02566020232</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>CAVOUR S.R.L.</Denominazione>
+                </Anagrafica>
+                <RegimeFiscale>RF01</RegimeFiscale>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>VIA CAVOUR, 40</Indirizzo>
+                <CAP>37062</CAP>
+                <Comune>VILLAFRANCA DI VERONA</Comune>
+                <Provincia>VR</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+            <Contatti>
+                <Telefono>045513038</Telefono>
+                <Email>cavoursrlristorante@legalmail.it</Email>
+            </Contatti>
+        </CedentePrestatore>
+        <CessionarioCommittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>02187010232</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>02187010232</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>GP ELEVATORI S.R.L.</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>VIALE COMMERCIO 18</Indirizzo>
+                <CAP>37064</CAP>
+                <Comune>Povegliano Veronese</Comune>
+                <Provincia>VR</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CessionarioCommittente>
+        <TerzoIntermediarioOSoggettoEmittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>01641790702</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>01641790702</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>TEAMSYSTEM SERVICE SRL</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+        </TerzoIntermediarioOSoggettoEmittente>
+        <SoggettoEmittente>TZ</SoggettoEmittente>
+    </FatturaElettronicaHeader>
+    <FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2025-07-16</Data>
+                <Numero>1031</Numero>
+                <ImportoTotaleDocumento>111.50</ImportoTotaleDocumento>
+            </DatiGeneraliDocumento>
+        </DatiGenerali>
+        <DatiBeniServizi>
+            <DettaglioLinee>
+                <NumeroLinea>1</NumeroLinea>
+                <Descrizione>Reparto: Coperto</Descrizione>
+                <Quantita>3.00000000</Quantita>
+                <UnitaMisura>PCS</UnitaMisura>
+                <PrezzoUnitario>3.18181818</PrezzoUnitario>
+                <PrezzoTotale>9.54545454</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>2</NumeroLinea>
+                <Descrizione>PASTA E FAGIOLI</Descrizione>
+                <Quantita>1.00000000</Quantita>
+                <UnitaMisura>PCS</UnitaMisura>
+                <PrezzoUnitario>11.81818182</PrezzoUnitario>
+                <PrezzoTotale>11.81818182</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>3</NumeroLinea>
+                <Descrizione>CARRELLO MISTO</Descrizione>
+                <Quantita>2.00000000</Quantita>
+                <UnitaMisura>PCS</UnitaMisura>
+                <PrezzoUnitario>22.72727273</PrezzoUnitario>
+                <PrezzoTotale>45.45454546</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>4</NumeroLinea>
+                <Descrizione>ACQUA NAT</Descrizione>
+                <Quantita>1.00000000</Quantita>
+                <UnitaMisura>PCS</UnitaMisura>
+                <PrezzoUnitario>3.63636364</PrezzoUnitario>
+                <PrezzoTotale>3.63636364</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>5</NumeroLinea>
+                <Descrizione>ACQUA GAS</Descrizione>
+                <Quantita>2.00000000</Quantita>
+                <UnitaMisura>PCS</UnitaMisura>
+                <PrezzoUnitario>3.63636364</PrezzoUnitario>
+                <PrezzoTotale>7.27272728</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>6</NumeroLinea>
+                <Descrizione>CALICE di Amarone Valpolicella</Descrizione>
+                <Quantita>1.00000000</Quantita>
+                <UnitaMisura>PCS</UnitaMisura>
+                <PrezzoUnitario>10.90909091</PrezzoUnitario>
+                <PrezzoTotale>10.90909091</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>7</NumeroLinea>
+                <Descrizione>Verdure cotte</Descrizione>
+                <Quantita>2.00000000</Quantita>
+                <UnitaMisura>PCS</UnitaMisura>
+                <PrezzoUnitario>6.36363636</PrezzoUnitario>
+                <PrezzoTotale>12.72727272</PrezzoTotale>
+                <AliquotaIVA>10.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DatiRiepilogo>
+                <AliquotaIVA>10.00</AliquotaIVA>
+                <ImponibileImporto>101.36</ImponibileImporto>
+                <Imposta>10.14</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+            </DatiRiepilogo>
+        </DatiBeniServizi>
+        <DatiPagamento>
+            <CondizioniPagamento>TP02</CondizioniPagamento>
+            <DettaglioPagamento>
+                <ModalitaPagamento>MP01</ModalitaPagamento>
+                <ImportoPagamento>111.50</ImportoPagamento>
+            </DettaglioPagamento>
+        </DatiPagamento>
+        <Allegati>
+            <NomeAttachment>Fattura_1031.pdf</NomeAttachment>
+            <FormatoAttachment>PDF</FormatoAttachment>
+            <Attachment>JVBERi0xLjQKJeLjz9MKMiAwIG9iago8PC9Db2xvclNwYWNlL0RldmljZUdyYXkvU3VidHlwZS9JbWFnZS9IZWlnaHQgNTQvRmlsdGVyL0ZsYXRlRGVjb2RlL1R5cGUvWE9iamVjdC9XaWR0aCA0NTIvTGVuZ3RoIDM1MTcvQml0c1BlckNvbXBvbmVudCA4Pj5zdHJlYW0KeJztXHtAFcUaPypIikIoKoUZZl69gYLmK03FR4WUdkulfKKF+UxERU0zwkQePtDSLM1bKaWCipGAkkpm+cwHopnP8Bk+Q7Rzrwh+d3Zmdndm9+zhcHa5hz/O7w+Y/b6Zbz7mtzs78823mEzG4KmI5G0nbxQX3z6Tu3TiPw0y6sT/Dz5RvzwEFnkxLRztkxMVQdOlf4Ma69o52i8nbMYsswUGBXxc29GuOWETgn7VYBDhbIijvXPCBrx5X5tChGmO9s+JcjHdKoMInzjaQyfKwYzyKAT4zNE+OmEVI8qnEGCOo710wgra2kIhwABH++kEj6DpG3bkpsc+j4qPXLCNQ3NjRzvtBIOOW0Ri9r5oWmQbhQDZjnbbCRnRbEBtzT1bOYRXHO24EyLm2UyaAvmO9twJinB7KQTo62jfncBoZPvcqcJWRzvvBEaC/RRC6ZOO9t4JBLdLOjiE8Tb3U6tGJf4RlQF3bw9Hu2ArOuihEDba0kXv9zLyTl84m/fdtG6V/dcYhIDI9OMXr1/5LXtqG1Ya8bafgZ14vxVh0PmPTXE1TZx1Lc++a9Rxpv6+IcZ4XTE8l5PTvgLV26aVyR5vCJLksQDDDPSqi2EL+yhdHJb5lWM+OF/RIvNxY/yuALyKAC49YnP1j7Cf+d+v3bgHL/eiRMVkgNcNdKsdQI4xll7XxSGUc3+/q25x6SljHLcdDVCv92zOPUhDtU9FN8XlRuEH0NUHVFNVOQxer4/DA1OsJUlNtNTkorshnlcAg8+ftzlAvw55mMSsv+LQ9aukWDU5HLBHH4MCytI6aZnvxVQrlYvfGuB5xeDmZmtNxBNEcJJEgL/cRF2V47DFVv0MYiyzvG945JZYIXV4S5+n+q8RL5/V7XploQnyLlohywMYiwtVkMN+WnlrFcdhP0sdiNGDc+KWonsREaTodb3SsAHgR6VsIEAuLlQ9DocZxiBCYTN1B/VLiO6ytyQKJpJbdXX6Xlloipz7h1JYqxjM2OEqx2FPIykEuOqp6iGaqthtciYRBUuCFuMWpmVnfRM/qL6itffQxPVbM1PmDfZRKLrOXpW5ddOSqFbK/p4MT1iblb1+/qgmSo2rp6eLWPLA8379/jEJc0erlmNoAZOhHio0mQYIv5Uc1u4dHZcQM8SPlVVz9+R2MTU8PGuy102Hf5gQN7qlUNTNoZeOSLdF7FB1QRNUv2Zlg4ksklx5TDootb+3nGXRZ4WUYl6y4UVGMUKOGByewL6Gw3+QNualaf68JyPMZnrCMsp89znE9oq7pOb3TfmKpyyeiXYePwJPJTyHvkuuESNl2/rJ0sZXzFzsqvM98/vyVZcMelKb84LJ1Ekvh98ZTCHAW4oemlF3ufH0J7JkfDGpkDNwqbX8t/KaLeJQ1+DdPj1QbDDoBKe4/yrnCtqlvkFKUwDamobeQVWKhR9w82m2XnMktrKC5TgMwwu2u9gKrHURxX4Av7Bt0HS3ULqYhivfwTdQolBVF4eddVOmwh1FJGQIER/nhK7BvXr06BEiTGLtjygtFDWktZqXKTR/DSeKDGWT1V6C+IntKm+C2F7fkQZ/ApQ2iEA9xXer79XhI7Tfya/G1Bth/TSN5XAs6uOPmV0aerUcLuSxHBCpb/I3bGPbdAOYK5Zno4pnp7ar59097gbAAl+zPg63GUCaEoozjEQiXablQojagjjtSrtWKUckE8uHiJcyx/jd10xtiotEshwWbULMP0au2qEnIoyplwQQb2XQGA67oi4+FWMVr9wRHbTKobACWUXDRd6rAPbc0sVhEwMosz5sJtNGIh2n6USqoD63enJExNzzlBpfrKBHKb8ODnomZOpeoXi2DlaQN2xpTPeWHcO/xTujl4kpnJZeuGnGqIiZ4mci7BEJy+FDJgAqTLLf8R69Y2XUZA5dC9BzJCv80ct7KB1ZTQ6rnQFYIysmCE7q4dBCGNMAtOT6oA+Tdt6UL7p7qbY2jTaQKfM9XL5A5+aeP4iW/UqYSia/ZIB51FT163AwnPBsWkJMzWd6Yjnk7ir321DAvAJ2SWE1i5A5HA1wkNWEoYU5WWBpc4jqXGYXYeN0criuUjgczfWRR4Sdtb2YNEYqepJlKLm3l+NylqSMpQ9HF2JR2m72WCxVeW22bPacormCw8WMAr1TSpgNBnpD99R2l+Ewj3/OTaZ9AK/hgjaH2QBjuDZL9HGoWk4YgmS2i+q/EaGNcbVcXJkEcFbgclFzZZ1uxGJsOaaW4VqHGAnHIZfH9TkA80nsCSU1PCQOWwEc5VXDAL7BBU0OH70HxY9ybdro4/BapXCYynZRja72bfxq+FtcmWytyAEeXB+v2N4/Q/tZGWjV1Ae4Erse5jgcytadD9BFvsoH6GHFsMThOHkWp/AugQJc0OSwBz81mHDQSg+HRm/wCfi876NEaGP6xUpceRMuh4oGb6aOZB9GlzOiYtecjtqmJuMqxxgJxyF3FI9ul+7y1QGAUCs+Shx+Js6cMg5DGc4P0+RwgmoC6VkVOdzC9bGbCPtbdaRJn+ilKRtSVyeStyd5Dl1OyTZLcsY2kmpPYTo7urANb6pe74nJq9PSUhb8WAEO53A32TbFU6qAxGGm+hWRSm8GTQ7jAUbwTXRyeKVSOPyG6yONCKdaceOV9CLeAg1TdShlhYWx4tKx+k6udjqzkW+/6jJvyubnkOHwK4AZVtyVONwN95Uv60/pklaTQ7RQ68c30cnhXsP5E5DA9RFPhF9ruGAyeahXx2Kosds5TnxUTGN1/ZKTP3hbtLVAZcoeDmPQJtzKqEkc7odiP4VuMQAO/GlyiDb1iiw2nRx+YRRtHPikLxpUuaTlg3ue2oIULq4zjc2Gg5PSJi50C/cPc14g0s1qU/ZwOMB6ppnE4V4wK5OCltJXpCaHK1RbZZ0c6ktI1AKf9N2CSrV2XGupfu+axLiFKWQmZEL+NXot2C2bniIr/MdnyMvqM9UFkXjKdWzdwrlJX52ym0Nf1R/BQeJwOzxsrdClAPQWfmtyuAhgMN9EJ4feDyqBwn2KTugmdKeyc/JMBRFtHh3CL5QcCngmki5uYT8nb9gvVey0A7r0KsbF66+T+HWU3RwKwbxI7VGTOEQboZcUup9pMAlxyIXNJQ5nAMzkm+jkUMg5MBzKw6fZVM6nBbvnkCjVHKy7XY+Kd1niEOFjYuOKMj30JcIbDrwNwKUHYkRouf0cooE+oT1oEocfqv65S627UIjPn540azyHAwHS+DZ6OXzWeApv1FT08Tg9XXjI7pufP06PMshdtJqKfe6zHAYzX4nfwIpr+IzJt6ssX0yMjzLhIQUmgHnZfg59wNpmSOIwBOAHXhUqBs8bF9PkG4ogkcOn0QKbH6Hn9Z4BbzScw5GqPpaJquni6Vr7VdLAk6yMJVTxb2A4bAbX+khGyCc9F/BNvgPi64jy90mLN03iKZeYSEC2+PZxKIQarqo/P+ggWSZm6t6GB/yiJkPc/dUr5JdFA6V46Unl7dFZL4cN/mswhbvUfdST8ikKFg0LeXn4R/vF6zAxuPYbqTkWWA6FBWs6XXEOIoofhXKkYGkSSdnwPE0UQqLLTFy6RWLhYpDHPg4blvKnURhJEIl5lWPeaJG5jq3RHuAuOU2sfhzMvrKixU2Jw3kAR9g21X/WnRPVz1gK/2pgoQ/N7wBGm0yzKGudXGt2/VKUCxzWTKEkxA/pFbaUKqbIHt9aGxEaOukPcvE786fs713bpY30DyHs49A0EuQJnqCukBaLp3KZQzQxsnY8L8gr543s+U2g8CagHApnth/KbdxzQX9u4mR9pPEwWw5Dv2+xcpEQlGwlXl25in/h0IzAoddVdQsc8U+0YAqvl+reoVfXSPwJ7yDt5FDY6MEe5sBs0DmAkr7iiInn+DHApIP75zPHJMPQe0+MDg4vg/PXpHN8IegxXazWMR9Ki/TnCOv74onDlbYafVj6v2+7SQZnKieMxJtBPJc+pk4UISezU1TydNLLNE4Yg/PJ7eXQ9InQ+vu3WtWpUeuJ0Fgh1HCSfhjE5tMIyVmbX/NAU2In4dG/JB2xuKElVUEYem3X7Z8FsMXvTzmfRniVZPf3NJlceqKt1MUXLxiQqx9aYAddlpClzAGVEXJMUbdAzHbwYFPRok3pwi+alfIOH/t8QE/uTR138Lakd9ImRvg52dScYZwYL6XNRCnWXokWTptG3sR2bhfeIGuGZHGRM53Nvvka1/n9GJ41fnlMbo5Pqm+dOHEbhC9L3ACSRI3nT4Kq6FT+n+jXAR8TwE+a42Yz6iTdtZc2BofesNrJ6H1y1Yc/jZFz/+qkiOKDfcj3RbCZqtwnHpLalK4PkI2FpslrsV+ZuMfc/1Dh6SE0ysfu88ZIS8KJUioHQRx39kTRMO6i1MnlJXJu5VRuZTlQyo09xScwdBNP2I+E4WgVc9Q440+quohen4/ft5CUawcaRWadOHpEE4ePXi2+ceyQdoX8w8v7lNtJy3eTN+TszFo9N9yPVwTMStmZmzoPPwkegQEBgUyGtn/k4vTtO9MXjVL8R7GGYXEp23KzV87qwIkbT1y1PXfz/H8JoRq31q0CAtnE0XqBrem39fXbBHKH6Y2CWlv6MNE1eOby9KxNy2Z0Zbd09YMCuU/0O81ambHly1h1MLFv0vqs9Qk49lbTv20jRlM7LGldZtr8/oJZF/9n/Sz0zeB/APhzHQplbmRzdHJlYW0KZW5kb2JqCjMgMCBvYmoKPDwvQ29sb3JTcGFjZVsvQ2FsUkdCPDwvV2hpdGVQb2ludFswLjkyOTIxIDEgMS40NV0vTWF0cml4WzAuNDU4MjUgMC4yMjIxNyAwIDAuMjYyMTQgMC43MDAxNyAwLjA2NDAzIDAuMjA4ODIgMC4wNzczNiAxLjM4XT4+XS9TdWJ0eXBlL0ltYWdlL0hlaWdodCA1NC9GaWx0ZXIvRmxhdGVEZWNvZGUvVHlwZS9YT2JqZWN0L1dpZHRoIDQ1Mi9TTWFzayAyIDAgUi9MZW5ndGggMTc0NC9CaXRzUGVyQ29tcG9uZW50IDg+PnN0cmVhbQp4nO2d/W8TdRzHIf4H/qhQnsbGMOLT5mBbS8ueIKKyp7LZiUEM0cFQUAiIDwGE8SBqFMKUh4AmijNqSJCAoEZU/NXEH4wxJoZpv3dduz6u7bb25l2v4LJbut71+72vub7fef2wdLvd5/O55ZXvXXfX8XEm8T2xHAAA/m+wER7DcJ8YAABo4a1G3eE+MQAA0MJbjbrDfWIAAKCFtxp1h/vEAABAC2816g73iQEAgBbeatQd7hMDAAAtvNWoO9wnBgAAWnirUXe4TwwAALTwVqPucJ8YAABo4a1G3eE+MQAA0MJbjbrDfWIAAKCFtxp1h/vEAABAC2816g73iQEAgBbeatQd7hMDAAAtvNWoO9wnBgAAWnirUXdYjcLjlBGbK0lDKWlcJLZWKa/o/A1ie7WwcjGpXyg+/mD2d/I+vgAAc+CtRt1hMgePy7e2ljSUDW5YFTq0I3Rgm+/JOtmovk5Hvj7scgmr7hHblgZf7w4ffdm/qVVoLFOE3OXifogBACbAW426Q38IHpfYvow454WP7U0PDap7SXlvBvdvlV/0ddROr1OPk7jmB55fO/rbL+rmUiw63H9aaCpXFqjQKQBFADcnGg3lCWRE6rXbomeOavcVOrKTOGy+Dnsuncoidc6TRSrFIpM2T1y9QFYsgE4BKAbM0B/V0GxfucK5zFs7K3J6CpGqCR3c7s2hU0Wkc/097dJwdMrN41e+IC7oFADrw0p5zEKtd3VFKov05OHcewz1vji1TjMrUv/mVikayrG5olOsTgGwOjQ1Z0roNH57RXrySD47DfW+pOi0c4JOPU6vItK23CJVc0unD0GnAFiVQtVmeih0LfuwvTp/kaoJHdiW0alD/e8p4prv39SSjobz3Dyr0zXQKQDWxIjOuKbQlmUTuqu9NXdH3j+kd9fBfVvUt6LE5orA9nVSZPoV6cTEL/UT5zzoFABLotcn3FNQv1mRzoqcOGBs78E9Pd7qu4TVS8b++sPA5sNffSovaMU1FdApABbDmFI4xnizskjX1iin9n29hRQQ3LP5n4o7A1s70+Gggc3jqk6bK6FTAKxEIVbhkgKadZK6kvDxfYXXENzbM1Ay0//cmvyvl07M8MXzQmOZLHbuRx8AQIvCxWJyDHcqrFw8tGM9nSIkKfha90DJDH+3jrefJiZ8/A2hcRH3ow8AoAUdt5gYg5121JKm8sQPV6jVkU4PvfpsRqfNkn6djt38U2ip9Lmruf8BAACoQM0tZsVgp+5qsbly9PdfaZaSTgWzOm1Ja24gnWbTSGhwfZPY8jD3PwAAABVousWUGOy0wy40lSd//JpyNalU8JWNAwtm+HvcUjyW/3byutQnixTrUgCsAmW3sI/hTpXrpbueoV6PlBob2vm0otMtbmk4X51G+noJrpcCYCGou4V1CmmW1JVE+g5SL0kaG1V1GtjiTueh0/ilfuVxfFiUAmAhqIuFdYw363GK7hqvwxY59Sb1qm7rVFmd5jzZj1/5nNSXis0VygOoeR99AAAtqFuFdQrqV32kid2m6078PCPrNKCuTrd5pGR8yp/JihS3kQJgOagrhXUKbVnVqYOJTsdHRwLb1w2UZHQaH570zYxIF0KkAFgS+j5hHApdZz7kzmufzeRkfySZ0enMoV0bxlNjt19XnhMFkQJgXajLhHXoNJ5dnc6JnnmbeoXSyEjghY6/S++IftKnvpK4dgEiBcDaUDcJ61Dr/dbJPgudprw3iWv+4FMN8tfJn78lDaV4rj4A1oa6RliHZvv/6fQt6nUO7d4o+zNy8rDPXQORAmB5qDuEdShPIKNTYrdFz75Dt87Q0d3yclRYvURsWwqRAmB56ArEhNAfgqzTtmVk+Zzoh+9RrNPf3SKsvk/5TBPehxgAYAIU7WFOmMwho1PlZJ+STmNfniP1pcpHl/I+vgAAc6CiDjPDahQel0/V6bl3C6ww8d1F0lQutlZN/gxoAIB1oaE3U8NwGtm7ombHPjpmuDxFpPUL8WYTAMUGPcmZFLYD8biUa6eOObGPTxioLXn9snxqL0CkABQftFXHPMxnouh0KXHY9Oo0+f1l0lAmPPYARApAEcJGeAxjxlhu6TSat04T1zMiffR+X9cK7scUAGA+LLXHJCZNJqNTr90WO//BtCUl1FN7ZUUKkQJQpLCXH+WYNxxVp8vnxj47k6Oe5I1vSOMirEgBKHLMUiC1mDqfLpfYWqXotP/0lMUkblwjTeUQKQDAXBFSiNkj8ig6JYpOT02qJPnTVWHlYuXmJogUgKKHhw4LCocpqTqtK4mc2J8WvXINUjQsq1V45F6sSAEAKuyk9y/niACgCmVuZHN0cmVhbQplbmRvYmoKNyAwIG9iago8PC9GaWx0ZXIvRmxhdGVEZWNvZGUvTGVuZ3RoIDE3MTY+PnN0cmVhbQp4nJ1YXU/rOBB951fMy0pcaWv87YSnDaVUWZWktGm1QvelFwrqqpBLKax0f+3+lB3nA1rHacMKiSr2OTP28Xg89svJywklAfyD/43ioQT3dzI8YWD/No8nXIEyApRUwJSEzdK26DAEbjhRwAPbdHHcICWhZCwA97d0oQ2DEG2IyiBjyn64zR38fA6caqJNw4R1JgWwgNneqq2CYrsLpayaqORVk1Vjd+48NGS3tVLp4uQGdT4bThk8vh4fNhpmgSpkFkHwaeBLCyVLA0zSaqxVg9LVN8PpSBogG4JilFII+8GUASY04fWk6nYe7rdf/M8lru2hf8feTTHNF5w9EvCPcyI1DhKMDgg3cPcEZ6unRwaXOZTYi+xEaAiohuz+ZJDVbWdXaBvbHk5oYaiQBOfJmMWd9qN5OpvAlEzIiHzL/i7wJZwoykIN7i8aoNBjvKBfDpL0Ok6i2zhNBpbOtMDFpkXnmMTzyDbquqWfXsb9AVzF0340KvC9ug9t8hKUDUaDqzRJi+7SXi8oeuLkMp7Et7fpp6d6IIPrKB7V4w/2pktBlHOlXGlNOeWC747KMoxluIAPU55BUqkUE1QEFvjZfLd4z982r5v1ZvW6zTeL5+3yj/XycbF+WqzWZLW16GJtcGVYMUDcSLgcJkT+06fH5rogy+Vovs+ZxxGUvN9tpMzj0Si6mkRJP4LLuJBsl62EZZ/OB5M0ieD76Xzy/RvSx+cgDEXTPYizyvFHIB0LDIxeUylxmfZn14MkS2uByiVMsHGSwl5vmVwqWpRFMLiOp9M6onZ759FolkVlYJSZqrabxWO0GsM4GkYfhivMjmWMOwzZW6+JJM0G+3wctuTVNplNq4it0hnXZccoRvSgDhe7q3ZCr1eCe0wV4Ksoy2aTaF8RRgVz58n0GTVnGIjK7RnMJr6x99Mki5IsdmftxpqguFpgqKwjx24fDJ3hGHDXzaMsncQ7QbdP06FoBNxoAP30Gte0H6eYrGCcvy8f16vFcw7z5SZ/Xr4uG7EloecxHhTRfFoGndOHh5Xtw4TyvjiHUmxeDYJyFhjKGpv2FOAMCuxp/+oIyXGnnc2YLdfLh/w5Pwfc9oHmTGJGARjYTX0OvV7P3SfBsX2Cx1mVEfPn7Wb1422bo45JFMPi9TVf4xfqCPf5O3Z0Tssy/Mi80RCTMiQE51RufTs6qKepMJ/hEOwZ8tfDzhFyuBixR6bB+iOsDqmHQ3iGSiLScjgzBPXqQBIMz7bysDfY2omiNGGy4EgkdxqbpJLIsnZTirBuHBUSzb/GUUySgHk4VmsOf2ISGHYqgVzlp92YbWvQke5fja5k/7p0ZLesUFe2f606sltWrWTvH9wBIoxzbuf3q7tl88DGLF+shYsfb/L7fLvNmwyBJZ+HcPOGRcVq+6+HYDTBQ93jYvnrl8eB5JRgZdjAx08/8+fVj9XaMw0ZhER5po2FHvzWhCsRksAHRxebj0m/7G2IG59sGECOzD+XG69qGG3aQxAeKJ6TknmghAXcM3XJCFVNOAqids8QiZFvo88WCCVOFDiPxZAR4xkro4RSj5hSkzDwwhXdHYHC07+D+1pbGjjxEk1tDQZXeIiko9gjHOYDJppEBuNf/rAMjQfNcJsFHlXwIqT9cO7TGdeko84Nk4d1bsBFBd/T+bj7SmcZuKkimkwGo1EKWO2W9aZX5gaPH5K5iebEcNMmcwMuFZG+cJaB7Chzw+RhmRtwRT0yd3Bfy6z1vr2ofzPDUijK2hV2KS2BXOaLBloQLXRrvvDBpU9gLboK3Bhui8CK2UO0AZc+fY97r/WVyqfvMJq26+tSWiK40tdFH9HXhRtShrurr+Rd9XUtHtHXhQc+fY97r/Xl0k0TI/tmcr+C6Glhb1QwX6x/5mssM9brRbvorp2D2bmJxjqWhq1pwwdnPtU566q6x+ShtNGAc5/sx93XslP3brvc3L9tlnCH1ZmnEKpVdmmHQ9tFayLKZOAV2UXjFI3wiUxpV5EbJg+L3IB7c0eL+2P3yeJ1Fc8bdNTlQmmoRRYkpu1kOpB4YIgxPk9fvYI1THS9g7UMuyO9bQKe24jtt2/J2ikPW0pzjoWyYB74oeqfcnuV83Jet55cxKSx2YXJbpUX15QIH5oR7wmAZowXj1dP/66yApkP+LEHldMszewLV3w9TpP4Ii4fACk8tlhW9MuW59Fhk5x/1aTz8OoaVkKgmLiGn0+A+2+WO3L72CFBuZnQ7exK/HbXdWHNm2Ss8su7TJONgR/KzmIUj7nRcBjPkiye767bf1ev2kwKZW5kc3RyZWFtCmVuZG9iago5IDAgb2JqCjw8L0NvbnRlbnRzIDcgMCBSL1R5cGUvUGFnZS9SZXNvdXJjZXM8PC9FeHRHU3RhdGU8PC9HUzEgNiAwIFI+Pi9Gb250PDwvRjEgNCAwIFIvRjIgNSAwIFI+Pi9YT2JqZWN0PDwvWGYxIDEgMCBSL2ltZzEgMyAwIFIvaW1nMCAyIDAgUj4+Pj4vUGFyZW50IDggMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXT4+CmVuZG9iago0IDAgb2JqCjw8L1N1YnR5cGUvVHlwZTEvVHlwZS9Gb250L0Jhc2VGb250L0hlbHZldGljYS9FbmNvZGluZy9XaW5BbnNpRW5jb2Rpbmc+PgplbmRvYmoKNSAwIG9iago8PC9TdWJ0eXBlL1R5cGUxL1R5cGUvRm9udC9CYXNlRm9udC9IZWx2ZXRpY2EtQm9sZC9FbmNvZGluZy9XaW5BbnNpRW5jb2Rpbmc+PgplbmRvYmoKMSAwIG9iago8PC9TdWJ0eXBlL0Zvcm0vRmlsdGVyL0ZsYXRlRGVjb2RlL1R5cGUvWE9iamVjdC9NYXRyaXggWzEgMCAwIDEgMCAwXS9Gb3JtVHlwZSAxL1Jlc291cmNlczw8L0ZvbnQ8PC9GMSA0IDAgUj4+Pj4vQkJveFswIDAgMjAgMTBdL0xlbmd0aCA0OD4+c3RyZWFtCniccwrh0nczVDBTCEnjMtAzNTC0NFNAp4vSuQwUTBVCUrg0DDVDsrhcQ7gAN4YLQQplbmRzdHJlYW0KZW5kb2JqCjYgMCBvYmoKPDwvY2EgMD4+CmVuZG9iago4IDAgb2JqCjw8L0tpZHNbOSAwIFJdL1R5cGUvUGFnZXMvQ291bnQgMT4+CmVuZG9iagoxMCAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgOCAwIFI+PgplbmRvYmoKMTEgMCBvYmoKPDwvTW9kRGF0ZShEOjIwMjUwNzE2MTIyNDMxWikvQ3JlYXRvcihDYXNzYSBpbiBDbG91ZCkvQ3JlYXRpb25EYXRlKEQ6MjAyNTA3MTYxMjI0MzFaKS9Qcm9kdWNlcihpVGV4dK4gNS41LjIgqTIwMDAtMjAxNCBpVGV4dCBHcm91cCBOViBcKEFHUEwtdmVyc2lvblwpKS9TdWJqZWN0KEZhdHR1cmEpL0F1dGhvcihDQVZPVVIgUy5SLkwuKS9UaXRsZShGYXR0dXJhXzEwMzEpPj4KZW5kb2JqCnhyZWYKMCAxMgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDc4NTQgMDAwMDAgbiAKMDAwMDAwMDAxNSAwMDAwMCBuIAowMDAwMDAzNjg4IDAwMDAwIG4gCjAwMDAwMDc2NzMgMDAwMDAgbiAKMDAwMDAwNzc2MSAwMDAwMCBuIAowMDAwMDA4MDc0IDAwMDAwIG4gCjAwMDAwMDU3MDAgMDAwMDAgbiAKMDAwMDAwODA5OSAwMDAwMCBuIAowMDAwMDA3NDg0IDAwMDAwIG4gCjAwMDAwMDgxNTAgMDAwMDAgbiAKMDAwMDAwODE5NiAwMDAwMCBuIAp0cmFpbGVyCjw8L0luZm8gMTEgMCBSL0lEIFs8Yjc2NWEwZmFmZDg5Yzc5NjQ0MDg1YTJkNWE3MGM4YTM+PGI3NjVhMGZhZmQ4OWM3OTY0NDA4NWEyZDVhNzBjOGEzPl0vUm9vdCAxMCAwIFIvU2l6ZSAxMj4+CiVpVGV4dC01LjUuMgpzdGFydHhyZWYKODQyNQolJUVPRgo=</Attachment>
+        </Allegati>
+    </FatturaElettronicaBody>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="id-2e7f9db2c7965cf5e4acd4851abb6b5e"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><dsig-xpath:XPath xmlns:dsig-xpath="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</dsig-xpath:XPath></ds:Transform><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>4uQXZagNB71bqwJ9AUWgGmbowvqKiEf7pI1cdepOXmI=</ds:DigestValue></ds:Reference><ds:Reference URI="#keyinfo-id-2e7f9db2c7965cf5e4acd4851abb6b5e"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>X0O11yjlFcuDAr5MKgAhGmlzQztWOL9/7k4NIfJmLK8=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xades-id-2e7f9db2c7965cf5e4acd4851abb6b5e"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>OXwrWmY91WQe9RTsXqg6n7rHt3udWAEh2Yy8TYvNbUc=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="value-id-2e7f9db2c7965cf5e4acd4851abb6b5e">oVpMjCn1P+bWcuht5u1mNRALkgin2NiIsfqq60sasrO388ofBo7c1lBN+PbDS3fVslHJp55SPANqSza4PX0+WwfmbPD/WGVoh16z3g3uW8dWIoYrzJQpvteQH5c7I3SJJtcIrPQFn55xTC8jCUCkyhvfYhN3/nnCDmdQNYfIBh16sB4pc+5TTKyyCnU48Ce/GQ98IrhCuwpaTu187Buezoqh2a6zwVJmiEDm78Ij1zpxqEBs1QyX9E+aZd59Isyy1lbwBPPwf+Wb1nFSSR+bIN0b7oGr88JLXGhGzupuefJBCr98XYiHF8GBmf0L/8H/u7zM8bTqS4wGOdDNq+o6Ww==</ds:SignatureValue><ds:KeyInfo Id="keyinfo-id-2e7f9db2c7965cf5e4acd4851abb6b5e"><ds:X509Data><ds:X509Certificate>MIIIkDCCB3igAwIBAgIICxdy4KvP5IgwDQYJKoZIhvcNAQELBQAwfTELMAkGA1UEBhMCSVQxJDAiBgNVBAoMG05hbWlyaWFsIFMucC5BLi8wMjA0NjU3MDQyNjEgMB4GA1UECwwXQ2VydGlmaWNhdGlvbiBBdXRob3JpdHkxJjAkBgNVBAMMHU5hbWlyaWFsIENBIEZpcm1hIFF1YWxpZmljYXRhMB4XDTI1MDUyOTA5NDMwMFoXDTI4MDUyNzIyMDAwMFowgY8xCzAJBgNVBAYTAklUMRIwEAYDVQQEDAlESSBSSUVOWk8xEDAOBgNVBCoMB01JQ0hFTEUxHzAdBgNVBAUTFlRJTklULURSTk1ITDY2RTMwWjQwMVcxGjAYBgNVBAMMEURJIFJJRU5aTyBNSUNIRUxFMR0wGwYDVQQuExRBVURNMjAyNTA1MjkxNjg2NjQyNTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANwm8MFhChQOkuoFqT7piK85179+djWpH8/L60ul7IrgEfHA2DZA0Ikhf66BSvRizm+b/qd9WzMrPaM+j8ipBC0F4FnaE0MLWIbPphyjp5ih+DtEMZtfjnMQtToB69TIVasWtGBdKr9L8PEwS/3cGvVNJEHwIsyQOdNzI+SLPXVF/F1owX03dfaaQdr8REsIRAt+ScTopZOGjba5GBPsMJ9zsfcRVvJsVh7hT+jMI6fT6SMTul4Uk6J6jlYX4pQo/Un8T0m5WpmI2/OZ5aSljlZbXCK3Wd/9kYmwHXatVIIeBqgb+nD3HaQip3kme2JELakbxXlIyTDCbU4viSM0HfcCAwEAAaOCBP8wggT7MIGcBggrBgEFBQcBAQSBjzCBjDBRBggrBgEFBQcwAoZFaHR0cHM6Ly9kb2NzLm5hbWlyaWFsdHNwLmNvbS9kb2N1bWVudHMvTmFtaXJpYWxDQUZpcm1hUXVhbGlmaWNhdGEuY3J0MDcGCCsGAQUFBzABhitodHRwOi8vb2NzcC5uYW1pcmlhbHRzcC5jb20vb2NzcC9jZXJ0c3RhdHVzMB0GA1UdDgQWBBRIVk2H1V+IX2yZRHpI1UgWjYt8lTAfBgNVHSMEGDAWgBRj/e3mjGJHSM/qCUFzdhHiZGJ7EDCBzQYIKwYBBQUHAQMEgcAwgb0wCAYGBACORgEBMAsGBgQAjkYBAwIBFDAIBgYEAI5GAQQwEwYGBACORgEGMAkGBwQAjkYBBgEwgYQGBgQAjkYBBTB6MDsWNWh0dHBzOi8vZG9jcy5uYW1pcmlhbHRzcC5jb20vZG9jdW1lbnRzL1BEUy9QRFNfZW4ucGRmEwJlbjA7FjVodHRwczovL2RvY3MubmFtaXJpYWx0c3AuY29tL2RvY3VtZW50cy9QRFMvUERTX2l0LnBkZhMCaXQwggLwBgNVHSAEggLnMIIC4zCCATQGBCtMEAUwggEqMIIBJgYIKwYBBQUHAgIwggEYHoIBFABDAGUAcgB0AGkAZgBpAGMAYQB0AGUAIABpAHMAcwB1AGUAZAAgAHQAaAByAG8AdQBnAGgAIABTAGkAcwB0AGUAbQBhACAAUAB1AGIAYgBsAGkAYwBvACAAZABpACAASQBkAGUAbgB0AGkAdADgACAARABpAGcAaQB0AGEAbABlACAAKABTAFAASQBEACkAIABkAGkAZwBpAHQAYQBsACAAaQBkAGUAbgB0AGkAdAB5ACwAbgBvAHQAIAB1AHMAYQBiAGwAZQAgAHQAbwAgAHIAZQBxAHUAaQByAGUAIABvAHQAaABlAHIAIABTAFAASQBEACAAZABpAGcAaQB0AGEAbAAgAGkAZABlAG4AdABpAHQAeTAJBgcEAIvsQAECMAgGBgQAj3oBAjCCAZIGCysGAQQBgpprAQEDMIIBgTApBggrBgEFBQcCARYdaHR0cHM6Ly9kb2NzLm5hbWlyaWFsdHNwLmNvbS8wggFSBggrBgEFBQcCAjCCAUQeggFAAEkAbAAgAHAAcgBlAHMAZQBuAHQAZQAgAGMAZQByAHQAaQBmAGkAYwBhAHQAbwAgAOgAIAB2AGEAbABpAGQAbwAgAHMAbwBsAG8AIABwAGUAcgAgAGYAaQByAG0AZQAgAGEAcABwAG8AcwB0AGUAIABjAG8AbgAgAHAAcgBvAGMAZQBkAHUAcgBhACAAYQB1AHQAbwBtAGEAdABpAGMAYQAuAC8AVABoAGkAcwAgAGMAZQByAHQAaQBmAGkAYwBhAHQAZQAgAG0AYQB5ACAAbwBuAGwAeQAgAGIAZQAgAHUAcwBlAGQAIABmAG8AcgAgAHUAbgBhAHQAdABlAG4AZABlAGQALwBhAHUAdABvAG0AYQB0AGUAZAAgAGQAaQBnAGkAdABhAGwAIABzAGkAZwBuAGEAdAB1AHIAZQBzAC4wRgYDVR0fBD8wPTA7oDmgN4Y1aHR0cDovL2NybC5uYW1pcmlhbHRzcC5jb20vRmlybWFDZXJ0YVF1YWxpZmljYXRhMS5jcmwwDgYDVR0PAQH/BAQDAgZAMA0GCSqGSIb3DQEBCwUAA4IBAQC4+4LGF54dL5n0PAvtoou2OeY0XWd9S6GrLTMpf8SOkkObHbZZKm6h4nvR/ml1gyGsw8Q5E+uECqZGrWD5bXxuK0Y2mOeFonAMASnzu0huxJkqrFw2DxzcMuo4MB2v4IlvuMwDbVYbDNAnE2GB1DvKty96prJws2KzTjY2zanQp5s4EFHNqROy8ZNJNNOeCIwHr/XaPdgxVrHvkN7EJeSBlsGT1VwbK3QOp0Rme5v3eKbbtUl7NpJ05JPUCeNzC9hHSRAQoWtxk2dBPFg0dO/Q5tXMWR6CJZcbjaiHyBwgzygLGm/xaNaw2g2cx5w9mBopA+O5zAbi6JjfPoDrCQae</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#id-2e7f9db2c7965cf5e4acd4851abb6b5e"><xades:SignedProperties Id="xades-id-2e7f9db2c7965cf5e4acd4851abb6b5e"><xades:SignedSignatureProperties><xades:SigningTime>2025-07-20T00:07:37Z</xades:SigningTime><xades:SigningCertificateV2><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>fNYNZlCVU2qtRzfHqukckRq0Exoi6dLAvTj6dSNR0ZE=</ds:DigestValue></xades:CertDigest><xades:IssuerSerialV2>MIGOMIGBpH8wfTELMAkGA1UEBhMCSVQxJDAiBgNVBAoMG05hbWlyaWFsIFMucC5BLi8wMjA0NjU3MDQyNjEgMB4GA1UECwwXQ2VydGlmaWNhdGlvbiBBdXRob3JpdHkxJjAkBgNVBAMMHU5hbWlyaWFsIENBIEZpcm1hIFF1YWxpZmljYXRhAggLF3Lgq8/kiA==</xades:IssuerSerialV2></xades:Cert></xades:SigningCertificateV2></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#null"><xades:MimeType>application/octet-stream</xades:MimeType></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></ns3:FatturaElettronica>

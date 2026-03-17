@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd"><FatturaElettronicaHeader>
+            <DatiTrasmissione>
+                <IdTrasmittente>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>05006900962</IdCodice>
+                </IdTrasmittente>
+                 <ProgressivoInvio>ekezeGon3p</ProgressivoInvio>
+                <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+                <CodiceDestinatario>KRRH6B9</CodiceDestinatario></DatiTrasmissione>
+            <CedentePrestatore>
+                <DatiAnagrafici>
+                    <IdFiscaleIVA>
+                        <IdPaese>IT</IdPaese>
+                        <IdCodice>12945300965</IdCodice>
+                    </IdFiscaleIVA><Anagrafica>
+                        <Denominazione>Moon Palace SRL</Denominazione>
+                    </Anagrafica>
+                    <RegimeFiscale>RF01</RegimeFiscale>
+                </DatiAnagrafici>
+                <Sede>
+                <Indirizzo>Viale dei Platani, 16</Indirizzo><CAP>20044</CAP><Comune>Arese</Comune><Provincia>MI</Provincia><Nazione>IT</Nazione>
+                </Sede>
+            </CedentePrestatore><CessionarioCommittente><DatiAnagrafici><IdFiscaleIVA>
+                                    <IdPaese>IT</IdPaese>
+                                    <IdCodice>01880020126</IdCodice>
+                                </IdFiscaleIVA><Anagrafica>
+                                <Denominazione>Eninter Italia S.R.L.</Denominazione>
+                            </Anagrafica></DatiAnagrafici><Sede>
+                            <Indirizzo>Viale Carlo Forlanini 71</Indirizzo><CAP>20024</CAP><Comune>Garbagnate Milanese</Comune><Provincia>MI</Provincia><Nazione>IT</Nazione>
+                                </Sede></CessionarioCommittente></FatturaElettronicaHeader><FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento><TipoDocumento>TD01</TipoDocumento><Divisa>EUR</Divisa>
+                <Data>2026-03-04</Data>
+                <Numero>298/2026</Numero><ImportoTotaleDocumento>87.30</ImportoTotaleDocumento></DatiGeneraliDocumento></DatiGenerali><DatiBeniServizi><DettaglioLinee>
+                                    <NumeroLinea>1</NumeroLinea><Descrizione>Soggiorno (03/03/2026 - 04/03/2026)
+Vincenzo Condorelli</Descrizione>
+                                    <Quantita>1.00</Quantita>
+                                    <PrezzoUnitario>79.36363636</PrezzoUnitario><PrezzoTotale>79.36363636</PrezzoTotale>
+                                    <AliquotaIVA>10.00</AliquotaIVA></DettaglioLinee><DatiRiepilogo>
+                                     <AliquotaIVA>10.00</AliquotaIVA><ImponibileImporto>79.36</ImponibileImporto>
+                                     <Imposta>7.94</Imposta></DatiRiepilogo></DatiBeniServizi><DatiPagamento>
+                            <CondizioniPagamento>TP02</CondizioniPagamento><DettaglioPagamento>
+                                        <ModalitaPagamento>MP08</ModalitaPagamento>
+                                        <ImportoPagamento>87.30</ImportoPagamento><CodicePagamento>6152958</CodicePagamento></DettaglioPagamento></DatiPagamento></FatturaElettronicaBody></p:FatturaElettronica>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><FatturaElettronica xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+<FatturaElettronicaHeader xmlns="">
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>DSDSRN70M45L781D</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>26E100035</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+<ContattiTrasmittente>
+<Telefono>0458620717</Telefono>
+<Email>abatel@pec.it</Email>
+</ContattiTrasmittente>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>02281870234</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>ABA.TEL SNC DI STEVANO LORIS E C.</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>VIA CALVI PIER FORTUNATO, 14/A</Indirizzo>
+<CAP>37135</CAP>
+<Comune>VERONA</Comune>
+<Provincia>VR</Provincia>
+<Nazione>IT</Nazione>
+</Sede>
+<IscrizioneREA>
+<Ufficio>VR</Ufficio>
+<NumeroREA>228002</NumeroREA>
+<StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+<Contatti>
+<Telefono>0458620717</Telefono>
+<Fax>0458648364</Fax>
+<Email>abatel@abatel.it</Email>
+</Contatti>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>01880020126</CodiceFiscale>
+<Anagrafica>
+<Denominazione>ENINTER ITALIA SRL</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>VIALE C. FORLANINI 71</Indirizzo>
+<CAP>20024</CAP>
+<Comune>GARBAGNATE MILANESE</Comune>
+<Provincia>MI</Provincia>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody xmlns="">
+<DatiGenerali>
+<DatiGeneraliDocumento>
+<TipoDocumento>TD01</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2026-01-01</Data>
+<Numero>E1-35</Numero>
+<ImportoTotaleDocumento>304.00</ImportoTotaleDocumento>
+</DatiGeneraliDocumento>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<Descrizione>CANONE DI MANUTENZIONE </Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>PZ</UnitaMisura>
+<PrezzoUnitario>300.00</PrezzoUnitario>
+<PrezzoTotale>300.00</PrezzoTotale>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N6.7</Natura>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>2</NumeroLinea>
+<Descrizione>RELATIVO AL VS. IMPIANTO TELEFONICO </Descrizione>
+<Quantita>0.00</Quantita>
+<PrezzoUnitario>0.00</PrezzoUnitario>
+<PrezzoTotale>0.00</PrezzoTotale>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N6.7</Natura>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>3</NumeroLinea>
+<Descrizione>MOD. NEXI 40</Descrizione>
+<Quantita>0.00</Quantita>
+<PrezzoUnitario>0.00</PrezzoUnitario>
+<PrezzoTotale>0.00</PrezzoTotale>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N6.7</Natura>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>4</NumeroLinea>
+<Descrizione>PERIODO DI VALIDITA': 1/1/2026- 31/12/2026 </Descrizione>
+<Quantita>0.00</Quantita>
+<PrezzoUnitario>0.00</PrezzoUnitario>
+<PrezzoTotale>0.00</PrezzoTotale>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N6.7</Natura>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>5</NumeroLinea>
+<TipoCessionePrestazione>AC</TipoCessionePrestazione>
+<Descrizione>Spese Incasso</Descrizione>
+<PrezzoUnitario>4.00</PrezzoUnitario>
+<PrezzoTotale>4.00</PrezzoTotale>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N6.7</Natura>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N6.7</Natura>
+<SpeseAccessorie>4.00</SpeseAccessorie>
+<ImponibileImporto>304.00</ImponibileImporto>
+<Imposta>0.00</Imposta>
+<EsigibilitaIVA>I</EsigibilitaIVA>
+<RiferimentoNormativo>Reverse charge ex art.17 comma 6 DPR 633/72</RiferimentoNormativo>
+</DatiRiepilogo>
+</DatiBeniServizi>
+<DatiPagamento>
+<CondizioniPagamento>TP02</CondizioniPagamento>
+<DettaglioPagamento>
+<ModalitaPagamento>MP12</ModalitaPagamento>
+<DataScadenzaPagamento>2026-02-28</DataScadenzaPagamento>
+<ImportoPagamento>304.00</ImportoPagamento>
+<IBAN>IT29D0511611700000000003309</IBAN>
+<ABI>05116</ABI>
+<CAB>11700</CAB>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature1"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="reference-document" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><XPath xmlns="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</XPath></ds:Transform></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>vV9IkAnWQ4HRUCzLid8gND6nPXwyNy/kpkFKD+Z1Bqo=</ds:DigestValue></ds:Reference><ds:Reference Id="reference-signedpropeties" Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties_1"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>OLVV2T0/7P23XxqHqOZvScdlHV25nmP6TyuVSINW2ok=</ds:DigestValue></ds:Reference><ds:Reference Id="reference-keyinfo" URI="#KeyInfoId"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>kzlOahhGtLlnuapSqBpwFbH04OAmvSBSKxszKUNKEr8=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue1">xb2TRnpYn+X1lVZJZpjOMrrVjtVbiECnyc1C9rkwSCNGPtXiuufDvYvqxVFvvYAdRaU/Q6cYEdvE
+9UU8PkN7gZ5UzRVpQmIvIbRF5qy87EIeeNtpzxw1bYZ0Gq+tPzm6GwXWolN9CqEJFAj+uWq2sIFQ
+VIgi7xddQL8SR3Cwi2k1fJrZZ90RJni1Hr7BwWiA4UxiEQ8NqgzJXeREzMva5Kx5q4TB79D9BM8W
+ihwct14PADyCYIoIMtKAUYj8xbp6Z/zz6TN5YntRhxJS65x4u8248fqfAgLAU25hRNcfUk0WIHUD
+xg2DBgkcLmMWi8kbZ0wg/Li0MBt5kjRtMHcTXQ==</ds:SignatureValue><ds:KeyInfo Id="KeyInfoId"><ds:X509Data><ds:X509Certificate>MIIFITCCAwmgAwIBAgIICeVAAngAikwwDQYJKoZIhvcNAQELBQAwUDELMAkGA1UEBhMCSVQxHjAc
+BgNVBAoMFUFnZW56aWEgZGVsbGUgRW50cmF0ZTEhMB8GA1UEAwwYQ0EgQWdlbnppYSBkZWxsZSBF
+bnRyYXRlMB4XDTI0MDcxOTA5MzgzM1oXDTI3MDcyMDA5MzgzMlowaTELMAkGA1UEBhMCSVQxHjAc
+BgNVBAoMFUFnZW56aWEgZGVsbGUgRW50cmF0ZTEaMBgGA1UEYQwRVkFUSVQtMDYzNjMzOTEwMDEx
+HjAcBgNVBAMMFUFnZW56aWEgZGVsbGUgRW50cmF0ZTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCC
+AQoCggEBAPQ93eD+CKxZ1ftgTw0VqNGdKLJnlPPoQkc/KJmUB7sGJDv2j+033JkN5rzkU2jCmeSm
+s/u87p8gtcx5jnEKtlN+HEIfmdz4fI+skYSQbIF+JBnuxmhBFizDRSWP4c1xuRpM4xblsiczrRrm
+z8OYWerZSTzZ33seNfnYDga8tWknoHtMGCTikCCX3FeNJmuU5T33p1rLdeq3VdMTwI3OQ5NsfLJ/
+dH4AnQlN30xlTS9tiifqQrC/5N+N3wH8WL5rL2jIrMyEXG5FkCQYogbwBh5J4ddtuJZNkhITkDy5
+0SjSQsbYs83OTI0iqBDKUtHAex1XD6IcPpHrjie1RnAPRwUCAwEAAaOB5TCB4jAfBgNVHSMEGDAW
+gBSuxV1UiNoADCU8nWqClNfsIlt3vTCBjwYDVR0fBIGHMIGEMIGBoH+gfYZ7bGRhcDovL2NhZHMu
+ZW50cmF0ZS5maW5hbnplLml0L0NOPUNBJTIwQWdlbnppYSUyMGRlbGxlJTIwRW50cmF0ZSxPPUFn
+ZW56aWElMjBkZWxsZSUyMEVudHJhdGUsQz1JVD9jZXJ0aWZpY2F0ZVJldm9jYXRpb25MaXN0MB0G
+A1UdDgQWBBSOuBkMsZ+MOpigQZgedEksgpkt6TAOBgNVHQ8BAf8EBAMCBkAwDQYJKoZIhvcNAQEL
+BQADggIBAKYJDRQABqnSxgX+vQLWjOjwXPj3RuJjBtJmAwILwAGkFX32ZZxELkYmAgq5Lxc75E8g
+AEm4sXKb1vHkaBZcCi0nvMi/Y1cc10cOGPlqhWSafEmOrpveTgRy9S+zzgBlELvn2mzDqnI40d2G
+EWy3z++JkdVfjJTaEWLTIh5mxooZMIUys4rsg9FUNwGLj/AoriHOZiRZ/zD0YTFB79zUkpgZXq0Z
+vevzxULk2ffG6/0kseaLLTS2S4g1qw0o6Dj0odDSs0I8M4hINYGowNYbzGUznY3AWcVo6sxsj3dD
+i2ZawOj7GJViiI2ox+7WZlDg4JZVS4HN+xABqbYHW4PLscoL4r6WbwuivHKxkGyGCG4k4v2LrZwF
+Ni3CsB8JYbGKVIraQLB4jHWxlMv/ivZnR0vrDf6MGL6e9KBM57i9F/nbQ5fbunQ1+eKkn52azRo/
+WjqSjfg9MoYv1fx8ryaXyGdV7OG/eU0tGzwoN0QpcxQZYfBjhz3G29vVX517qwJs0tCo+UkSvDFo
+Au0AYGCKj9QO3+t7gTVVIDipPz0DUiaElqbrGxHQdcNM4AdvlvK2yVSeCk4K28BnqBUsomo7iCvQ
+U7cjv/7YHxLp9yE2NlM4fBqS8uf8yTPj3dqNYn4sBCPBkEwsoLrgvbl6qbQ8d/kO1aBxbHH/li0w
+YjMOQzDL</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#Signature1"><xades:SignedProperties Id="SignedProperties_1"><xades:SignedSignatureProperties><xades:SigningTime>2026-01-02T10:17:16Z</xades:SigningTime></xades:SignedSignatureProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FatturaElettronica>

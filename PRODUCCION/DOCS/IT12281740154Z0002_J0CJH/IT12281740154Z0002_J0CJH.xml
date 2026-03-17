@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<b:FatturaElettronica xmlns:b="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>12281740154</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>2J0CJH</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+      <ContattiTrasmittente>
+        <Email>fatturapa@documi.it</Email>
+      </ContattiTrasmittente>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>04564480236</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>PGHGLL60P59E349X</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>RISTORANTE IL VENTAGLIO DI PIGHI GIGLIOLA</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>CSO CAVOUR 1</Indirizzo>
+        <CAP>37060</CAP>
+        <Comune>BUTTAPIETRA</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE DEL COMMERCIO  18</Indirizzo>
+        <CAP>37064</CAP>
+        <Comune>POVEGLIANO VERONESE</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>12281740154</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>DocuMI s.r.l.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-05</Data>
+        <Numero>29/V</Numero>
+        <ImportoTotaleDocumento>163.50</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Interno</CodiceTipo>
+          <CodiceValore>888888</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>COPERTO</Descrizione>
+        <Quantita>5.00</Quantita>
+        <UnitaMisura>pezzo</UnitaMisura>
+        <PrezzoUnitario>2.2727</PrezzoUnitario>
+        <PrezzoTotale>11.3635</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Interno</CodiceTipo>
+          <CodiceValore>116</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ACQUA</Descrizione>
+        <Quantita>3.00</Quantita>
+        <UnitaMisura>pezzo</UnitaMisura>
+        <PrezzoUnitario>2.2727</PrezzoUnitario>
+        <PrezzoTotale>6.8181</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Interno</CodiceTipo>
+          <CodiceValore>110</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CONTORNO</Descrizione>
+        <Quantita>5.00</Quantita>
+        <UnitaMisura>pezzo</UnitaMisura>
+        <PrezzoUnitario>4.5455</PrezzoUnitario>
+        <PrezzoTotale>22.7275</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Interno</CodiceTipo>
+          <CodiceValore>136</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TRIS DI PRIMI</Descrizione>
+        <Quantita>5.00</Quantita>
+        <UnitaMisura>pezzo</UnitaMisura>
+        <PrezzoUnitario>18.1818</PrezzoUnitario>
+        <PrezzoTotale>90.909</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Interno</CodiceTipo>
+          <CodiceValore>126</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CAFFE</Descrizione>
+        <Quantita>5.00</Quantita>
+        <UnitaMisura>pezzo</UnitaMisura>
+        <PrezzoUnitario>1.3636</PrezzoUnitario>
+        <PrezzoTotale>6.818</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Interno</CodiceTipo>
+          <CodiceValore>120</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VINO 1 litro</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>pezzo</UnitaMisura>
+        <PrezzoUnitario>10.00</PrezzoUnitario>
+        <PrezzoTotale>10.00</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>10.00</AliquotaIVA>
+        <ImponibileImporto>148.64</ImponibileImporto>
+        <Imposta>14.86</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+  </FatturaElettronicaBody>
+</b:FatturaElettronica>

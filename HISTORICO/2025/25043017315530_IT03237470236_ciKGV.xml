@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?><p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" SistemaEmittente="Infor" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>03237470236</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>ciKGV</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>0000000</CodiceDestinatario>
+			<PECDestinatario>gp@pec.gpelevatori.it</PECDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>00476960349</IdCodice>
+				</IdFiscaleIVA>
+				<Anagrafica>
+					<Denominazione>Wittur S.P.A.</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA MACEDONIO MELLONI, 12</Indirizzo>
+				<CAP>43052</CAP>
+				<Comune>Colorno</Comune>
+				<Provincia>PR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>02187010232</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>02187010232</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>GP ELEVATORI SRL</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE DEL COMMERCIO 18</Indirizzo>
+				<CAP>37064</CAP>
+				<Comune>POVEGLIANO VERONESE</Comune>
+				<Provincia>VR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+		<TerzoIntermediarioOSoggettoEmittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>03237470236</IdCodice>
+				</IdFiscaleIVA>
+				<Anagrafica>
+					<Denominazione>ARCHIVA SRL</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+		</TerzoIntermediarioOSoggettoEmittente>
+		<SoggettoEmittente>TZ</SoggettoEmittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD24</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2025-04-09</Data>
+				<Numero>S01 25104395</Numero>
+				<ImportoTotaleDocumento>0.00</ImportoTotaleDocumento>
+				<Causale>SO0004527</Causale>
+			</DatiGeneraliDocumento>
+			<DatiOrdineAcquisto>
+				<RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+				<IdDocumento>Cond. Autogerma</IdDocumento>
+			</DatiOrdineAcquisto>
+			<DatiDDT>
+				<NumeroDDT>S00154304</NumeroDDT>
+				<DataDDT>2025-04-08</DataDDT>
+				<RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+			</DatiDDT>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>Supplier Code</CodiceTipo>
+					<CodiceValore>QS0002052CUSTOM_SUBCOMP</CodiceValore>
+				</CodiceArticolo>
+				<CodiceArticolo>
+					<CodiceTipo>TARIC</CodiceTipo>
+					<CodiceValore>84313100</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>DOOR HYDRA DOOR_SUB_CD</Descrizione>
+				<Quantita>1.00000000</Quantita>
+				<UnitaMisura>PCE</UnitaMisura>
+				<PrezzoUnitario>350.00000000</PrezzoUnitario>
+				<PrezzoTotale>350.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<RiferimentoAmministrazione>ITC002103</RiferimentoAmministrazione>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<TipoCessionePrestazione>SC</TipoCessionePrestazione>
+				<Descrizione>Riga della fattura : 1 : OrderDiscount</Descrizione>
+				<PrezzoUnitario>-350.00000000</PrezzoUnitario>
+				<PrezzoTotale>-350.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>0.00</ImponibileImporto>
+				<Imposta>0.00</Imposta>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<Beneficiario>UNICREDIT BANCA</Beneficiario>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataScadenzaPagamento>2025-07-31</DataScadenzaPagamento>
+				<ImportoPagamento>0.00</ImportoPagamento>
+				<IBAN>IT45Z0200805364000005252455</IBAN>
+				<ABI>02008</ABI>
+				<CAB>05364</CAB>
+				<BIC>UNCRITMM</BIC>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+<ds:Signature Id="AUTO_GZZLRT76B22L781L_1-19619ce25670" xmlns:ds="http://www.w3.org/2000/09/xmldsig#"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-AUTO_GZZLRT76B22L781L_1-19619ce25670-19619ce25680"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>33nAs6WrW6qOgMFk99rSesU2xo1sA0EjXSkirgzIdd8=</ds:DigestValue></ds:Reference><ds:Reference Id="Reference-AUTO_GZZLRT76B22L781L_1-19619ce25670-1" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><dsig-xpath:XPath xmlns:dsig-xpath="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</dsig-xpath:XPath></ds:Transform><ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>3+I7KvzucEyrwAFmj8HR2M77PDykmjhWUgtzz2MUebw=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-AUTO_GZZLRT76B22L781L_1-19619ce25670">D0qThgAN4ruPkrND3mX//2v9SmXqnQja7jzTGxpyxhjaUg0iP/bWW4Qcvznaz5Ii01jAN128+ny/TOIO8eD1j3voSK0cj7BFg9LfiK1RDjGz/9KfrHtzyzQ6n/xEwXXTqMXG22NAXS4qnQDwr8h5/qVRX85pkr2wJqN6LXM4xBzFOwb5FQEF2awgLPNkFGYiarhSO4QrZDODr4NLdcgBK8SPnS7YKuGQHOEajXGxLBPeVTV2bjH4Qd2BzZ7b/mksHof2dfDeoVtdz3uAvSTF9VmyipDMDS3usNVDhNftn5HZptA7VW4BvonBRumdR1linvtbRd8td0ocybBST/tCaw==</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#AUTO_GZZLRT76B22L781L_1-19619ce25670"><xades:SignedProperties Id="SignedProperties-AUTO_GZZLRT76B22L781L_1-19619ce25670-19619ce25680"><xades:SignedSignatureProperties><xades:SigningTime>2025-04-09T11:07:42+02:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>IvYHFO7EBs3+2L2XpanpTCqGmZBCa6YXy/2JgrlcFuM=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=Intesi Group EU Qualified Electronic Signature CA G2,OU=Qualified Trust Service Provider,O=Intesi Group S.p.A.,organizationIdentifier=VATIT-02780480964,C=IT</ds:X509IssuerName><ds:X509SerialNumber>1585587931858254476</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate></xades:SignedSignatureProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></p:FatturaElettronica>

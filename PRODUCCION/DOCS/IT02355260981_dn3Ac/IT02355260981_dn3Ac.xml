@@ -1,0 +1,505 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturaordinaria_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd ">
+<FatturaElettronicaHeader>
+ <DatiTrasmissione>
+  <IdTrasmittente>
+   <IdPaese>IT</IdPaese>
+   <IdCodice>02355260981</IdCodice>
+</IdTrasmittente>
+  <ProgressivoInvio>dn3Ac</ProgressivoInvio>
+  <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+  <CodiceDestinatario>KRRH6B9</CodiceDestinatario><ContattiTrasmittente><Telefono>0309650688</Telefono><Email>abletech@pec.it</Email></ContattiTrasmittente>
+</DatiTrasmissione>
+ <CedentePrestatore>
+  <DatiAnagrafici>
+   <IdFiscaleIVA>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>02876370962</IdCodice>
+</IdFiscaleIVA>
+  <CodiceFiscale>02876370962</CodiceFiscale>
+   <Anagrafica>
+    <Denominazione>Costa Ferrutensil s.r.l.</Denominazione>
+</Anagrafica>
+   <RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+  <Sede>
+   <Indirizzo>Piemonte, 23</Indirizzo>
+   <CAP>20030</CAP>
+   <Comune>Senago</Comune>
+   <Provincia>MI</Provincia>
+   <Nazione>IT</Nazione>
+</Sede>
+  <IscrizioneREA>
+   <Ufficio>MI</Ufficio>
+   <NumeroREA>02876370962</NumeroREA>
+   <CapitaleSociale>31200.00</CapitaleSociale>
+   <StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+  <Contatti>
+   <Telefono>029986020</Telefono>
+   <Fax>0299010281</Fax>
+   <Email>costa@costa-it.com</Email>
+</Contatti>
+</CedentePrestatore>
+ <CessionarioCommittente>
+  <DatiAnagrafici>
+   <IdFiscaleIVA>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+  <Anagrafica>
+   <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+  <Sede>
+   <Indirizzo>VIALE CARLO FORLANINI N.71</Indirizzo>
+   <CAP>20024</CAP>
+   <Comune>GARBAGNATE MILANESE</Comune>
+   <Provincia>MI</Provincia>
+   <Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente><TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>02355260981</IdCodice></IdFiscaleIVA><CodiceFiscale>02355260981</CodiceFiscale><Anagrafica><Denominazione>ABLE TECH S.P.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+ <DatiGenerali>
+  <DatiGeneraliDocumento>
+   <TipoDocumento>TD24</TipoDocumento>
+   <Divisa>EUR</Divisa>
+   <Data>2026-01-30</Data>
+   <Numero>E00129</Numero>
+   <ImportoTotaleDocumento>420.14</ImportoTotaleDocumento>
+</DatiGeneraliDocumento>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>580/01BB</NumeroDDT>
+   <DataDDT>2026-01-26</DataDDT>
+   <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>631/01BB</NumeroDDT>
+   <DataDDT>2026-01-27</DataDDT>
+   <RiferimentoNumeroLinea>17</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>631/01BB</NumeroDDT>
+   <DataDDT>2026-01-27</DataDDT>
+   <RiferimentoNumeroLinea>18</RiferimentoNumeroLinea>
+</DatiDDT>
+  <DatiDDT>
+   <NumeroDDT>644/01BB</NumeroDDT>
+   <DataDDT>2026-01-28</DataDDT>
+   <RiferimentoNumeroLinea>19</RiferimentoNumeroLinea>
+</DatiDDT>
+</DatiGenerali>
+ <DatiBeniServizi>
+  <DettaglioLinee>
+   <NumeroLinea>1</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00100205</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>VITE TE 5739 INT.F I304 8X60</Descrizione>
+   <Quantita>10.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>0.25900</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>1.55</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>2</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00101929</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>DADO MEDIO IN.304 5588 M8</Descrizione>
+   <Quantita>10.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>0.10700</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>0.64</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>3</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00102094</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>ROND.PIANA IN304 6592 D.8</Descrizione>
+   <Quantita>20.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>0.01900</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>0.23</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>4</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00102278</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>ROND.GROWER INOX304 UNI1751 D.8</Descrizione>
+   <Quantita>10.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>0.02560</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>0.15</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>5</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00099998</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>VITE TE 5739 INT.F I304 6X60</Descrizione>
+   <Quantita>4.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>0.16200</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>0.39</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>6</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00101912</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>DADO MEDIO IN.304 5588 M6</Descrizione>
+   <Quantita>4.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>0.02890</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>0.07</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>7</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00102087</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>ROND.PIANA IN304 6592 D.6</Descrizione>
+   <Quantita>8.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>0.01100</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>0.05</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>8</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00102261</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>ROND.GROWER INOX304 UNI1751 D.6</Descrizione>
+   <Quantita>4.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>0.01610</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>0.04</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>9</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00417532</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>VALIGETTA ALL. BUSSOLE+UTENSIL I 127 P.ZI</Descrizione>
+   <Quantita>1.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>179.00000</PrezzoUnitario>
+   <PrezzoTotale>179.00</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>10</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00077439</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>PUNTA EL CIL C/RID MM.13,00</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>19.04000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>34.27</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>11</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00413282</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>PUNTA ELICO. CIL. RETTIFICATA MM. 6,00</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>2.88000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>5.18</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>12</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00413206</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>PUNTA ELICO. CIL. RETTIFICATA MM. 4,00</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>1.66000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>40.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>2.99</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>13</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00051613</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>PUNTA EL.COB.HSSE MM. 3</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>3.34000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>33.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>6.71</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>14</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00051859</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>PUNTA EL.COB.HSSE MM. 5</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>5.09000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>33.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>10.23</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>15</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00052214</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>PUNTA EL.COB.HSSE MM. 8</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>12.08000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>33.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>24.28</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>16</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00052467</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>PUNTA EL.COB.HSSE MM. 10</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>18.74000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>33.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>37.67</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>17</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00439732</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>FASCETTE NYLON NEUTRE CF.100PZ 4,8X188</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>6.00000</PrezzoUnitario>
+   <ScontoMaggiorazione>
+    <Tipo>SC</Tipo>
+    <Percentuale>30.00</Percentuale>
+</ScontoMaggiorazione>
+   <PrezzoTotale>12.60</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>18</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00368063</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>NASTRO ISOLANTE ELECTRICAL 290 MM.25X25 NERO</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>2.11000</PrezzoUnitario>
+   <PrezzoTotale>6.33</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>19</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00330060</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>MANIGLIONI PER PORTONI 163257</Descrizione>
+   <Quantita>2.000</Quantita>
+   <UnitaMisura>NR</UnitaMisura>
+   <PrezzoUnitario>11.00000</PrezzoUnitario>
+   <PrezzoTotale>22.00</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DatiRiepilogo>
+   <AliquotaIVA>22.00</AliquotaIVA>
+   <ImponibileImporto>344.38</ImponibileImporto>
+   <Imposta>75.76</Imposta>
+   <EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+ <DatiPagamento>
+  <CondizioniPagamento>TP02</CondizioniPagamento>
+  <DettaglioPagamento>
+   <ModalitaPagamento>MP12</ModalitaPagamento>
+   <DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+   <ImportoPagamento>420.14</ImportoPagamento>
+   <IstitutoFinanziario>BANCO POPOLARE AG.LEGNANO (MI)</IstitutoFinanziario>
+   <ABI>05034</ABI>
+   <CAB>20211</CAB>
+</DettaglioPagamento>
+</DatiPagamento>
+ <Allegati>
+  <NomeAttachment>Fatture_243361_121_20260130181300000000.pdf</NomeAttachment>
+  <FormatoAttachment>PDF</FormatoAttachment>
+  <DescrizioneAttachment>Facsimile non fiscale della fattura</DescrizioneAttachment>
+  <Attachment>JVBERi0xLjQKJcnDxOIKJUlDRFMyUERGIFZlcnNpb24gMSBSZXZpc2lvbiAyMyBvCiUgSUJNUFNDMTAwIFzV1tXFQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEAKMSAwIG9iago8PC9DcmVhdG9yIChJUERTIC0gUFJUQVJDICAgICAtIFFVU1JTWVMgICApCi9Qcm9kdWNlciAoSW5mb3ByaW50U2VydmVyLzQwMCBQREYgVHJhbnNmb3JtIC0gUzU5IDEwMS4wMTAqNzUvMDEyOTYwMjApCi9UaXRsZSAoTVpGQTAzUDEgICAtIElEOiAwMDAxMjEgLSBGb3JtOiAqU1REICAgICAgKQovQXV0aG9yIChDT1NUQSAgICAgIChEU1BQQzEzUzIgIC0gMjQzMzYxKSkKPj4KZW5kb2JqCjIzIDAgb2JqCjw8L1R5cGUgL0ZvbnREZXNjcmlwdG9yCi9Gb250TmFtZSAvSGVsdmV0aWNhCi9Gb250QkJveCBbLTE3NCAtMjk5IDEyMzcgOTQ0IF0vQXNjZW50IDAgCi9EZXNjZW50IDAgCi9DYXBIZWlnaHQgMCAKL0l0YWxpY0FuZ2xlIDAgCi9TdGVtViAwIAovRmxhZ3MgMjYyMTkyIAo+PgplbmRvYmoKMjUgMCBvYmoKPDwvVHlwZSAvRm9udERlc2NyaXB0b3IKL0ZvbnROYW1lIC9MZXR0ZXJHb3RoaWMKL0ZvbnRCQm94IFstNTAgLTI4OCA2NTAgOTQ4IF0vQXNjZW50IDAgCi9EZXNjZW50IDAgCi9DYXBIZWlnaHQgMCAKL0l0YWxpY0FuZ2xlIDAgCi9TdGVtViAwIAovRmxhZ3MgMjYyMTkyIAo+PgplbmRvYmoKMjcgMCBvYmoKPDwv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MCAKL0l0YWxpY0FuZ2xlIDAgCi9TdGVtViAwIAovRmxhZ3MgMjYyMTkyIAo+PgplbmRvYmoKNDcgMCBvYmoKPDwvVHlwZSAvUGFnZQovTWVkaWFCb3ggWzAgMCA1OTUgODQxIF0vUGFyZW50IDIxIDAgUgovQ29udGVudHMgWzMwIDAgUgozMSAwIFIKMzggMCBSCl0+PgplbmRvYmoKMjggMCBvYmoKPDwvVHlwZSAvRm9udAovU3VidHlwZSAvVHlwZTEKL05hbWUgL0YwMDAwMDAxQwovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkSXRhbGljCi9Gb250RGVzY3JpcHRvciAyOSAwIFIKL0VuY29kaW5nIDw8L1R5cGUgL0VuY29kaW5nCi9CYXNlRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRGlmZmVyZW5jZXMgW10+PgovRmlyc3RDaGFyIDU4IAovTGFzdENoYXIgMTE4IAovV2lkdGhzIFszMzMgMCAwIDAgMCAwIDAgNzIyIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgNzc4IDAgMCAwIDY2NyAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDU1NiAwIDAgNjExIDU1NiAwIDAgMCAyNzggMCAwIDAgODg5IDYxMSAwIDYxMSAwIDM4OSA1NTYgMzMzIDAgNTU2IF0+PgplbmRvYmoKMjYgMCBvYmoKPDwvVHlwZSAvRm9udAovU3VidHlwZSAvVHlwZTEKL05hbWUgL0YwMDAwMDAxQQovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkCi9Gb250RGVzY3JpcHRvciAyNyAwIFIKL0VuY29kaW5nIDw8L1R5cGUgL0VuY29kaW5nCi9CYXNlRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRGlmZmVyZW5jZXMgW10+PgovRmlyc3RDaGFyIDQwIAovTGFzdENoYXIgMTIwIAovV2lkdGhzIFszMzMgMzMzIDAgMCAyNzggMzMzIDI3OCAwIDU1NiA1NTYgNTU2IDU1NiAwIDU1NiA1NTYgMCA1NTYgNTU2IDAgMCAwIDAgMCAwIDAgNzIyIDAgMCA3MjIgNjY3IDYxMSA3NzggMCAyNzggMCAwIDYxMSA4MzMgNzIyIDc3OCA2NjcgMCA3MjIgNjY3IDYxMSA3MjIgNjY3IDAgMCAwIDYxMSAwIDAgMCAwIDAgMCA1NTYgMCAwIDYxMSA1NTYgMzMzIDAgMCAyNzggMCAwIDI3OCA4ODkgNjExIDYxMSAwIDAgMCAwIDMzMyAwIDAgMCA1NTYgXT4+CmVuZG9iagoyMiAwIG9iago8PC9UeXBlIC9Gb250Ci9TdWJ0eXBlIC9UeXBlMQovTmFtZSAvRjAwMDAwMDE2Ci9CYXNlRm9udCAvSGVsdmV0aWNhCi9Gb250RGVzY3JpcHRvciAyMyAwIFIKL0VuY29kaW5nIDw8L1R5cGUgL0VuY29kaW5nCi9CYXNlRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRGlmZmVyZW5jZXMgWwoxMjMgL2FncmF2ZQoyMjIgL2F0XT4+Ci9GaXJzdENoYXIgMzcgCi9MYXN0Q2hhciAyMjIgCi9XaWR0aHMgWzg4OSAwIDE5MSAzMzMgMzMzIDAgMCAyNzggMzMzIDI3OCAyNzggNTU2IDU1NiA1NTYgNTU2IDAgNTU2IDU1NiA1NTYgNTU2IDU1NiAyNzggMCAwIDAgMCAwIDAgNjY3IDY2NyA3MjIgNzIyIDY2NyA2MTEgNzc4IDAgMjc4IDAgMCA1NTYgODMzIDcyMiA3NzggNjY3IDc3OCA3MjIgNjY3IDYxMSA3MjIgNjY3IDAgMCAwIDYxMSAwIDAgMCAwIDAgMCA1NTYgMCA1MDAgNTU2IDU1NiAwIDU1NiA1NTYgMjIyIDAgMCAyMjIgODMzIDU1NiA1NTYgNTU2IDAgMzMzIDUwMCAyNzggNTU2IDUwMCA3MjIgMCAwIDAgNTU2IDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAxMDE1IF0+PgplbmRvYmoKNDMgMCBvYmoKPDwvVHlwZSAvRm9udAovU3VidHlwZSAvVHlwZTEKL05hbWUgL0YwMDAwMDAyQgovQmFzZUZvbnQgL0xldHRlckdvdGhpYy1Cb2xkCi9Gb250RGVzY3JpcHRvciA0NCAwIFIKL0VuY29kaW5nIDw8L1R5cGUgL0VuY29kaW5nCi9CYXNlRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRGlmZmVyZW5jZXMgW10+PgovRmlyc3RDaGFyIDQwIAovTGFzdENoYXIgMTIyIAovV2lkdGhzIFs2MDAgNjAwIDAgNjAwIDYwMCAwIDYwMCA2MDAgNjAwIDYwMCA2MDAgNjAwIDYwMCA2MDAgNjAwIDYwMCA2MDAgNjAwIDAgMCAwIDAgMCAwIDAgNjAwIDYwMCA2MDAgNjAwIDYwMCA2MDAgNjAwIDYwMCA2MDAgMCAwIDYwMCA2MDAgNjAwIDYwMCA2MDAgMCA2MDAgNjAwIDYwMCA2MDAgNjAwIDYwMCA2MDAgNjAwIDYwMCAwIDAgMCAwIDYwMCAwIDYwMCA2MDAgNjAwIDYwMCA2MDAgNjAwIDYwMCAwIDYwMCAwIDAgNjAwIDYwMCA2MDAgNjAwIDYwMCAwIDYwMCA2MDAgNjAwIDYwMCA2MDAgMCAwIDAgNjAwIF0+PgplbmRvYmoKMjQgMCBvYmoKPDwvVHlwZSAvRm9udAovU3VidHlwZSAvVHlwZTEKL05hbWUgL0YwMDAwMDAxOAovQmFzZUZvbnQgL0xldHRlckdvdGhpYwovRm9udERlc2NyaXB0b3IgMjUgMCBSCi9FbmNvZGluZyA8PC9UeXBlIC9FbmNvZGluZwovQmFzZUVuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcKL0RpZmZlcmVuY2VzIFtdPj4KL0ZpcnN0Q2hhciA0NiAKL0xhc3RDaGFyIDExMSAKL1dpZHRocyBbNjAwIDAgMCAwIDAgMCAwIDYwMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCA2MDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgNjAwIDAgMCAwIDAgMCAwIDAgMCA2MDAgMCA2MDAgXT4+CmVuZG9iagozOSAwIG9iago8PC9UeXBlIC9Gb250Ci9TdWJ0eXBlIC9UeXBlMQovTmFtZSAvRjAwMDAwMDI3Ci9CYXNlRm9udCAvQm9va01hc3Rlci1Cb2xkCi9Gb250RGVzY3JpcHRvciA0MCAwIFIKL0VuY29kaW5nIDw8L1R5cGUgL0VuY29kaW5nCi9CYXNlRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRGlmZmVyZW5jZXMgWwoxNTkgL3NwYWNlXT4+Ci9GaXJzdENoYXIgMzkgCi9MYXN0Q2hhciAxNTkgCi9XaWR0aHMgWzUwMCAwIDAgMCAwIDUwMCAwIDAgNTAwIDUwMCA1MDAgNTAwIDUwMCA1MDAgMCA1MDAgMCAwIDUwMCAwIDAgMCAwIDAgMCAwIDUwMCAwIDUwMCA1MDAgNTAwIDUwMCA1MDAgMCA1MDAgMCAwIDUwMCA1MDAgNTAwIDUwMCA1MDAgMCA1MDAgNTAwIDUwMCA1MDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCA1MDAgXT4+CmVuZG9iago0MSAwIG9iago8PC9UeXBlIC9Gb250Ci9TdWJ0eXBlIC9UeXBlMQovTmFtZSAvRjAwMDAwMDI5Ci9CYXNlRm9udCAvQm9va01hc3RlcgovRm9udERlc2NyaXB0b3IgNDIgMCBSCi9FbmNvZGluZyA8PC9UeXBlIC9FbmNvZGluZwovQmFzZUVuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcKL0RpZmZlcmVuY2VzIFtdPj4KL0ZpcnN0Q2hhciA0NiAKL0xhc3RDaGFyIDg2IAovV2lkdGhzIFs1MDAgMCA1MDAgNTAwIDUwMCAwIDUwMCAwIDAgNTAwIDAgMCAwIDAgMCAwIDAgMCAwIDUwMCA1MDAgNTAwIDAgNTAwIDUwMCA1MDAgMCA1MDAgMCAwIDUwMCA1MDAgNTAwIDUwMCAwIDAgNTAwIDUwMCA1MDAgMCA1MDAgXT4+CmVuZG9iago0OCAwIG9iago8PC9UeXBlIC9DYXRhbG9nCi9QYWdlcyAyMSAwIFIKPj4KZW5kb2JqCjIxIDAgb2JqCjw8L1R5cGUgL1BhZ2VzCi9SZXNvdXJjZXMgPDwvUHJvY1NldCBbL1BERiAvVGV4dCAvSW1hZ2VCIF0vRm9udCA8PC9GMjIgMjIgMCBSCi9GMjQgMjQgMCBSCi9GMjYgMjYgMCBSCi9GMjggMjggMCBSCi9GMzkgMzkgMCBSCi9GNDEgNDEgMCBSCi9GNDMgNDMgMCBSCj4+Ci9QYXR0ZXJuIDw8L1AzMiAzMiAwIFIKL1AzMyAzMyAwIFIKL1AzNCAzNCAwIFIKL1AzNSAzNSAwIFIKL1AzNiAzNiAwIFIKL1AzNyAzNyAwIFIKPj4KL0NvbG9yU3BhY2UgPDwvQ1MxIFsvUGF0dGVybiAvRGV2aWNlUkdCIF0+Pgo+PgovS2lkcwpbNDcgMCBSCl0vQ291bnQgMSAKPj4KZW5kb2JqCnhyZWYKMCA0OSAKMDAwMDAwMDAwMiA2NTUzNSBmIAowMDAwMDAwMzEyIDAwMDAwIG4gCjAwMDAwMDAwMDMgMDAwMDEgZiAKMDAwMDAwMDAwNCAwMDAwMSBmIAowMDAwMDAwMDA1IDAwMDAxIGYgCjAwMDAwMDAwMDYgMDAwMDEgZiAKMDAwMDAwMDAwNyAwMDAwMSBmIAowMDAwMDAwMDA4IDAwMDAxIGYgCjAwMDAwMDAwMDkgMDAwMDEgZiAKMDAwMDAwMDAxMCAwMDAwMSBmIAowMDAwMDAwMDExIDAwMDAxIGYgCjAwMDAwMDAwMTIgMDAwMDEgZiAKMDAwMDAwMDAxMyAwMDAwMSBmIAowMDAwMDAwMDE0IDAwMDAxIGYgCjAwMDAwMDAwMTUgMDAwMDEgZiAKMDAwMDAwMDAxNiAwMDAwMSBmIAowMDAwMDAwMDE3IDAwMDAxIGYgCjAwMDAwMDAwMTggMDAwMDEgZiAKMDAwMDAwMDAxOSAwMDAwMSBmIAowMDAwMDAwMDIwIDAwMDAxIGYgCjAwMDAwMDAwNDUgMDAwMDEgZiAKMDAwMDAxNzk5NSAwMDAwMCBuIAowMDAwMDE1NDI1IDAwMDAwIG4gCjAwMDAwMDA1NDEgMDAwMDAgbiAKMDAwMDAxNjY4MCAwMDAwMCBuIAowMDAwMDAwNzE0IDAwMDAwIG4gCjAwMDAwMTQ5NDkgMDAwMDAgbiAKMDAwMDAwMDg4OCAwMDAwMCBuIAowMDAwMDE0NTU5IDAwMDAwIG4gCjAwMDAwMDEwNjYgMDAwMDAgbiAKMDAwMDAwMTI1MCAwMDAwMCBuIAowMDAwMDAzMTU2IDAwMDAwIG4gCjAwMDAwMDEzODUgMDAwMDAgbiAKMDAwMDAwMTY3OSAwMDAwMCBuIAowMDAwMDAxOTczIDAwMDAwIG4gCjAwMDAwMDIyNjkgMDAwMDAgbiAKMDAwMDAwMjU2NSAwMDAwMCBuIAowMDAwMDAyODYxIDAwMDAwIG4gCjAwMDAwMTE4MTggMDAwMDAgbiAKMDAwMDAxNzA1NCAwMDAwMCBuIAowMDAwMDEzNzUyIDAwMDAwIG4gCjAwMDAwMTc1OTQgMDAwMDAgbiAKMDAwMDAxMzkyOSAwMDAwMCBuIAowMDAwMDE2MTYxIDAwMDAwIG4gCjAwMDAwMTQxMDEgMDAwMDAgbiAKMDAwMDAwMDAwMCAwMDAwMSBmIAowMDAwMDE0MjgwIDAwMDAwIG4gCjAwMDAwMTQ0NTQgMDAwMDAgbiAKMDAwMDAxNzk0NSAwMDAwMCBuIAp0cmFpbGVyCjw8L1NpemUgNDkgCi9Sb290IDQ4IDAgUgovSW5mbyAxIDAgUgo+PgpzdGFydHhyZWYKMTgzMjUgCiUlRU9GCg==</Attachment></Allegati>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

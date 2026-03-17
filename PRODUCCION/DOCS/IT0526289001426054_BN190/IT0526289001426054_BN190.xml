@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<FatturaElettronicaHeader>
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>05262890014</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>D0260223</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>09771701001</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>TELEPASS S.P.A.</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>Via Laurentina n.  449</Indirizzo>
+<CAP>00142</CAP>
+<Comune>ROMA</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+<IscrizioneREA>
+<Ufficio>RM</Ufficio>
+<NumeroREA>1188554</NumeroREA>
+<CapitaleSociale>26000000.00</CapitaleSociale>
+<StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>VIALE CARLO FORLANINI   71</Indirizzo>
+<CAP>20024</CAP>
+<Comune>GARBAGNATE MILANESE</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento>
+<TipoDocumento>TD01</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2026-02-23</Data>
+<Numero>000000052413571T</Numero>
+<DatiBollo>
+<BolloVirtuale>SI</BolloVirtuale>
+<ImportoBollo>2.00</ImportoBollo>
+</DatiBollo>
+<ImportoTotaleDocumento>112.21</ImportoTotaleDocumento>
+<Causale>Codice cliente: 276728070</Causale>
+</DatiGeneraliDocumento>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<Descrizione>ENT-ASS STRAD 6M NO FAMILY</Descrizione>
+<PrezzoUnitario>-2.30</PrezzoUnitario>
+<PrezzoTotale>-2.30</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>2</NumeroLinea>
+<Descrizione>CANONE TELEPASS</Descrizione>
+<PrezzoUnitario>7.80</PrezzoUnitario>
+<PrezzoTotale>7.80</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>3</NumeroLinea>
+<Descrizione>CANONE ASSISTENZA STRADALE</Descrizione>
+<PrezzoUnitario>2.30</PrezzoUnitario>
+<PrezzoTotale>2.30</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>4</NumeroLinea>
+<Descrizione>QUOTA ASSOCIATIVA CARTE SUCC.</Descrizione>
+<PrezzoUnitario>73.20</PrezzoUnitario>
+<PrezzoTotale>73.20</PrezzoTotale>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N4</Natura>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>5</NumeroLinea>
+<Descrizione>QUOTA ASSOCIATIVA SERVIZIO</Descrizione>
+<PrezzoUnitario>27.49</PrezzoUnitario>
+<PrezzoTotale>27.49</PrezzoTotale>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N4</Natura>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>6</NumeroLinea>
+<Descrizione>IMPOSTA DI BOLLO DPR 642/72</Descrizione>
+<PrezzoUnitario>2.00</PrezzoUnitario>
+<PrezzoTotale>2.00</PrezzoTotale>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N1</Natura>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N1</Natura>
+<ImponibileImporto>2.00</ImponibileImporto>
+<Imposta>0.00</Imposta>
+<RiferimentoNormativo>ART.15</RiferimentoNormativo>
+</DatiRiepilogo>
+<DatiRiepilogo>
+<AliquotaIVA>0.00</AliquotaIVA>
+<Natura>N4</Natura>
+<ImponibileImporto>100.69</ImponibileImporto>
+<Imposta>0.00</Imposta>
+<RiferimentoNormativo>ART. 10 C.1</RiferimentoNormativo>
+</DatiRiepilogo>
+<DatiRiepilogo>
+<AliquotaIVA>22.00</AliquotaIVA>
+<ImponibileImporto>7.80</ImponibileImporto>
+<Imposta>1.72</Imposta>
+</DatiRiepilogo>
+</DatiBeniServizi>
+<DatiPagamento>
+<CondizioniPagamento>TP02</CondizioniPagamento>
+<DettaglioPagamento>
+<Beneficiario>TELEPASS</Beneficiario>
+<ModalitaPagamento>MP19</ModalitaPagamento>
+<DataScadenzaPagamento>2026-03-05</DataScadenzaPagamento>
+<ImportoPagamento>112.21</ImportoPagamento>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

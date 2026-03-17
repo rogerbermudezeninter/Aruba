@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+    <FatturaElettronicaHeader>
+        <DatiTrasmissione>
+            <IdTrasmittente>
+                <IdPaese>IT</IdPaese>
+                <IdCodice>01373680030</IdCodice>
+            </IdTrasmittente>
+            <ProgressivoInvio>0kV9W</ProgressivoInvio>
+            <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+            
+                <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+            
+            
+        </DatiTrasmissione>
+        <CedentePrestatore>
+            
+<DatiAnagrafici>
+    
+        <IdFiscaleIVA>
+            <IdPaese>IT</IdPaese>
+            <IdCodice>02720970033</IdCodice>
+        </IdFiscaleIVA>
+    
+    <CodiceFiscale>02720970033</CodiceFiscale>
+    <Anagrafica>
+        
+            
+                <Denominazione>MINILIFT CARG S.R.L.</Denominazione>
+            
+        
+        </Anagrafica>
+    
+        <RegimeFiscale>RF01</RegimeFiscale>
+    
+</DatiAnagrafici>
+
+    <Sede>
+        <Indirizzo>VIA LEOPARDI</Indirizzo>
+        
+            <NumeroCivico>2</NumeroCivico>
+        
+        
+            <CAP>28060</CAP>
+        
+        <Comune>SAN PIETRO MOSEZZO</Comune>
+        <Provincia>NO</Provincia>
+        <Nazione>IT</Nazione>
+    </Sede>
+
+
+<Contatti>
+        <Email>amministrazione@miniliftcarg.it</Email>
+    </Contatti>
+
+
+            
+        </CedentePrestatore>
+        
+        <CessionarioCommittente>
+<DatiAnagrafici>
+    
+        <IdFiscaleIVA>
+            <IdPaese>IT</IdPaese>
+            <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+    
+    <CodiceFiscale>01880020126</CodiceFiscale>
+    <Anagrafica>
+        
+            
+                <Denominazione>ENITER ITALIA SRL</Denominazione>
+            
+        
+        </Anagrafica>
+    
+</DatiAnagrafici>
+
+    <Sede>
+        <Indirizzo>Via Carlo Forlanini</Indirizzo>
+        
+            <NumeroCivico>71</NumeroCivico>
+        
+        
+            <CAP>20024</CAP>
+        
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+    </Sede>
+
+
+</CessionarioCommittente>
+        
+        </FatturaElettronicaHeader>
+    <FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2026-03-03</Data>
+                
+                    <Numero>2026/EL/18</Numero>
+                
+                
+                
+                
+                
+                
+
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+
+                
+                <ImportoTotaleDocumento>424.56</ImportoTotaleDocumento>
+                
+                <Causale>INVERTER FUJI PER MONTAVIVANDE A MODENA - Richiesta Sig. Andrea Chiozzi</Causale>
+            </DatiGeneraliDocumento>
+            
+            
+        </DatiGenerali>
+        <DatiBeniServizi>
+            
+                <DettaglioLinee>
+                    
+                        <NumeroLinea>1</NumeroLinea>
+                        <Descrizione>Riferimento proforma n&#176; 2026/PROF/5 del 28-02-2026</Descrizione>
+                        <PrezzoUnitario>0.00</PrezzoUnitario>
+                        <PrezzoTotale>0.00</PrezzoTotale>
+                        <AliquotaIVA>22.00</AliquotaIVA>
+                        
+                    
+                </DettaglioLinee>
+            
+                <DettaglioLinee>
+                    
+                        <NumeroLinea>2</NumeroLinea>
+                        
+                            <CodiceArticolo>
+                                <CodiceTipo>CODART</CodiceTipo>
+                                <CodiceValore>01</CodiceValore>
+                            </CodiceArticolo>
+                        
+                        <Descrizione>INVERTER FUJI PER MONTAVIVANDE A MODENA - Richiesta Sig. Andrea Chiozzi</Descrizione>
+                        <Quantita>1.000000</Quantita>
+                        <UnitaMisura>N</UnitaMisura>
+                        <PrezzoUnitario>348.000000</PrezzoUnitario>
+                        
+                        <PrezzoTotale>348.000000</PrezzoTotale>
+                        <AliquotaIVA>22.00</AliquotaIVA>
+                        
+                        
+                        </DettaglioLinee>
+            
+            
+                <DatiRiepilogo>
+                    <AliquotaIVA>22.00</AliquotaIVA>
+                    
+                    
+                        <SpeseAccessorie>0.00</SpeseAccessorie>
+                    
+                    
+                    <ImponibileImporto>348.00</ImponibileImporto>
+                    <Imposta>76.56</Imposta>
+                    </DatiRiepilogo>
+            
+        </DatiBeniServizi>
+        
+            <DatiPagamento>
+                
+                    
+                        <CondizioniPagamento>TP02</CondizioniPagamento>
+                    
+                
+                
+                    <DettaglioPagamento>
+                        <ModalitaPagamento>MP05</ModalitaPagamento>
+                        
+                            <DataScadenzaPagamento>2026-03-03</DataScadenzaPagamento>
+                        
+                        <ImportoPagamento>424.56</ImportoPagamento>
+                        
+                            <IstitutoFinanziario>BANCA MONTE DEI PASCHI DI SIENA</IstitutoFinanziario>
+                            <IBAN>IT41A0103045400000001276154</IBAN>
+                            <CodicePagamento>01</CodicePagamento>
+                    </DettaglioPagamento>
+                
+            </DatiPagamento>
+        
+        
+            
+        
+    </FatturaElettronicaBody>
+</p:FatturaElettronica>

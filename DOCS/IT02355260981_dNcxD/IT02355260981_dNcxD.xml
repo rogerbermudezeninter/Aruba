@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<FatturaElettronica xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader xmlns="">
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02355260981</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>dNcxD</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario><ContattiTrasmittente><Telefono>0309650688</Telefono><Email>abletech@pec.it</Email></ContattiTrasmittente>
+      <PECDestinatario>ENINTERITALIA@LEGALMAIL.IT</PECDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>12546450151</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>12546450151</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>Culligan Italy S.r.l</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Ferrarese</Indirizzo>
+        <NumeroCivico>156/6</NumeroCivico>
+        <CAP>40128</CAP>
+        <Comune>Bologna</Comune>
+        <Provincia>BO</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA XX SETTEMBRE 30</Indirizzo>
+        <CAP>20025</CAP>
+        <Comune>LEGNANO</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente><TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>02355260981</IdCodice></IdFiscaleIVA><CodiceFiscale>02355260981</CodiceFiscale><Anagrafica><Denominazione>ABLE TECH S.P.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody xmlns="">
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-12-30</Data>
+        <Numero>6001485954</Numero>
+        <ImportoTotaleDocumento>261.87</ImportoTotaleDocumento>
+        <Causale>In vista delle festivita' Natalizie Le comunichiamo che i nostri uffici saranno chiusi nei giorni 24 e 31 dicembre e nei giorni 2 e 5 gennaio.La invitiamo a verificare le scorte e di </Causale>
+        <Causale>inviarci entro il 15 dicembre l'odine per il rifornimento. In questo modo potremo garantirle la consegna nei tempi previsti.Con l'occasione Le auguriamo buone feste ASSOLVE OBBLIGHI DI C </Causale>
+        <Causale>UI ALL'ART.62, COMMA 1, LEGGE 27 DEL 24/3/12. </Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <IdDocumento>.</IdDocumento>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>X650402/2025</NumeroDDT>
+        <DataDDT>2025-12-16</DataDDT>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CODICE</CodiceTipo>
+          <CodiceValore>SERVSPESEAMM</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Destinazione: ENINTER ITALIA S.R.L.
+Indirizzo: AD-21375VIA CESARE RAZZABONI,130/A, 41122 MODENA
+Spese Amministrative</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>4.45000000</PrezzoUnitario>
+        <PrezzoTotale>4.45000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CODICE</CodiceTipo>
+          <CodiceValore>BO-001</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Destinazione: ENINTER ITALIA S.R.L.
+Indirizzo: AD-21375 - VIA CESARE RAZZABONI,130/A, MODENA
+Data di consegna: 16-12-2025, DDT Nº: X650402/2025, Data Ordine: 15-12-2025
+BOCC. 18,9 EDEA MULTI
+( Consegnati: 15, Resi: 10 )</Descrizione>
+        <Quantita>15.00000000</Quantita>
+        <PrezzoUnitario>13.20000000</PrezzoUnitario>
+        <PrezzoTotale>198.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CODICE</CodiceTipo>
+          <CodiceValore>VA-190</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>BICCHIERI TRASP 220 CC 100 PZ NO LOGO</Descrizione>
+        <Quantita>10.00000000</Quantita>
+        <PrezzoUnitario>1.22000000</PrezzoUnitario>
+        <PrezzoTotale>12.20000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>214.65</ImponibileImporto>
+        <Imposta>47.22</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-01-31</DataScadenzaPagamento>
+        <ImportoPagamento>261.87</ImportoPagamento>
+        <IBAN>IT42T0200805364000030061282</IBAN>
+        <ABI>02008</ABI>
+        <CAB>05364</CAB>
+        <BIC>UNCRITMMXXX</BIC>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</FatturaElettronica>

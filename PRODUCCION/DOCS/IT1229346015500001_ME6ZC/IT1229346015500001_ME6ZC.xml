@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns2:FatturaElettronica xmlns:ns2="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>12293460155</IdCodice></IdTrasmittente>
+      <ProgressivoInvio>797</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+    <ContattiTrasmittente><Telefono>02267151</Telefono><Email>dataloghub@legalmail.it</Email></ContattiTrasmittente>
+</DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02184530026</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02184530026</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>TECNIDOORS SPA</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA MARIO FERRARI 5/7</Indirizzo>
+        <CAP>28012</CAP>
+        <Comune>CRESSA</Comune>
+        <Provincia>NO</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S R L</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Viale Carlo Forlanini 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>Garbagnate Milanese</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+<TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>12293460155</IdCodice></IdFiscaleIVA><CodiceFiscale>12293460155</CodiceFiscale><Anagrafica><Denominazione>DATALOG ITALIA SRL</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente>
+<SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD25</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-19</Data>
+        <Numero>26X00797</Numero>
+        <ImportoTotaleDocumento>898.94</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+    <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>2026/SM-</IdDocumento>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>13 del 17/02/2026</IdDocumento>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>Fermator:26/1832</IdDocumento>
+        <Data>2026-02-17</Data>
+    </DatiOrdineAcquisto>
+    <DatiDDT>
+        <NumeroDDT>26/897</NumeroDDT>
+        <DataDDT>2026-02-18</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+    </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Ricambio. Codice: VCI-V05P00N00FLIE. Scheda elettronica. VF5 +. Comunicazione tipo Relay. Etichetta Fermator. Mano sinistra. Lingua Italiano / Inglese. Packaging for spare parts.</Descrizione>
+        <Quantita>2.00</Quantita>
+        <PrezzoUnitario>357.6906</PrezzoUnitario>
+        <PrezzoTotale>715.38</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+     <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Imballo</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>21.46</PrezzoUnitario>
+        <PrezzoTotale>21.46</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>Contributo ambientale Conai assolto</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>0.00</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>736.84</ImponibileImporto>
+        <Imposta>162.10</Imposta>
+      </DatiRiepilogo>    </DatiBeniServizi>
+         <DatiPagamento>
+                 <CondizioniPagamento>TP02</CondizioniPagamento>
+                  <DettaglioPagamento>
+                      <ModalitaPagamento>MP05</ModalitaPagamento>
+                      <GiorniTerminiPagamento>90</GiorniTerminiPagamento>
+                      <DataScadenzaPagamento>2026-05-31</DataScadenzaPagamento>
+                      <ImportoPagamento>898.94</ImportoPagamento>
+                      <IBAN>IT67U0503445220000000022742</IBAN>
+                  </DettaglioPagamento>
+              </DatiPagamento>
+
+  </FatturaElettronicaBody>
+</ns2:FatturaElettronica>
+

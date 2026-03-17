@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>08245660017</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>63544</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>03744120233</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>03744120233</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>4 FLYING SRL</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Viale Edison, 6</Indirizzo>
+				<CAP>37059</CAP>
+				<Comune>ZEVIO</Comune>
+				<Provincia>VR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>VR</Ufficio>
+				<NumeroREA>361776</NumeroREA>
+				<CapitaleSociale>500000.00</CapitaleSociale>
+				<SocioUnico>SM</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>02187010232</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>02187010232</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>GP ELEVATORI S.R.L.</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE DEL COMMERCIO, 18</Indirizzo>
+				<CAP>37064</CAP>
+				<Comune>POVEGLIANO VERONESE</Comune>
+				<Provincia>VR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD24</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2025-07-10</Data>
+				<Numero>481 EG</Numero>
+				<ImportoTotaleDocumento>1134.60</ImportoTotaleDocumento>
+				<Causale>FATTURA</Causale>
+			</DatiGeneraliDocumento>
+			<DatiTrasporto>
+				<IndirizzoResa>
+					<Indirizzo>VIALE DEL COMMERCIO, 18</Indirizzo>
+					<CAP>37064</CAP>
+					<Comune>POVEGLIANO VERONESE</Comune>
+					<Provincia>VR</Provincia>
+					<Nazione>IT</Nazione>
+				</IndirizzoResa>
+			</DatiTrasporto>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<Descrizione>DDT EG25/996 del 09/07/2025 Nome lavoro:Decorazione automezzi come da bozzetti ricevuti Realizzazione grafiche adesive ed installazione presso Ns. sede: 1pz modello Toyota Proace city</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>N.</UnitaMisura>
+				<PrezzoUnitario>840.00</PrezzoUnitario>
+				<PrezzoTotale>840.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<Descrizione>Bozze e file esecutivi Nome lavoro:Bozze e file esecutivi Prezzo una tantum per singola tipologia automezzo</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>N.</UnitaMisura>
+				<PrezzoUnitario>90.00</PrezzoUnitario>
+				<PrezzoTotale>90.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>930.00</ImponibileImporto>
+				<Imposta>204.60</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+				<RiferimentoNormativo>22% - GENERICO</RiferimentoNormativo>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2025-07-31</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>41</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2025-09-10</DataScadenzaPagamento>
+				<ImportoPagamento>1134.60</ImportoPagamento>
+				<IstitutoFinanziario>UNICREDIT SPA</IstitutoFinanziario>
+				<IBAN>IT19S0200859670000040002399</IBAN>
+				<ABI>02008</ABI>
+				<CAB>59670</CAB>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>
+

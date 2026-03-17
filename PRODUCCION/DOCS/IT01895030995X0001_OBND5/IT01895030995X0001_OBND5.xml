@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+ <FatturaElettronicaHeader>
+  <DatiTrasmissione>
+   <IdTrasmittente>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>01895030995</IdCodice>
+   </IdTrasmittente>
+   <ProgressivoInvio>X0001OBND5</ProgressivoInvio>
+   <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+   <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+  </DatiTrasmissione>
+  <CedentePrestatore>
+   <DatiAnagrafici>
+    <IdFiscaleIVA>
+     <IdPaese>IT</IdPaese>
+     <IdCodice>04037400241</IdCodice>
+    </IdFiscaleIVA>
+    <CodiceFiscale>MTTRMN74H48L840N</CodiceFiscale>
+    <Anagrafica>
+     <Denominazione>FERRAMENTA CENTROCHIAVI DI MATTIELLO ROMINA</Denominazione>
+    </Anagrafica>
+    <RegimeFiscale>RF01</RegimeFiscale>
+   </DatiAnagrafici>
+   <Sede>
+    <Indirizzo>VIA DEL SOLE</Indirizzo>
+    <NumeroCivico>20</NumeroCivico>
+    <CAP>36100</CAP>
+    <Comune>VICENZA</Comune>
+    <Provincia>VI</Provincia>
+    <Nazione>IT</Nazione>
+   </Sede>
+   <Contatti>
+    <Telefono>0444288037</Telefono>
+    <Email>F.CENTROCHIAVI@GMAIL.COM</Email>
+   </Contatti>
+  </CedentePrestatore>
+  <CessionarioCommittente>
+   <DatiAnagrafici>
+    <IdFiscaleIVA>
+     <IdPaese>IT</IdPaese>
+     <IdCodice>01880020126</IdCodice>
+    </IdFiscaleIVA>
+    <CodiceFiscale>01880020126</CodiceFiscale>
+    <Anagrafica>
+     <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+    </Anagrafica>
+   </DatiAnagrafici>
+   <Sede>
+    <Indirizzo>VIALE CARLO FORLANINI 71</Indirizzo>
+    <CAP>20024</CAP>
+    <Comune>GARBAGNATE MILANESE</Comune>
+    <Provincia>MI</Provincia>
+    <Nazione>IT</Nazione>
+   </Sede>
+  </CessionarioCommittente>
+ <TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>01895030995</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>CompEd Servizi Srl - Società a socio unico</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+ <FatturaElettronicaBody>
+  <DatiGenerali>
+   <DatiGeneraliDocumento>
+    <TipoDocumento>TD01</TipoDocumento>
+    <Divisa>EUR</Divisa>
+    <Data>2026-02-17</Data>
+    <Numero>43</Numero>
+    <ImportoTotaleDocumento>21.00</ImportoTotaleDocumento>
+   </DatiGeneraliDocumento>
+  </DatiGenerali>
+  <DatiBeniServizi>
+   <DettaglioLinee>
+    <NumeroLinea>1</NumeroLinea>
+    <Descrizione>CHIAVI</Descrizione>
+    <Quantita>10.00000000</Quantita>
+    <UnitaMisura>10</UnitaMisura>
+    <PrezzoUnitario>1.72100000</PrezzoUnitario>
+    <PrezzoTotale>17.21000000</PrezzoTotale>
+    <AliquotaIVA>22.00</AliquotaIVA>
+   </DettaglioLinee>
+   <DatiRiepilogo>
+    <AliquotaIVA>22.00</AliquotaIVA>
+    <ImponibileImporto>17.21</ImponibileImporto>
+    <Imposta>3.79</Imposta>
+    <EsigibilitaIVA>I</EsigibilitaIVA>
+   </DatiRiepilogo>
+  </DatiBeniServizi>
+  <DatiPagamento>
+   <CondizioniPagamento>TP02</CondizioniPagamento>
+   <DettaglioPagamento>
+    <Beneficiario>FERRAMENTA CENTROCHIAVI DI MATTIELLO ROMINA</Beneficiario>
+    <ModalitaPagamento>MP08</ModalitaPagamento>
+    <DataScadenzaPagamento>2026-02-17</DataScadenzaPagamento>
+    <ImportoPagamento>21.00</ImportoPagamento>
+   </DettaglioPagamento>
+  </DatiPagamento>
+ </FatturaElettronicaBody>
+</p:FatturaElettronica>

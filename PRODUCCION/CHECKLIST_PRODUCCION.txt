@@ -1,0 +1,94 @@
+================================================================================
+CHECKLIST FINAL PARA PRODUCCIÓN
+================================================================================
+
+ANTES DE ENTREGAR A SISTEMAS:
+------------------------------
+
+[ ] 1. VERIFICAR ARCHIVOS EN CARPETA PRODUCCION
+    - aruba_produccion.py
+    - aruba_downloader.py
+    - fpa_importer.py
+    - email_notifier.py
+    - config.json (con credenciales de producción)
+    - requirements.txt
+    - README_PRODUCCION.md
+    - ARCHIVOS_PRODUCCION.txt
+    - INSTRUCCIONES.txt
+    - test_produccion.py
+    - test_email.py
+
+[ ] 2. CONFIGURAR config.json CON CREDENCIALES DE PRODUCCIÓN
+    - Usuario y password de Aruba
+    - Configuración SQL Server
+    - Rutas de red
+    - Configuración de email (Office365 o Arsys)
+    - Idioma del email ("es" o "it")
+
+[ ] 3. VERIFICAR QUE EmailSender365.exe EXISTE
+    - Ruta: s:\EmailSender365.exe
+    - Solo necesario si se usa Office365
+
+[ ] 4. PROBAR CON test_produccion.py
+    - Debe pasar todas las verificaciones
+    - Conexión Aruba OK
+    - Conexión SQL Server OK
+
+[ ] 5. PROBAR CON test_email.py (si email configurado)
+    - Debe enviar email de prueba correctamente
+
+[ ] 6. PROBAR EJECUCIÓN COMPLETA
+    - python aruba_produccion.py
+    - Verificar que descarga e importa correctamente
+    - Verificar que envía email (si está configurado)
+
+[ ] 7. VERIFICAR DEPENDENCIAS
+    - pip install -r requirements.txt
+    - Verificar que no hay errores
+
+[ ] 8. DOCUMENTACIÓN COMPLETA
+    - README_PRODUCCION.md actualizado
+    - INSTRUCCIONES.txt actualizado
+    - ARCHIVOS_PRODUCCION.txt actualizado
+
+================================================================================
+INFORMACIÓN PARA SISTEMAS:
+================================================================================
+
+REQUISITOS DEL SERVIDOR:
+------------------------
+- Python 3.7 o superior
+- Acceso a Internet (para API de Aruba)
+- Acceso a SQL Server (192.168.199.196)
+- Acceso a ruta de red: \\192.168.199.100\FilesERP\DocumentosProveedores70\Facturas
+- Si usa Office365: EmailSender365.exe en s:\EmailSender365.exe
+
+INSTALACIÓN:
+------------
+1. Copiar carpeta PRODUCCION al servidor
+2. Instalar dependencias: pip install -r requirements.txt
+3. Configurar config.json con credenciales de producción
+4. Ejecutar test_produccion.py para verificar
+5. Programar en Task Scheduler (diario)
+
+CONFIGURACIÓN EMAIL:
+--------------------
+- Office365: Requiere EmailSender365.exe en s:\EmailSender365.exe
+- Arsys: Usa SMTP estándar
+- Idioma: "es" (español) o "it" (italiano)
+
+EJECUCIÓN:
+----------
+- Manual: python aruba_produccion.py
+- Automática: Task Scheduler (diario recomendado)
+- El script busca siempre los últimos 7 días
+- No requiere intervención manual
+
+================================================================================
+CONTACTO Y SOPORTE:
+================================================================================
+- Documentación completa: README_PRODUCCION.md
+- Instrucciones rápidas: INSTRUCCIONES.txt
+- Logs: ArubaDownloader.log (si se genera)
+
+================================================================================

@@ -1,0 +1,9 @@
+{
+  "email": {
+    "provider": "office365",
+    "username": "tu_email@empresa.com",
+    "password": "tu_password",
+    "from_email": "tu_email@empresa.com",
+    "to_emails": ["destinatario1@empresa.com", "destinatario2@empresa.com"]
+  }
+}

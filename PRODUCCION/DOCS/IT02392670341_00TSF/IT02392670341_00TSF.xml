@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type='text/xsl' href='fatturapa_v1.2.xsl'?><p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+			<ProgressivoInvio>lwjnsbsfcs</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>02392670341</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>02392670341</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>LINDBERGH SPA</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA GUARNIERI ZANETTI 22</Indirizzo>
+				<CAP>26033</CAP>
+				<Comune>PESCAROLO ED UNITI</Comune>
+				<Provincia>CR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<Contatti>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Viale Carlo Forlanini,  71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD24</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-02-18</Data>
+				<Numero>504</Numero>
+				<ImportoTotaleDocumento>125.17</ImportoTotaleDocumento>
+				<Causale>Fattura differita</Causale>
+			</DatiGeneraliDocumento>
+			<DatiOrdineAcquisto>
+				<IdDocumento>0</IdDocumento>
+				<Data>2026-02-11</Data>
+			</DatiOrdineAcquisto>
+			<DatiTrasporto>
+				<CausaleTrasporto>Nessun Movimento</CausaleTrasporto>
+				<DataInizioTrasporto>2026-02-18</DataInizioTrasporto>
+			</DatiTrasporto>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>40</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S160117</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Metallo HSXTC006462MH - 0</Descrizione>
+				<Quantita>3340.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2026-02-18</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>50</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S150103</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Imballaggi in legno HSXTC006461QS - 0</Descrizione>
+				<Quantita>540.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>0.19000000</PrezzoUnitario>
+				<PrezzoTotale>102.60000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2026-02-18</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>60</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>Trasp</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Trasporto rifiuti - 0</Descrizione>
+				<Quantita>1.00000000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2026-02-18</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>70</NumeroLinea>
+				<Descrizione>Riga ausiliaria contenente informazioni tecniche e aggiuntive del documento</Descrizione>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Informazioni documento #ID#</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>102.60</ImponibileImporto>
+				<Imposta>22.57</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+				<RiferimentoNormativo>Iva al 22%</RiferimentoNormativo>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP01</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+				<ImportoPagamento>125.17</ImportoPagamento>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

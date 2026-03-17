@@ -1,0 +1,190 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02002750483</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>0000000SFD</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02097710236</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02097710236</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>EUROTECNICA SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA FRANCIA, 19</Indirizzo>
+        <CAP>37135</CAP>
+        <Comune>VERONA</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>VR</Ufficio>
+        <NumeroREA>VR217762</NumeroREA>
+        <CapitaleSociale>15600.00</CapitaleSociale>
+        <SocioUnico>SM</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>0458030409</Telefono>
+        <Email>info@eurotecnica-vr.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE CARLO FORLANINI, 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02002750483</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Genesys Informatica srl</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-01-23</Data>
+        <Numero>192/00/2026</Numero>
+        <ImportoTotaleDocumento>333.06</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Riga di commento</Descrizione>
+        <PrezzoUnitario>0.00</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>Descr.agg.</TipoDato>
+          <RiferimentoTesto>Matricola:8507387X
+</RiferimentoTesto>
+        </AltriDatiGestionali>
+        <AltriDatiGestionali>
+          <TipoDato>Descr.agg.</TipoDato>
+          <RiferimentoTesto>Articolo:MULTIFUNZIONE SHARP MX-3061 A COLORI</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Interno</CodiceTipo>
+          <CodiceValore>SAT0060</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CANONE DI NOLEGGIO</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <DataInizioPeriodo>2026-01-01</DataInizioPeriodo>
+        <DataFinePeriodo>2026-03-31</DataFinePeriodo>
+        <PrezzoUnitario>135.00</PrezzoUnitario>
+        <PrezzoTotale>135.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>Descr.agg.</TipoDato>
+          <RiferimentoTesto>dal 01/01/2026 al 31/03/2026</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>Riga di commento</Descrizione>
+        <PrezzoUnitario>0.00</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>Descr.agg.</TipoDato>
+          <RiferimentoTesto>Matricola:8507360X
+</RiferimentoTesto>
+        </AltriDatiGestionali>
+        <AltriDatiGestionali>
+          <TipoDato>Descr.agg.</TipoDato>
+          <RiferimentoTesto>Articolo:MULTIFUNZIONE SHARP MX-3061 A COLORI</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Interno</CodiceTipo>
+          <CodiceValore>SAT0060</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CANONE DI NOLEGGIO</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <DataInizioPeriodo>2026-01-01</DataInizioPeriodo>
+        <DataFinePeriodo>2026-03-31</DataFinePeriodo>
+        <PrezzoUnitario>135.00</PrezzoUnitario>
+        <PrezzoTotale>135.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>Descr.agg.</TipoDato>
+          <RiferimentoTesto>dal 01/01/2026 al 31/03/2026</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+        <Descrizione>Spese incasso</Descrizione>
+        <PrezzoUnitario>3.00</PrezzoUnitario>
+        <PrezzoTotale>3.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <SpeseAccessorie>0.00</SpeseAccessorie>
+        <ImponibileImporto>273.00</ImponibileImporto>
+        <Imposta>60.06</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2026-01-23</DataRiferimentoTerminiPagamento>
+        <GiorniTerminiPagamento>36</GiorniTerminiPagamento>
+        <DataScadenzaPagamento>2026-02-28</DataScadenzaPagamento>
+        <ImportoPagamento>333.06</ImportoPagamento>
+        <IstitutoFinanziario>UNICREDIT BANCA SPA</IstitutoFinanziario>
+        <IBAN>IT61B0200811705000005048140</IBAN>
+        <ABI>02008</ABI>
+        <CAB>11705</CAB>
+        <BIC>UNCRITM1M03</BIC>
+        <CodicePagamento>511</CodicePagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

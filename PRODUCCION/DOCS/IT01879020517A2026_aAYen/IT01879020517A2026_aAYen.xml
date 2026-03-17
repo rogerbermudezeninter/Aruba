@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01879020517</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>242</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>0000000</CodiceDestinatario>
+      <PECDestinatario>ENINTERITALIA@LEGALMAIL.IT</PECDestinatario>
+      <!--<ContattiTrasmittente></ContattiTrasmittente>-->
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01408670204</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01408670204</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>TRATTORIA AL MACELLO DI NICOLA LORANDI  C SNC</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA VITTORIO VENETO 54</Indirizzo>
+        <CAP>46033</CAP>
+        <Comune>CASTEL DARIO</Comune>
+        <Provincia>MN</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      
+      <!--
+      <Contatti>
+        <Telefono></Telefono>
+        <Fax></Fax>
+        <Email></Email>
+      </Contatti>
+      -->
+      
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE FORLANINI 71</Indirizzo>
+        <!--<NumeroCivico></NumeroCivico>-->
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-01-28</Data>
+        <Numero>242</Numero>
+        
+        <ImportoTotaleDocumento>31.00</ImportoTotaleDocumento>
+        
+      </DatiGeneraliDocumento>
+      
+      
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>MENU CONVENUTO</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>13.63636364</PrezzoUnitario>
+        
+        <PrezzoTotale>13.63636364</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+        
+        
+        </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>PRIMO PIATTO</Descrizione>
+        <Quantita>2.00000000</Quantita>
+        <PrezzoUnitario>7.27272727</PrezzoUnitario>
+        
+        <PrezzoTotale>14.54545454</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+        
+        
+        </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>10.00</AliquotaIVA>
+        
+        <ImponibileImporto>28.18</ImponibileImporto>
+        <Imposta>2.82</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      
+      <DettaglioPagamento>
+        
+        <ModalitaPagamento>MP08</ModalitaPagamento>
+        
+        <ImportoPagamento>31.00</ImportoPagamento>
+        
+        
+        
+        
+        
+      </DettaglioPagamento>
+        
+    </DatiPagamento>
+      
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

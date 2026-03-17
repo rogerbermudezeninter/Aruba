@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><?xml-stylesheet type="text/xsl" href="fatturaordinaria_v1.2.xsl"?><p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01378570350</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>3265440011</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02698210404</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02698210404</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ELFI S.P.A.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA COPERNICO 107</Indirizzo>
+        <CAP>47122</CAP>
+        <Comune>FORLI'</Comune>
+        <Provincia>FC</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>FC</Ufficio>
+        <NumeroREA>FO-285547</NumeroREA>
+        <CapitaleSociale>7831472.00</CapitaleSociale>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>0543802311</Telefono>
+        <Fax>0543777343</Fax>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA CARLO FORLANINI 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-11-30</Data>
+        <Numero>25/061105/FE</Numero>
+        <ImportoTotaleDocumento>851.51</ImportoTotaleDocumento>
+        <Causale>** Riferim.N.ORD. CLAUDIO</Causale>
+        <Causale>***PER BONIFICI: BNL -SEDE FORLI'</Causale>
+        <Causale>IBAN  IT65A0100513200000000220821***</Causale>
+        <Causale>**************************************************</Causale>
+        <Causale>**CONTRIBUTO CONAI ASSOLTO OVE DOVUTO**</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <IdDocumento>ORD. CLAUDIO</IdDocumento>
+        <Data>2025-11-11</Data>
+        <NumItem>1</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <IdDocumento>ORD. CLAUDIO</IdDocumento>
+        <Data>2025-11-11</Data>
+        <NumItem>2</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <IdDocumento>ORD. CLAUDIO</IdDocumento>
+        <Data>2025-11-11</Data>
+        <NumItem>3</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>25/011416/MD</NumeroDDT>
+        <DataDDT>2025-11-03</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/011811/MD</NumeroDDT>
+        <DataDDT>2025-11-11</DataDDT>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/011811/MD</NumeroDDT>
+        <DataDDT>2025-11-11</DataDDT>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/011811/MD</NumeroDDT>
+        <DataDDT>2025-11-11</DataDDT>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/154594/RE</NumeroDDT>
+        <DataDDT>2025-11-11</DataDDT>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/154594/RE</NumeroDDT>
+        <DataDDT>2025-11-11</DataDDT>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/154594/RE</NumeroDDT>
+        <DataDDT>2025-11-11</DataDDT>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/011882/MD</NumeroDDT>
+        <DataDDT>2025-11-12</DataDDT>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>17</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>18</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012177/MD</NumeroDDT>
+        <DataDDT>2025-11-19</DataDDT>
+        <RiferimentoNumeroLinea>19</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>25/012538/MD</NumeroDDT>
+        <DataDDT>2025-11-27</DataDDT>
+        <RiferimentoNumeroLinea>20</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>HTIHT25N</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>90303370</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>HT25N MULTIMETRO DIGITALE MULTIFUNZIONE COM</Descrizione>
+        <Quantita>1.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>58.88000</PrezzoUnitario>
+        <PrezzoTotale>58.88</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>VIM00202.B</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85366990</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000000292391</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SPINA 2P+T 16A S17 ASS B</Descrizione>
+        <Quantita>5.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1.34000</PrezzoUnitario>
+        <PrezzoTotale>6.70</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>VIM00201.B</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85366990</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000000291141</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SPINA 2P+T 10A S11 ASS B</Descrizione>
+        <Quantita>5.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1.18000</PrezzoUnitario>
+        <PrezzoTotale>5.90</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>VIM00223.B</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85366990</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000000291158</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>BPRESA 2P+T 16A P17/11 B</Descrizione>
+        <Quantita>5.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>2.16000</PrezzoUnitario>
+        <PrezzoTotale>10.80</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>FIN601390240040</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85364900</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0000000217316</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>RELE UNDECAL c/PUL+IND 3sc.10A 24Vd</Descrizione>
+        <Quantita>5.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>13.25000</PrezzoUnitario>
+        <PrezzoTotale>66.25</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>BTCS3625DE</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8012199822693</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>KIT - ADATTAT. SPINA ST TEDES/PRESA BIP BIA ^^</Descrizione>
+        <Quantita>5.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>2.46000</PrezzoUnitario>
+        <PrezzoTotale>12.30</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>BTCS3623DE</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8012199652528</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>KIT - ADATTATORE SPINA 10A/PRESA P30 BCO ^^</Descrizione>
+        <Quantita>10.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1.57000</PrezzoUnitario>
+        <PrezzoTotale>15.70</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>FLKTL175</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0095969521543</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PUNTALI CON TWISTGUARD</Descrizione>
+        <Quantita>1.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>48.00000</PrezzoUnitario>
+        <PrezzoTotale>48.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>ARNB206</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85369010</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8018138123425</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MORSETTIERA PA 12X4 MMQ PA BIANCA &gt;&gt;</Descrizione>
+        <Quantita>15.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1.19000</PrezzoUnitario>
+        <PrezzoTotale>17.85</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>10</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>ARNB25</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85369010</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0000000939621</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MORSETTO 1X2,5mmq 10pz (SCAT.25) // ++</Descrizione>
+        <Quantita>25.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.90000</PrezzoUnitario>
+        <PrezzoTotale>22.50</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>11</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>ARNB40</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85369010</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0000000939638</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MORSETTO 1X4 MMQ 10PZ (SCAT.25) ++//</Descrizione>
+        <Quantita>25.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1.20000</PrezzoUnitario>
+        <PrezzoTotale>30.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>12</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>SCNR9P35606</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>3606481928726</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>INT.MAGN. RESI9 MCB 1P+N C 6A 4500A 1M ++</Descrizione>
+        <Quantita>6.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>5.40000</PrezzoUnitario>
+        <PrezzoTotale>32.40</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>13</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>SCNR9P35610</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>3606481928733</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>INT.MAGN. RESI9 MCB 1P+N C 10A 4500A 1M ++</Descrizione>
+        <Quantita>3.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>5.40000</PrezzoUnitario>
+        <PrezzoTotale>16.20</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>14</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>SCNR9P35616</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>3606481928740</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>INT.MAGN. RESI9 MCB 1P+N C 16A 4500A 1M ++</Descrizione>
+        <Quantita>5.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>5.40000</PrezzoUnitario>
+        <PrezzoTotale>27.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>15</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>GEW27001</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85381000</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0000000872867</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CONTENITORE 1 POSTO ORIZZ.PRO ^^</Descrizione>
+        <Quantita>20.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1.56000</PrezzoUnitario>
+        <PrezzoTotale>31.20</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>16</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>GEW26409</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85389099</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0000000138611</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SUPP. 1 P.SYSTEM MONT.GUIDA EN50</Descrizione>
+        <Quantita>30.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1.21000</PrezzoUnitario>
+        <PrezzoTotale>36.30</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>17</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>GEW20203</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85366990</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0000000137447</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PRESA 2P+T 10/16A BIVALENTE ^^</Descrizione>
+        <Quantita>20.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>3.53000</PrezzoUnitario>
+        <PrezzoTotale>70.60</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>18</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>GEW20571</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000000669339</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>INTERRUTTORE UNIPOLARE 16AX BI ^^</Descrizione>
+        <Quantita>20.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>2.36000</PrezzoUnitario>
+        <PrezzoTotale>47.20</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>19</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>GEW20510</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85365080</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>0000001028775</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PULSANTE UNIP. NA 10A</Descrizione>
+        <Quantita>5.000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>3.78000</PrezzoUnitario>
+        <PrezzoTotale>18.90</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>20</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>CodiceArticoloFornitore</CodiceTipo>
+          <CodiceValore>SPEFROH2CPR6X0.5M</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>NomenclaturaCombinata</CodiceTipo>
+          <CodiceValore>85444995</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8054313006435</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SCHERM.FRO 6X0,5 300/500V CPR CCA DIN47100 MAT</Descrizione>
+        <Quantita>100.000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <PrezzoUnitario>1.23282</PrezzoUnitario>
+        <PrezzoTotale>123.28</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>697.96</ImponibileImporto>
+        <Imposta>153.55</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-01-31</DataScadenzaPagamento>
+        <ImportoPagamento>851.51</ImportoPagamento>
+        <IstitutoFinanziario>BNL FORLI' SEDE  BNL</IstitutoFinanziario>
+        <IBAN>IT65A0100513200000000220821</IBAN>
+        <ABI>01005</ABI>
+        <CAB>13200</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+<ds:Signature Id="Signer-T-1764643316774"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2006/12/xml-c14n11"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="r-doc-Signer-T-1764643316774" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><XPath xmlns="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</XPath></ds:Transform></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>fsngUo5AwVIe3J/Lt55v0QCDzD0wX6y+vh0bK4hBwzU=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signer-T-1764643316774"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>ymFWZGZfsfzsLzbL2kZm/D8Ym/VZWaA9u8iVYMK0Yt8=</ds:DigestValue></ds:Reference><ds:Reference Id="r-keyinfo-Signer-T-1764643316774" URI="#KeyInfo-Signer-T-1764643316774"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>zaBhULOQUfRhdoIXchSf9zOvZFpBdYxIsGyhjXYjdxE=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-Signer-T-1764643316774">SwKK7HldX8qIUJ0xj4tvFWBL0zt+qGTo6O24Hj01cw0dNhmX/dIYmCHENutbnY0Ge+Ius1dQO//p
+z78YN3YzGIToZRqX78FNarO8moKEaZl0VhtIARjPN0JL1WV9w/6rFdsC2sxHdfWYCC4ObZozq+nU
+bSF7oloQQPgqY1ZwJ9PeSWBbPVx8Bj/fINFa3gQhb5dBsGM8pL/D+vkTbaUMOsDCkRimRotZsF6U
+zErSH/XCe7k26pDlVc+nSdVK1nLO+I9r8F687b88xfHmzgfWg+tnJLR0BHuqjMncpU3NxcdlrjTO
+DoL4tsAgTDo+p5ov8+q1DLjUlMsvX01QRKBNwg==</ds:SignatureValue><ds:KeyInfo Id="KeyInfo-Signer-T-1764643316774"><ds:X509Data><ds:X509Certificate>MIIH6TCCBdGgAwIBAgIQM266FJcRNX+3X+9wbvZHlzANBgkqhkiG9w0BAQsFADCBsjELMAkGA1UE
+BhMCSVQxDzANBgNVBAcMBkFyZXp6bzEYMBYGA1UECgwPQXJ1YmFQRUMgUy5wLkEuMRowGAYDVQRh
+DBFWQVRJVC0wMTg3OTAyMDUxNzEpMCcGA1UECwwgUXVhbGlmaWVkIFRydXN0IFNlcnZpY2UgUHJv
+dmlkZXIxMTAvBgNVBAMMKEFydWJhUEVDIEVVIFF1YWxpZmllZCBDZXJ0aWZpY2F0ZXMgQ0EgRzEw
+HhcNMjMxMTI4MTMxNjE0WhcNMjYxMTI4MTMxNjE0WjCBiTELMAkGA1UEBhMCSVQxEDAOBgNVBAQM
+B0xPUkVOWkkxDzANBgNVBCoMBlNFUkdJTzEfMB0GA1UEBRMWVElOSVQtTFJOU1JHNjBCMTdENzA1
+SjEXMBUGA1UEAwwOU0VSR0lPIExPUkVOWkkxHTAbBgNVBC4TFFdTUkVGLTE2MDczMDExOTM5ODEz
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsU6j86NuAzEbB9QTdg2oiEHt+IRgH7Ao
+beYOHUOtOhYjxVBLSDVLA/SncFL73G4BMjP6SaJq85QED07t0J66LIr24Y+m8UiZK4zPddrxjfFJ
+YNwf+p2BKak9Hxsd2OhewiSCJyjCV3SMr1+wSPxDvwrtnwiQ/fTdO40Z7UjPS7jHOYp1gmfHZevr
+q87YdNQrFqCg6EWy4iYLPBcKkLlC2Qvm04LUPSnQGcl5dPOJY0XDUKGI9cNzbA4E5+QO9kqsNXxe
+brv/j/92A6z6X8QoLPLzPag/N/nT7pPDqWeOJGE5xfLw1TdWx3bHzIDchAQ0xG8rgGmtyBUDhC0w
+fhfM9wIDAQABo4IDIDCCAxwwHwYDVR0jBBgwFoAUxm87hXvRJrF4mkKkJWkM9v96oGcwfwYIKwYB
+BQUHAQEEczBxMDgGCCsGAQUFBzAChixodHRwOi8vY2FjZXJ0LnBlYy5pdC9jZXJ0cy9hcnViYXBl
+Yy1laWRhcy1nMTA1BggrBgEFBQcwAYYpaHR0cDovL29jc3AwMS5wZWMuaXQvdmEvYXJ1YmFwZWMt
+ZWlkYXMtZzEwGwYDVR0SBBQwEoEQaW5mb0BhcnViYXBlYy5pdDCCASkGA1UdIASCASAwggEcMAkG
+BwQAi+xAAQIwggEFBgsrBgEEAYHoLQEHAjCB9TBBBggrBgEFBQcCARY1aHR0cHM6Ly93d3cucGVj
+Lml0L3JlcG9zaXRvcnkvYXJ1YmFwZWMtcXVhbGlmLWNwcy5wZGYwga8GCCsGAQUFBwICMIGiDIGf
+SWwgcHJlc2VudGUgY2VydGlmaWNhdG8gw6ggdmFsaWRvIHNvbG8gcGVyIGZpcm1lIGFwcG9zdGUg
+Y29uIHByb2NlZHVyYSBhdXRvbWF0aWNhLiBUaGUgY2VydGlmaWNhdGUgbWF5IG9ubHkgYmUgdXNl
+ZCBmb3IgdW5hdHRlbmRlZC9hdXRvbWF0aWMgZGlnaXRhbCBzaWduYXR1cmUuMAYGBCtMEAYwgb8G
+CCsGAQUFBwEDBIGyMIGvMAgGBgQAjkYBATALBgYEAI5GAQMCARQwCAYGBACORgEEMIGLBgYEAI5G
+AQUwgYAwPhY4aHR0cHM6Ly93d3cucGVjLml0L3JlcG9zaXRvcnkvYXJ1YmFwZWMtcXVhbGlmLXBk
+cy1pdC5wZGYTAml0MD4WOGh0dHBzOi8vd3d3LnBlYy5pdC9yZXBvc2l0b3J5L2FydWJhcGVjLXF1
+YWxpZi1wZHMtZW4ucGRmEwJlbjA9BgNVHR8ENjA0MDKgMKAuhixodHRwOi8vY3JsMDEucGVjLml0
+L3ZhL2FydWJhcGVjLWVpZGFzLWcxL2NybDAdBgNVHQ4EFgQU3rCcrKyAYVyF8HYzwROC+PDkFScw
+DgYDVR0PAQH/BAQDAgZAMA0GCSqGSIb3DQEBCwUAA4ICAQCeLuUoBSq6fuDuUlzhH9You/JvNiNz
+ehfMj4amTZrlKRJIe/XSFcQEnH2JJW9XBgeL613H4kxRUDXhbKaXF2jrYNZ0gCsz9N4Vrj/6qs0q
+hORd7Am74z5cVpQawv6CqcmwSp3MTedVNZK+pB4PhN8LSqbcc+2KmSg5R40rx8BJiCku+PSY/wfX
+XrimmL6N6IB8DJHSw3EOukv7FHQhzeVAh1O2DJ9rawUi4lmXGFaWnYHnYZZqHNcdTUrfC5dnQZhh
+KBUYta9xxeWOCpIbTL0aob6pdCI83PMgND+7E3kt/BgeqLv2bQn0ZFVdue9zoAvkn/Dc0aNfUaGu
+LIIube1NhOOD1eE3D+xMREeiZrUCPZFpiH3X8vcx4Ds7VqPZtLU9qa8lLxubqhLk64j00HbD5OhM
+YCHcV6QqgZqEczyS9f5pnkonODUg3fhW65jW02W2gffvssa5AiiJSWcxZ5G/x3qFUcC+VuRBmfQK
+EQAbHSScj2WouiQ/MoD9xo4jM0AfkztxxYmcFkqTjmmZd2tZ+qW4jMtE4wCnso8zs6lUAbePiZAQ
+tjtwCDnCRpF0V3twv1a87rXE2wA+6G96CChzX6Af3J2VU6La3oaONJsUwfJEcNMwiQHuun8E4gTD
++5GCG3pkbJW/RZbPhfofU4yLsh9e9akQpP5r9VEUaf75oA==</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#Signer-T-1764643316774">
+		<xades:SignedProperties Id="SignedProperties-Signer-T-1764643316774">
+			<xades:SignedSignatureProperties>
+				<xades:SigningTime>2025-12-02T03:41:56+01:00</xades:SigningTime>
+				<xades:SigningCertificate>
+					<xades:Cert>
+						<xades:CertDigest>
+							<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+							<ds:DigestValue>dYim1feaHnb4b1T9osYMlRkLTMIAXaGTtmHn9axAaeI=</ds:DigestValue>
+						</xades:CertDigest>
+						<xades:IssuerSerial><ds:X509IssuerName>CN=ArubaPEC EU Qualified Certificates CA G1,OU=Qualified Trust Service Provider,2.5.4.97=#0c1156415449542d3031383739303230353137,O=ArubaPEC S.p.A.,L=Arezzo,C=IT</ds:X509IssuerName><ds:X509SerialNumber>68365554598972110916548307353756649367</ds:X509SerialNumber></xades:IssuerSerial>
+					</xades:Cert>
+				</xades:SigningCertificate>
+			</xades:SignedSignatureProperties>
+		
+			<xades:SignedDataObjectProperties>
+				<xades:DataObjectFormat ObjectReference="#r-doc-Signer-T-1764643316774">
+					<xades:MimeType>text/xml</xades:MimeType>
+				</xades:DataObjectFormat>
+			
+				<xades:DataObjectFormat ObjectReference="#r-keyinfo-Signer-T-1764643316774">
+					<xades:MimeType>text/xml</xades:MimeType>
+				</xades:DataObjectFormat>
+			</xades:SignedDataObjectProperties>
+		</xades:SignedProperties>
+	</xades:QualifyingProperties></ds:Object></ds:Signature></p:FatturaElettronica>

@@ -1,0 +1,820 @@
+0Çáv	*ÜHÜ˜†Çág0Çác10	`ÜHe0Çz/	*ÜHÜ˜†Çz Çz<?xml version="1.0" encoding="UTF-8" standalone="no"?><FatturaElettronica xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+<FatturaElettronicaHeader xmlns="">
+  <DatiTrasmissione>
+    <IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+    <ProgressivoInvio>040PP</ProgressivoInvio>
+    <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+    <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+  </DatiTrasmissione>
+  <CedentePrestatore>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>11981740159</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>08347260153</CodiceFiscale>
+      <Anagrafica>
+      <Denominazione>TELCAL SRL</Denominazione>
+        <CodEORI>IT11981740159</CodEORI>
+      </Anagrafica>
+      <RegimeFiscale>RF01</RegimeFiscale>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA STEFANO DELLA BELLA 5/7</Indirizzo>
+      <CAP>00133</CAP>
+      <Comune>ROMA</Comune>
+      <Provincia>RM</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+    <IscrizioneREA>
+      <Ufficio>RM</Ufficio>
+      <NumeroREA>1123736</NumeroREA>
+      <CapitaleSociale>100000.00</CapitaleSociale>
+      <SocioUnico>SM</SocioUnico>
+      <StatoLiquidazione>LN</StatoLiquidazione>
+    </IscrizioneREA>
+  </CedentePrestatore>
+  <CessionarioCommittente>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01880020126</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>01880020126</CodiceFiscale>
+      <Anagrafica>
+        <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        <CodEORI>IT01880020126</CodEORI>
+      </Anagrafica>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA CARLO FORLANINI 71</Indirizzo>
+      <CAP>20024</CAP>
+      <Comune>GARBAGNATE MILANESE</Comune>
+      <Provincia>MI</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+  </CessionarioCommittente>
+<TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdFiscaleIVA><CodiceFiscale>05006900962</CodiceFiscale><Anagrafica><Denominazione>Zucchetti S.p.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+<FatturaElettronicaBody xmlns="">
+  <DatiGenerali>
+    <DatiGeneraliDocumento>
+      <TipoDocumento>TD24</TipoDocumento>
+      <Divisa>EUR</Divisa>
+      <Data>2026-01-31</Data>
+      <Numero>2203</Numero>
+      <ImportoTotaleDocumento>823.91</ImportoTotaleDocumento>
+      <Causale>VENDITA</Causale>
+    </DatiGeneraliDocumento>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+      <IdDocumento>Largo Gemito</IdDocumento>
+      <NumItem>10</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+      <IdDocumento>Magazzino Novara</IdDocumento>
+      <NumItem>10</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>17</RiferimentoNumeroLinea>
+      <IdDocumento>Magazzino Novara</IdDocumento>
+      <NumItem>20</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>18</RiferimentoNumeroLinea>
+      <IdDocumento>Magazzino Novara</IdDocumento>
+      <NumItem>30</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>19</RiferimentoNumeroLinea>
+      <IdDocumento>Magazzino Novara</IdDocumento>
+      <NumItem>40</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>20</RiferimentoNumeroLinea>
+      <IdDocumento>Magazzino Novara</IdDocumento>
+      <NumItem>50</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>21</RiferimentoNumeroLinea>
+      <IdDocumento>Magazzino Novara</IdDocumento>
+      <NumItem>60</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Cancian</IdDocumento>
+      <NumItem>30</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Cancian</IdDocumento>
+      <NumItem>40</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Matteo</IdDocumento>
+      <NumItem>10</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>10</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>20</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>30</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>40</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>50</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>60</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>70</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Minieri</IdDocumento>
+      <NumItem>80</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Simone</IdDocumento>
+      <NumItem>10</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Simone</IdDocumento>
+      <NumItem>20</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+      <IdDocumento>Scorta Simone</IdDocumento>
+      <NumItem>30</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiDDT>
+      <NumeroDDT>123/M</NumeroDDT>
+      <DataDDT>2026-01-09</DataDDT>
+      <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+    </DatiDDT>
+    <DatiDDT>
+      <NumeroDDT>127/M</NumeroDDT>
+      <DataDDT>2026-01-09</DataDDT>
+      <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+    </DatiDDT>
+    <DatiDDT>
+      <NumeroDDT>250/M</NumeroDDT>
+      <DataDDT>2026-01-14</DataDDT>
+      <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+    </DatiDDT>
+    <DatiDDT>
+      <NumeroDDT>477/M</NumeroDDT>
+      <DataDDT>2026-01-27</DataDDT>
+      <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+    </DatiDDT>
+    <DatiDDT>
+      <NumeroDDT>521/M</NumeroDDT>
+      <DataDDT>2026-01-28</DataDDT>
+      <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>17</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>18</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>19</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>20</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>21</RiferimentoNumeroLinea>
+    </DatiDDT>
+    <DatiDDT>
+      <NumeroDDT>61/M</NumeroDDT>
+      <DataDDT>2026-01-07</DataDDT>
+      <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+    </DatiDDT>
+  </DatiGenerali>
+  <DatiBeniServizi>
+    <DettaglioLinee>
+      <NumeroLinea>1</NumeroLinea>
+      <Descrizione>RESISTENZA RISCALDA-OLIO 500 W 220V termostato interno da15¬∞ a 30¬∞</Descrizione>
+      <Quantita>1.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-07</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-07</DataFinePeriodo>
+      <PrezzoUnitario>67.13000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>43.63000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>860.366</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Simone</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/34/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>2</NumeroLinea>
+      <Descrizione>FUSIBILE 4A 250V 5X20 RAPIDO VETRO</Descrizione>
+      <Quantita>20.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>0.15000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>1.95000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>862.144</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/69/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>3</NumeroLinea>
+      <Descrizione>FUSIBILE 2A 250V 5X20 RAPIDO VETRO</Descrizione>
+      <Quantita>20.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>0.15000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>1.95000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>862.142</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/69/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>4</NumeroLinea>
+      <Descrizione>CHIUDIPORTA EUROPA 4 FORI</Descrizione>
+      <Quantita>1.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>15.99000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>10.39000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>860.165</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/69/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>5</NumeroLinea>
+      <Descrizione>FASCETTA NYLON 200X2,5</Descrizione>
+      <Quantita>100.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>0.03000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>1.95000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>862.082</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/69/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>6</NumeroLinea>
+      <Descrizione>FASCETTA NYLON 300X3,6</Descrizione>
+      <Quantita>100.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>0.13000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>8.45000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>862.083</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/69/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>7</NumeroLinea>
+      <Descrizione>RELE FINDER 24Vcc TIPO 40.52.9.024.5001</Descrizione>
+      <Quantita>2.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>6.79000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>8.83000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>950.139/1</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/69/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>8</NumeroLinea>
+      <Descrizione>ZOCCOLO TIPO 95.05 SPA X RELE' 40.52</Descrizione>
+      <Quantita>4.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>6.64000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>17.26000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>950.656/1</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/69/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>9</NumeroLinea>
+      <Descrizione>RELE FINDER 24Vcc TIPO 40.52.9.024.5001</Descrizione>
+      <Quantita>2.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>6.79000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>8.83000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>950.139/1</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Minieri</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/69/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>10</NumeroLinea>
+      <Descrizione>GUARNIZIONE C/PESO RIGIDO CAVA 6,5 TLH50</Descrizione>
+      <Quantita>4.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>3.24000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>8.42000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>950.341/3</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Largo Gemito</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/95/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>11</NumeroLinea>
+      <Descrizione>RESISTENZA 500W 230V FISSAGGIO MAGNETICO termostato interno da15¬∞ a 30¬∞</Descrizione>
+      <Quantita>2.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>82.58000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>107.35000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>860.366/1</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Simone</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/34/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>12</NumeroLinea>
+      <Descrizione>RESISTENZA 500W 380V FISSAGGIO MAGNETICO termostato interno da15¬∞ a 30¬∞</Descrizione>
+      <Quantita>1.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-09</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-09</DataFinePeriodo>
+      <PrezzoUnitario>81.97000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>53.28000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>860.366/3</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Simone</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/34/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>13</NumeroLinea>
+      <Descrizione>SPESSORE IN  PRESSPAN ARCATA LEGGERA Di.41 De.70 Sp.1,5</Descrizione>
+      <Quantita>20.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-14</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-14</DataFinePeriodo>
+      <PrezzoUnitario>0.96000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>12.48000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>950.343</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Cancian</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/184/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>14</NumeroLinea>
+      <Descrizione>FRUTTINO PULSANTE LUMINOSO</Descrizione>
+      <Quantita>4.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-14</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-14</DataFinePeriodo>
+      <PrezzoUnitario>14.06000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>36.56000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>951.255</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Cancian</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/184/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>15</NumeroLinea>
+      <Descrizione>LAMPADINA TELEFONICA 5x22 24V 1,2W 40mA T54.50.024</Descrizione>
+      <Quantita>10.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-27</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-27</DataFinePeriodo>
+      <PrezzoUnitario>1.61000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>10.47000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>710.053/4</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Scorta Matteo</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/353/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>16</NumeroLinea>
+      <Descrizione>LAMPADA 24V 3W E10 DIM. 11x23</Descrizione>
+      <Quantita>200.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-28</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-28</DataFinePeriodo>
+      <PrezzoUnitario>0.86000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>111.80000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>950.670</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Magazzino Novara</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/244/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>17</NumeroLinea>
+      <Descrizione>LAMPADA 12V 3W E10 (dim. 9x23)</Descrizione>
+      <Quantita>200.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-28</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-28</DataFinePeriodo>
+      <PrezzoUnitario>0.53000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>68.90000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>950.714</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Magazzino Novara</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/244/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>18</NumeroLinea>
+      <Descrizione>LAMPADA 6,3V 2W E10 DIM.11x23</Descrizione>
+      <Quantita>200.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-28</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-28</DataFinePeriodo>
+      <PrezzoUnitario>0.53000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>68.90000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>950.669</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Magazzino Novara</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/244/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>19</NumeroLinea>
+      <Descrizione>LAMPADA FILAMENTO WEDGE 12V 1,2W D.5x20</Descrizione>
+      <Quantita>100.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-28</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-28</DataFinePeriodo>
+      <PrezzoUnitario>0.57000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>37.05000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>951.264</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Magazzino Novara</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/244/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>20</NumeroLinea>
+      <Descrizione>LAMPADA FILAMENTO WEDGE 24V 1,2W D.5x20</Descrizione>
+      <Quantita>100.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-28</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-28</DataFinePeriodo>
+      <PrezzoUnitario>0.53000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>34.45000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>951.265</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Magazzino Novara</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/244/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>21</NumeroLinea>
+      <Descrizione>ROTELLA 50x17 IN PLASTICA CON BUSSOLA M8</Descrizione>
+      <Quantita>4.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-28</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-28</DataFinePeriodo>
+      <PrezzoUnitario>8.63000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>22.44000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>865.002</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>Magazzino Novara</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/244/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DatiRiepilogo>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <ImponibileImporto>675.34</ImponibileImporto>
+      <Imposta>148.57</Imposta>
+      <EsigibilitaIVA>I</EsigibilitaIVA>
+      <RiferimentoNormativo>IVA 22%</RiferimentoNormativo>
+    </DatiRiepilogo>
+  </DatiBeniServizi>
+  <DatiPagamento>
+    <CondizioniPagamento>TP02</CondizioniPagamento>
+    <DettaglioPagamento>
+      <ModalitaPagamento>MP12</ModalitaPagamento>
+      <DataRiferimentoTerminiPagamento>2026-01-31</DataRiferimentoTerminiPagamento>
+      <DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+      <ImportoPagamento>823.91</ImportoPagamento>
+      <IstitutoFinanziario>BANCO POPOLARE SOC. COOP. LEGNANO</IstitutoFinanziario>
+      <ABI>05034</ABI>
+      <CAB>20211</CAB>
+    </DettaglioPagamento>
+  </DatiPagamento>
+</FatturaElettronicaBody>
+</FatturaElettronica>†Ç	â0Ç	Ö0Çm†l›0	*ÜHÜ˜ 0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 20241001093353Z271001000000Z0Å 10	UIT10UaVATIT-05006900962110/U
+(ZUCCHETTI SPA SOCIETA AD AZIONISTA UNICO10UTINIT-CMAPLA64H04B910C10U.20245029242810UPAOLO CAMIA10UCAMIA10U*PAOLO0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç „â‘¿ïÇÛ1ÿ&´oÅ.·>ä®éπ^œDc2H…dˆ&ëô5û.ÎÓΩÚ∫•Ü\,ûèVﬂ~6à?ì‚-˘f‰ËqO;^Öy∑j≈Á≠pjÏπÏÕı$Ö£¡íﬂX2c‡è+È7@9OIHcE˝’¯`æ≤G¡ ¡µ˙Dv’˚nÉ
+_1 R4¢JCí‘Ügß‡∂P∆1*®≈XÃéô:Äu6∫µÏ:£ÏÚXã√_æ¶¬z‡1™ó´8&Ìle”Ö¥»A˚«(Ou‘íæ∂wNTåøSh|K•N∏PÈèÀÒ%@åRä‹ÃçÏ§í"5YµœÆCmá £Çî0Çê0	U0 0ÅÄ+t0r04+0Ü(http://ocsp.qc.ca2.zucchetticertifica.it0:+0Ü.http://crl.ca2.zucchetticertifica.it/qc/CA.crt0ÇáU Ç~0Çz0ÇÙ+L-0ÇË04+(https://ca.zucchetticertifica.it/doc/mo/0Åÿ+0ÅÀÅ»Il certificato √® valido solo per la firma automatica di: LUL, fatture, atti per previdenza, assistenza e tributi, privacy, sicurezza lavoro, ricorsi, documenti informatici, deleghe per atti predetti.0Å‘+0Å«ÅƒThis certificate is valid only for signatures on documents of kind single work ledger, bills, acts related to tributes and social security, for creation of e-documents and copies in the mentioned.0	 ãÏ@0u+L0m0k+0_]Questo certificato rispetta le raccomandazioni previste dalla Determinazione Agid N. 121/20190BU;0907†5†3Ü1http://crl.ca2.zucchetticertifica.it/qc/CRL01.crl0Å∂+Å©0Å¶0 éF0 éF0 éF0n éF0d0b\https://wwww.zucchetticertifica.it/gestionefirme/dms/doc/PKIDisclosureStatementZucchetti.pdfen0 éF0	 éF0Uˇ@0(U	!00+	119640604000000Z0U#0Ä7ÔQ+æƒ∆ ÕlDGÒ&
+Ã5íà0U b-4Í’`p:7Ÿ1kÛó˛0	*ÜHÜ˜ Ç Ä¥Ü¥oYHIobÜÅÑ∏÷Çq©üƒx·L3◊‘ÜFnÃeFπ–J º
+è“øUv~üBi¨®`KfDµ±Zøê-EÎ†À†Ú?hX⁄hØŸóUá«åÕÆˆ◊icF-zäLHÑÎ®™‚∂?ÙÙVX€;™Ò›ìHq¿”ïlT˝w3ıæú„ø√,ÒÀ—∆Ÿj∞2ô }8±òyû«ÁÃJ^ÊE¶écÀS"`SD•∆£ÎøË	O‘—Œ/òKúw?ÑáX'çnµR≤n™}¿,pÑö‚[g¥›AD9
+‰Ó›¨â^àÓë»¢BxÕD˝∆(˚ÖçÜ`’w˘°Ë“]p˘€!kâh¬∆npZÓk8◊Ç(íY∆ÏÊ≤	>£≠¡ù⁄ï•]7§UÀ˘â¶º®¿¬™ú4ıRBèÈ[ùΩ|®£òS÷Ï)_!‰Ÿ,æk=.-î°gpán'äjÒôU÷¸	‰eßÓ<Œ_¯mÊ(¡∫còQ»76Ω¶—Ÿ-%3Ä¬€&uË†ËL?≈iE8!‡è&-e“ÚÿªÉ&F™‚
+-.èà%ÒQä·:û2û=Pµ)Ó4v“æ$äÏáê8p˜î°f~^öe€∏z¢(†
+∏`’π¶Gê¨˚¬èóÑ£,à,g$à9UGû∆XÇ˝ßzÛÃF÷1Çç0Çâ0ÅÆ0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 2l›0	`ÜHe†Ç±0	*ÜHÜ˜	1	*ÜHÜ˜0	*ÜHÜ˜	1260203103416Z0$ çE1application/octet-stream0+	*ÜHÜ˜	4100	`ÜHe°	*ÜHÜ˜ 0/	*ÜHÜ˜	1" M"ñ•È°@nõÒÂ›ªÎË◊t	ù≠ˆ}≤Ó¯móÄÅ#0ÅÚ*ÜHÜ˜	/1Å‚0Åﬂ0Å‹0ÅŸ ˜§˚ÙÚÃÅ¶ﬁåùîpäÏXπ‰Ω{}D’Ì˛•0Å¥0Å≠§Å™0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 2l›0	*ÜHÜ˜ Ç ©—¯≈[ÊﬁÊf¶ôÓ±E'ˇ˛Óºä€äwÆ∏ù-Ã˝Œä)Ív◊¢ÏB•]ã_…5ZTZ%øŸ[´fŒæÂ›|aiÅËÚm
+ôﬁ∆7¨ÉE∆‚0¯(˚4-î£≤Ã≈yË˘˛|N<òí√ò—ﬂ¥æ¯>7Ìô§!»_™/É‹⁄ïsës•Á{πrvØˆ^ymB{˛kH—˘¶π¨é‚Oe£ËûÌQek,~ÏCh∑ÁZ˚ª@ õÂC«2q˛i|[W…‡…Ó‡øR›á¶õv¥‚Ä`¯rÍ£µügàèŒ+m=∂∫s:õ+“vXwªuW¬€ù[+ÿ

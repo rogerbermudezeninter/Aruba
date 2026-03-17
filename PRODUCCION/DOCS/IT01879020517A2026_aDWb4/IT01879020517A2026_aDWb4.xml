@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>01879020517</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>240</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>03488740139</IdCodice>
+				</IdFiscaleIVA>
+				<Anagrafica>
+					<Denominazione>TECNODAL SRL</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA SEGANTINI 35B</Indirizzo>
+				<CAP>22046</CAP>
+				<Comune>MERONE</Comune>
+				<Provincia>CO</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>CO</Ufficio>
+				<NumeroREA>317631</NumeroREA>
+				<CapitaleSociale>20000.00</CapitaleSociale>
+				<SocioUnico>SM</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA  SRL</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE CARLO FORLANINI NR. 71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-01-14</Data>
+				<Numero>W202600122</Numero>
+				<ImportoTotaleDocumento>3766.14</ImportoTotaleDocumento>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CodFor</CodiceTipo>
+					<CodiceValore>XCONTRATTO</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>KM0+ 1K ST5 6.5E/mese per 35 contratti</Descrizione>
+				<Quantita>210.00000</Quantita>
+				<UnitaMisura>mesi</UnitaMisura>
+				<PrezzoUnitario>6.500000</PrezzoUnitario>
+				<PrezzoTotale>1365.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CodFor</CodiceTipo>
+					<CodiceValore>XCONTRATTO</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>KM0+ 1K STD 7.0E/mese per 41 contratti</Descrizione>
+				<Quantita>246.00000</Quantita>
+				<UnitaMisura>mesi</UnitaMisura>
+				<PrezzoUnitario>7.000000</PrezzoUnitario>
+				<PrezzoTotale>1722.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>3087.00</ImponibileImporto>
+				<Imposta>679.14</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+				<ImportoPagamento>3766.14</ImportoPagamento>
+				<IstitutoFinanziario>BANCO BPM SPA LEGNANO-</IstitutoFinanziario>
+				<IBAN>IT88A0503420211000000097092</IBAN>
+				<ABI>05034</ABI>
+				<CAB>20211</CAB>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

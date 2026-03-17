@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type='text/xsl' href='fatturapa_v1.2.xsl'?><p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+			<ProgressivoInvio>lwjnsmckdq</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>02392670341</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>02392670341</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>LINDBERGH SPA</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA GUARNIERI ZANETTI 22</Indirizzo>
+				<CAP>26033</CAP>
+				<Comune>PESCAROLO ED UNITI</Comune>
+				<Provincia>CR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<Contatti>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Viale Carlo Forlanini,  71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD24</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2025-12-31</Data>
+				<Numero>5934</Numero>
+				<ImportoTotaleDocumento>377.66</ImportoTotaleDocumento>
+				<Causale>Fattura differita</Causale>
+			</DatiGeneraliDocumento>
+			<DatiOrdineAcquisto>
+				<IdDocumento>0</IdDocumento>
+				<Data>2025-12-23</Data>
+			</DatiOrdineAcquisto>
+			<DatiTrasporto>
+				<CausaleTrasporto>Nessun Movimento</CausaleTrasporto>
+				<DataInizioTrasporto>2026-01-08</DataInizioTrasporto>
+			</DatiTrasporto>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>40</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S160601</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Batterie al piombo PDXWJ005905LF - 0</Descrizione>
+				<Quantita>380.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>50</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S160215</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Neon TDTCP001853TM - 0</Descrizione>
+				<Quantita>68.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>1.05000000</PrezzoUnitario>
+				<PrezzoTotale>71.40000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>60</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S160504</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Contentitori a pressione vuoti TDTCP0018 - 50LZ</Descrizione>
+				<Quantita>2.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>6.00000000</PrezzoUnitario>
+				<PrezzoTotale>12.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>70</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S130110</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Olio idraulico PDXWJ005906KN - 0</Descrizione>
+				<Quantita>60.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>80</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S130205</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Scarti di olio minerale per motori PDXWJ - 005907CP</Descrizione>
+				<Quantita>60.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>90</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>Sextra</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Costo smaltimento extra kg - 0</Descrizione>
+				<Quantita>481.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>0.40000000</PrezzoUnitario>
+				<PrezzoTotale>192.40000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>100</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S200121</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Neon TDTCP001852HD - 0</Descrizione>
+				<Quantita>8.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>2.72000000</PrezzoUnitario>
+				<PrezzoTotale>21.76000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>110</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>traldb</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Trasporto rifiuti - 0</Descrizione>
+				<Quantita>1.00000000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>120</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S080318</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Toner per stampa esauriti TDTCP001851GV - 0</Descrizione>
+				<Quantita>3.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>4.00000000</PrezzoUnitario>
+				<PrezzoTotale>12.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>130</NumeroLinea>
+				<Descrizione>Riga ausiliaria contenente informazioni tecniche e aggiuntive del documento</Descrizione>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Informazioni documento #ID#</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>309.56</ImponibileImporto>
+				<Imposta>68.10</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+				<RiferimentoNormativo>Iva al 22%</RiferimentoNormativo>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP01</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataScadenzaPagamento>2026-02-28</DataScadenzaPagamento>
+				<ImportoPagamento>377.66</ImportoPagamento>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

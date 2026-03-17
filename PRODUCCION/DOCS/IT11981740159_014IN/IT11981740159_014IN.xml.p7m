@@ -1,0 +1,411 @@
+0ÇL:	*ÜHÜ˜†ÇL+0ÇL'10	`ÜHe0Ç>Û	*ÜHÜ˜†Ç>‰Ç>‡<?xml version="1.0" encoding="UTF-8" standalone="no"?><FatturaElettronica xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+<FatturaElettronicaHeader xmlns="">
+  <DatiTrasmissione>
+    <IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+    <ProgressivoInvio>0404E</ProgressivoInvio>
+    <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+    <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+  </DatiTrasmissione>
+  <CedentePrestatore>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>11981740159</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>08347260153</CodiceFiscale>
+      <Anagrafica>
+      <Denominazione>TELCAL SRL</Denominazione>
+        <CodEORI>IT11981740159</CodEORI>
+      </Anagrafica>
+      <RegimeFiscale>RF01</RegimeFiscale>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA STEFANO DELLA BELLA 5/7</Indirizzo>
+      <CAP>00133</CAP>
+      <Comune>ROMA</Comune>
+      <Provincia>RM</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+    <IscrizioneREA>
+      <Ufficio>RM</Ufficio>
+      <NumeroREA>1123736</NumeroREA>
+      <CapitaleSociale>100000.00</CapitaleSociale>
+      <SocioUnico>SM</SocioUnico>
+      <StatoLiquidazione>LN</StatoLiquidazione>
+    </IscrizioneREA>
+  </CedentePrestatore>
+  <CessionarioCommittente>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01880020126</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>01880020126</CodiceFiscale>
+      <Anagrafica>
+        <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        <CodEORI>IT01880020126</CodEORI>
+      </Anagrafica>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA CARLO FORLANINI 71</Indirizzo>
+      <CAP>20024</CAP>
+      <Comune>GARBAGNATE MILANESE</Comune>
+      <Provincia>MI</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+  </CessionarioCommittente>
+<TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdFiscaleIVA><CodiceFiscale>05006900962</CodiceFiscale><Anagrafica><Denominazione>Zucchetti S.p.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+<FatturaElettronicaBody xmlns="">
+  <DatiGenerali>
+    <DatiGeneraliDocumento>
+      <TipoDocumento>TD24</TipoDocumento>
+      <Divisa>EUR</Divisa>
+      <Data>2026-01-31</Data>
+      <Numero>1091</Numero>
+      <ImportoTotaleDocumento>1092.16</ImportoTotaleDocumento>
+      <Causale>VENDITA</Causale>
+    </DatiGeneraliDocumento>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+      <IdDocumento>0</IdDocumento>
+      <NumItem>1</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+      <IdDocumento>2026/SL-5</IdDocumento>
+      <NumItem>10</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+      <IdDocumento>2026/SL-8</IdDocumento>
+      <NumItem>10</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+      <IdDocumento>2026/SL-8</IdDocumento>
+      <NumItem>20</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      <IdDocumento>montacarichi grosso </IdDocumento>
+      <NumItem>1</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+      <IdDocumento>montacarichi grosso </IdDocumento>
+      <NumItem>2</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+      <IdDocumento>montacarichi grosso </IdDocumento>
+      <NumItem>3</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+      <IdDocumento>montacarichi grosso </IdDocumento>
+      <NumItem>4</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+      <IdDocumento>montacarichi grosso </IdDocumento>
+      <NumItem>5</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiDDT>
+      <NumeroDDT>1148</NumeroDDT>
+      <DataDDT>2026-01-16</DataDDT>
+      <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+    </DatiDDT>
+    <DatiDDT>
+      <NumeroDDT>1493</NumeroDDT>
+      <DataDDT>2026-01-20</DataDDT>
+      <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+    </DatiDDT>
+    <DatiDDT>
+      <NumeroDDT>1724</NumeroDDT>
+      <DataDDT>2026-01-22</DataDDT>
+      <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+      <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+    </DatiDDT>
+  </DatiGenerali>
+  <DatiBeniServizi>
+    <DettaglioLinee>
+      <NumeroLinea>1</NumeroLinea>
+      <Descrizione>IMPULSORE-SENSORE MAGNETICO 150V 0,5A 20W COMPATIBILE IGV</Descrizione>
+      <Quantita>10.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-16</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-16</DataFinePeriodo>
+      <PrezzoUnitario>23.52000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>152.88000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>860.820</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>2026/SL-5</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/412/6</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>2</NumeroLinea>
+      <Descrizione>Achille IP 1sw cor. rossa mors 6p p5.08 12/24V piano 0 - AZ-IP#1R3 _____PCB0</Descrizione>
+      <Quantita>3.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-20</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-20</DataFinePeriodo>
+      <PrezzoUnitario>15.32000000</PrezzoUnitario>
+      <PrezzoTotale>45.96000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>COMM-BOTT</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>COMM_BUS</TipoDato>
+        <RiferimentoTesto>112108976 - Ordine n¬∞ 8849/D del 20/12/2025 Achille</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>montacarichi grosso reparto 13</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2025/8849/D</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>3</NumeroLinea>
+      <Descrizione>Achille IP 1sw cor. rossa mors 6p p5.08 12/24V piano 1 - AZ-IP#1R3 _____PCB1</Descrizione>
+      <Quantita>3.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-20</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-20</DataFinePeriodo>
+      <PrezzoUnitario>15.32000000</PrezzoUnitario>
+      <PrezzoTotale>45.96000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>COMM-BOTT</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>COMM_BUS</TipoDato>
+        <RiferimentoTesto>112108977 - Ordine n¬∞ 8849/D del 20/12/2025 Achille</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>montacarichi grosso reparto 13</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2025/8849/D</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>4</NumeroLinea>
+      <Descrizione>Achille IP 1sw cor. rossa mors 6p p5.08 12/24V piano 2 - AZ-IP#1R3 _____PCB2</Descrizione>
+      <Quantita>3.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-20</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-20</DataFinePeriodo>
+      <PrezzoUnitario>15.32000000</PrezzoUnitario>
+      <PrezzoTotale>45.96000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>COMM-BOTT</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>COMM_BUS</TipoDato>
+        <RiferimentoTesto>112108978 - Ordine n¬∞ 8849/D del 20/12/2025 Achille</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>montacarichi grosso reparto 13</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2025/8849/D</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>5</NumeroLinea>
+      <Descrizione>Luminosa Achille IP cor. rossa 12/24V - NEUTRA</Descrizione>
+      <Quantita>3.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-20</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-20</DataFinePeriodo>
+      <PrezzoUnitario>15.32000000</PrezzoUnitario>
+      <PrezzoTotale>45.96000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>COMM-BOTT</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>COMM_BUS</TipoDato>
+        <RiferimentoTesto>112108979 - Ordine n¬∞ 8849/D del 20/12/2025 Achille</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>montacarichi grosso reparto 13</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2025/8849/D</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>6</NumeroLinea>
+      <Descrizione>Luminosa Achille IP cor. verde 12/24V - NEUTRA</Descrizione>
+      <Quantita>3.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-20</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-20</DataFinePeriodo>
+      <PrezzoUnitario>15.32000000</PrezzoUnitario>
+      <PrezzoTotale>45.96000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>COMM-BOTT</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>COMM_BUS</TipoDato>
+        <RiferimentoTesto>112108980 - Ordine n¬∞ 8849/D del 20/12/2025 Luminosa</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>montacarichi grosso reparto 13</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2025/8849/D</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>7</NumeroLinea>
+      <Descrizione>ADEGUAMENTO FRENO ARGANO 27 - 3N - 26 COMPLETO DI CONTATTI</Descrizione>
+      <Quantita>1.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-20</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-20</DataFinePeriodo>
+      <PrezzoUnitario>589.83000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>383.39000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>952.994</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>montacarichi grosso reparto 13</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/204/M</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>8</NumeroLinea>
+      <Descrizione>OLIATORE PER GUIDE A T</Descrizione>
+      <Quantita>8.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-22</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-22</DataFinePeriodo>
+      <PrezzoUnitario>8.66000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>45.03000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>860.001</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>2026/SL-8</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/629/6</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>9</NumeroLinea>
+      <Descrizione>CASSETTA PORTACHIAVI LOCALE MACCHINA Dimensioni 151x86mm</Descrizione>
+      <Quantita>10.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-01-22</DataInizioPeriodo>
+      <DataFinePeriodo>2026-01-22</DataFinePeriodo>
+      <PrezzoUnitario>12.94000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>84.11000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>860.194</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>RIF_ORD</TipoDato>
+        <RiferimentoTesto>2026/SL-8</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/629/6</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DatiRiepilogo>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <ImponibileImporto>895.21</ImponibileImporto>
+      <Imposta>196.95</Imposta>
+      <EsigibilitaIVA>I</EsigibilitaIVA>
+      <RiferimentoNormativo>IVA 22%</RiferimentoNormativo>
+    </DatiRiepilogo>
+  </DatiBeniServizi>
+  <DatiPagamento>
+    <CondizioniPagamento>TP02</CondizioniPagamento>
+    <DettaglioPagamento>
+      <ModalitaPagamento>MP12</ModalitaPagamento>
+      <DataRiferimentoTerminiPagamento>2026-01-31</DataRiferimentoTerminiPagamento>
+      <DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+      <ImportoPagamento>1092.16</ImportoPagamento>
+      <IstitutoFinanziario>BANCO POPOLARE SOC. COOP. LEGNANO</IstitutoFinanziario>
+      <ABI>05034</ABI>
+      <CAB>20211</CAB>
+    </DettaglioPagamento>
+  </DatiPagamento>
+</FatturaElettronicaBody>
+</FatturaElettronica>†Ç	â0Ç	Ö0Çm†l›0	*ÜHÜ˜ 0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 20241001093353Z271001000000Z0Å 10	UIT10UaVATIT-05006900962110/U
+(ZUCCHETTI SPA SOCIETA AD AZIONISTA UNICO10UTINIT-CMAPLA64H04B910C10U.20245029242810UPAOLO CAMIA10UCAMIA10U*PAOLO0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç „â‘¿ïÇÛ1ÿ&´oÅ.·>ä®éπ^œDc2H…dˆ&ëô5û.ÎÓΩÚ∫•Ü\,ûèVﬂ~6à?ì‚-˘f‰ËqO;^Öy∑j≈Á≠pjÏπÏÕı$Ö£¡íﬂX2c‡è+È7@9OIHcE˝’¯`æ≤G¡ ¡µ˙Dv’˚nÉ
+_1 R4¢JCí‘Ügß‡∂P∆1*®≈XÃéô:Äu6∫µÏ:£ÏÚXã√_æ¶¬z‡1™ó´8&Ìle”Ö¥»A˚«(Ou‘íæ∂wNTåøSh|K•N∏PÈèÀÒ%@åRä‹ÃçÏ§í"5YµœÆCmá £Çî0Çê0	U0 0ÅÄ+t0r04+0Ü(http://ocsp.qc.ca2.zucchetticertifica.it0:+0Ü.http://crl.ca2.zucchetticertifica.it/qc/CA.crt0ÇáU Ç~0Çz0ÇÙ+L-0ÇË04+(https://ca.zucchetticertifica.it/doc/mo/0Åÿ+0ÅÀÅ»Il certificato √® valido solo per la firma automatica di: LUL, fatture, atti per previdenza, assistenza e tributi, privacy, sicurezza lavoro, ricorsi, documenti informatici, deleghe per atti predetti.0Å‘+0Å«ÅƒThis certificate is valid only for signatures on documents of kind single work ledger, bills, acts related to tributes and social security, for creation of e-documents and copies in the mentioned.0	 ãÏ@0u+L0m0k+0_]Questo certificato rispetta le raccomandazioni previste dalla Determinazione Agid N. 121/20190BU;0907†5†3Ü1http://crl.ca2.zucchetticertifica.it/qc/CRL01.crl0Å∂+Å©0Å¶0 éF0 éF0 éF0n éF0d0b\https://wwww.zucchetticertifica.it/gestionefirme/dms/doc/PKIDisclosureStatementZucchetti.pdfen0 éF0	 éF0Uˇ@0(U	!00+	119640604000000Z0U#0Ä7ÔQ+æƒ∆ ÕlDGÒ&
+Ã5íà0U b-4Í’`p:7Ÿ1kÛó˛0	*ÜHÜ˜ Ç Ä¥Ü¥oYHIobÜÅÑ∏÷Çq©üƒx·L3◊‘ÜFnÃeFπ–J º
+è“øUv~üBi¨®`KfDµ±Zøê-EÎ†À†Ú?hX⁄hØŸóUá«åÕÆˆ◊icF-zäLHÑÎ®™‚∂?ÙÙVX€;™Ò›ìHq¿”ïlT˝w3ıæú„ø√,ÒÀ—∆Ÿj∞2ô }8±òyû«ÁÃJ^ÊE¶écÀS"`SD•∆£ÎøË	O‘—Œ/òKúw?ÑáX'çnµR≤n™}¿,pÑö‚[g¥›AD9
+‰Ó›¨â^àÓë»¢BxÕD˝∆(˚ÖçÜ`’w˘°Ë“]p˘€!kâh¬∆npZÓk8◊Ç(íY∆ÏÊ≤	>£≠¡ù⁄ï•]7§UÀ˘â¶º®¿¬™ú4ıRBèÈ[ùΩ|®£òS÷Ï)_!‰Ÿ,æk=.-î°gpán'äjÒôU÷¸	‰eßÓ<Œ_¯mÊ(¡∫còQ»76Ω¶—Ÿ-%3Ä¬€&uË†ËL?≈iE8!‡è&-e“ÚÿªÉ&F™‚
+-.èà%ÒQä·:û2û=Pµ)Ó4v“æ$äÏáê8p˜î°f~^öe€∏z¢(†
+∏`’π¶Gê¨˚¬èóÑ£,à,g$à9UGû∆XÇ˝ßzÛÃF÷1Çç0Çâ0ÅÆ0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 2l›0	`ÜHe†Ç±0	*ÜHÜ˜	1	*ÜHÜ˜0	*ÜHÜ˜	1260203103436Z0$ çE1application/octet-stream0+	*ÜHÜ˜	4100	`ÜHe°	*ÜHÜ˜ 0/	*ÜHÜ˜	1" ‚a›î¢ã®sºë˜(¡C5`€z™k√Z∏à"t]+¿20ÅÚ*ÜHÜ˜	/1Å‚0Åﬂ0Å‹0ÅŸ ˜§˚ÙÚÃÅ¶ﬁåùîpäÏXπ‰Ω{}D’Ì˛•0Å¥0Å≠§Å™0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 2l›0	*ÜHÜ˜ Ç gòåí6°ôìßm»Ò’»ê˙÷¸ñÂT3ˇNø>â1iñÉˇ–£‹≥ä˚æíi¬∞œcç=D<ººŒèÿ^¸Jsf£bgnïë!-“~Óª‰|È¨7D—Î*Âh©2*hfi|Áñ¥ÈÁ®πÛ…~º†¸ Íb™êèi__Ex÷*{0a÷≈ùÉ}»ﬂª1Y^3yÚ‚ÉØP‰ŸìäÙG#…&ñÃ°∆∫èÁQNqtzU'9ëtø¶»ÈÑßq'yT-◊Q°{q[Ïﬁ9kCêcÁ4X±¯c?¡}§‘É' òì˙Mq nh%K˜¿ª¬ÀmjwZ˝äÎs;#õ,ƒ÷Ø#

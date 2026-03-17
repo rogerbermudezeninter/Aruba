@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+   <FatturaElettronicaHeader>
+      <DatiTrasmissione>
+         <IdTrasmittente>
+            <IdPaese>IT</IdPaese>
+            <IdCodice>08245660017</IdCodice>
+         </IdTrasmittente>
+         <ProgressivoInvio>0000013</ProgressivoInvio>
+         <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+         <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+      </DatiTrasmissione>
+      <CedentePrestatore>
+         <DatiAnagrafici>
+            <IdFiscaleIVA>
+               <IdPaese>IT</IdPaese>
+               <IdCodice>05089931009</IdCodice>
+            </IdFiscaleIVA>
+            <CodiceFiscale>05089931009</CodiceFiscale>
+            <Anagrafica>
+               <Denominazione>ANACAM SERVICE SRL</Denominazione>
+            </Anagrafica>
+            <RegimeFiscale>RF01</RegimeFiscale>
+         </DatiAnagrafici>
+         <Sede>
+            <Indirizzo>VIA EMILIA 47</Indirizzo>
+            <CAP>00187</CAP>
+            <Comune>ROMA</Comune>
+            <Provincia>RM</Provincia>
+            <Nazione>IT</Nazione>
+         </Sede>
+         <IscrizioneREA>
+            <Ufficio>RM</Ufficio>
+            <NumeroREA>0840036</NumeroREA>
+            <CapitaleSociale>10126.00</CapitaleSociale>
+            <SocioUnico>SU</SocioUnico>
+            <StatoLiquidazione>LN</StatoLiquidazione>
+         </IscrizioneREA>
+         <Contatti>
+            <Telefono>0642013829</Telefono>
+            <Email>amministrazione@anacamservice.it</Email>
+         </Contatti>
+      </CedentePrestatore>
+      <CessionarioCommittente>
+         <DatiAnagrafici>
+            <IdFiscaleIVA>
+               <IdPaese>IT</IdPaese>
+               <IdCodice>01880020126</IdCodice>
+            </IdFiscaleIVA>
+            <CodiceFiscale>01880020126</CodiceFiscale>
+            <Anagrafica>
+               <Denominazione>ENINTER ITALIA SRL</Denominazione>
+            </Anagrafica>
+         </DatiAnagrafici>
+         <Sede>
+            <Indirizzo>Viale Carlo Forlanini, 71</Indirizzo>
+            <CAP>20024</CAP>
+            <Comune>Garbagnate Milanese</Comune>
+            <Provincia>MI</Provincia>
+            <Nazione>IT</Nazione>
+         </Sede>
+      </CessionarioCommittente>
+      <TerzoIntermediarioOSoggettoEmittente>
+         <DatiAnagrafici>
+            <IdFiscaleIVA>
+               <IdPaese>IT</IdPaese>
+               <IdCodice>08245660017</IdCodice>
+            </IdFiscaleIVA>
+            <Anagrafica>
+               <Denominazione>Sistemi S.P.A.</Denominazione>
+            </Anagrafica>
+         </DatiAnagrafici>
+      </TerzoIntermediarioOSoggettoEmittente>
+      <SoggettoEmittente>TZ</SoggettoEmittente>
+   </FatturaElettronicaHeader>
+   <FatturaElettronicaBody>
+      <DatiGenerali>
+         <DatiGeneraliDocumento>
+            <TipoDocumento>TD01</TipoDocumento>
+            <Divisa>EUR</Divisa>
+            <Data>2026-02-10</Data>
+            <Numero>82/001</Numero>
+            <ImportoTotaleDocumento>66.49</ImportoTotaleDocumento>
+         </DatiGeneraliDocumento>
+      </DatiGenerali>
+      <DatiBeniServizi>
+         <DettaglioLinee>
+            <NumeroLinea>1</NumeroLinea>
+            <CodiceArticolo>
+               <CodiceTipo>AswArtFor</CodiceTipo>
+               <CodiceValore>01/ASS</CodiceValore>
+            </CodiceArticolo>
+            <Descrizione>LIBRO IL MANUTENTORE 4 EDIZIONE</Descrizione>
+            <Quantita>3.00000000</Quantita>
+            <PrezzoUnitario>15.00000000</PrezzoUnitario>
+            <PrezzoTotale>45.00000000</PrezzoTotale>
+            <AliquotaIVA>22.00</AliquotaIVA>
+         </DettaglioLinee>
+         <DettaglioLinee>
+            <NumeroLinea>2</NumeroLinea>
+            <CodiceArticolo>
+               <CodiceTipo>AswArtFor</CodiceTipo>
+               <CodiceValore>03/SPED</CodiceValore>
+            </CodiceArticolo>
+            <Descrizione>SPESE DI SPEDIZIONE</Descrizione>
+            <Quantita>1.00000000</Quantita>
+            <PrezzoUnitario>9.50000000</PrezzoUnitario>
+            <PrezzoTotale>9.50000000</PrezzoTotale>
+            <AliquotaIVA>22.00</AliquotaIVA>
+         </DettaglioLinee>
+         <DatiRiepilogo>
+            <AliquotaIVA>22.00</AliquotaIVA>
+            <ImponibileImporto>54.50</ImponibileImporto>
+            <Imposta>11.99</Imposta>
+            <EsigibilitaIVA>I</EsigibilitaIVA>
+            <RiferimentoNormativo>22 - 22% - GENERICO</RiferimentoNormativo>
+         </DatiRiepilogo>
+      </DatiBeniServizi>
+      <DatiPagamento>
+         <CondizioniPagamento>TP02</CondizioniPagamento>
+         <DettaglioPagamento>
+            <ModalitaPagamento>MP05</ModalitaPagamento>
+            <DataScadenzaPagamento>2026-02-10</DataScadenzaPagamento>
+            <ImportoPagamento>66.49</ImportoPagamento>
+            <IBAN>IT13C0103003233000000905832</IBAN>
+         </DettaglioPagamento>
+      </DatiPagamento>
+   </FatturaElettronicaBody>
+</p:FatturaElettronica>

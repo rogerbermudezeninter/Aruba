@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#"  xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<FatturaElettronicaHeader>
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>03190050371</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>00CDQ</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>00601981202</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>03190050371</CodiceFiscale>
+<Anagrafica>
+<Denominazione>SMS s.r.l.</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>VIA G. ROSSA 46/48/50</Indirizzo>
+<CAP>40053</CAP>
+<Comune>CRESPELLANO - VALSAMOGGIA</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+<IscrizioneREA>
+<Ufficio>BO</Ufficio>
+<NumeroREA>272354</NumeroREA>
+<CapitaleSociale>2600000.00</CapitaleSociale>
+<SocioUnico>SM</SocioUnico>
+<StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>01880020126</CodiceFiscale>
+<Anagrafica>
+<Denominazione>ENINTER ITALIA SRL </Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>VIALE CARLO FORLANINI N. 71 </Indirizzo>
+<CAP>20024</CAP>
+<Comune>GARBAGNATE MILANESE</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento>
+<TipoDocumento>TD01</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2026-01-22</Data>
+<Numero>SMS26VE-000120</Numero>
+<ImportoTotaleDocumento>649.96</ImportoTotaleDocumento>
+</DatiGeneraliDocumento>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+<IdDocumento>E-MAIL DD 20/01/26</IdDocumento>
+</DatiOrdineAcquisto>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+<IdDocumento>E-MAIL DD 20/01/26</IdDocumento>
+</DatiOrdineAcquisto>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+<IdDocumento>E-MAIL DD 20/01/26</IdDocumento>
+</DatiOrdineAcquisto>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+<IdDocumento>E-MAIL DD 20/01/26</IdDocumento>
+</DatiOrdineAcquisto>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+<IdDocumento>E-MAIL DD 20/01/26</IdDocumento>
+</DatiOrdineAcquisto>
+<DatiOrdineAcquisto>
+<RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+<IdDocumento>E-MAIL DD 20/01/26</IdDocumento>
+<CodiceCommessaConvenzione> LEGNANO CORSO ITALIA 52 SC. A</CodiceCommessaConvenzione> 
+</DatiOrdineAcquisto>
+<DatiDDT>
+<NumeroDDT>BOS2026000118</NumeroDDT>
+<DataDDT>2026-01-22</DataDDT>
+<RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+</DatiDDT>
+<DatiDDT>
+<NumeroDDT>BOS2026000118</NumeroDDT>
+<DataDDT>2026-01-22</DataDDT>
+<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+</DatiDDT>
+<DatiDDT>
+<NumeroDDT>BOS2026000118</NumeroDDT>
+<DataDDT>2026-01-22</DataDDT>
+<RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+</DatiDDT>
+<DatiDDT>
+<NumeroDDT>BOS2026000118</NumeroDDT>
+<DataDDT>2026-01-22</DataDDT>
+<RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+</DatiDDT>
+<DatiDDT>
+<NumeroDDT>BOS2026000118</NumeroDDT>
+<DataDDT>2026-01-22</DataDDT>
+<RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+</DatiDDT>
+<DatiDDT>
+<NumeroDDT>BOS2026000118</NumeroDDT>
+<DataDDT>2026-01-22</DataDDT>
+<RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+</DatiDDT>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<Descrizione>Takedo TKN 480V 13A </Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>465.00</PrezzoUnitario>
+<PrezzoTotale>465.00</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>2</NumeroLinea>
+<Descrizione>Tastiera LCD per TAKEDO TKN (Ita-Eng) </Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>41.25</PrezzoUnitario>
+<PrezzoTotale>41.25</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>3</NumeroLinea>
+<Descrizione>RESISTENZA  65R 500W Cavo L&#61;50cm COMPRENSIVO DI:</Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>24.00</PrezzoUnitario>
+<PrezzoTotale>24.00</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>4</NumeroLinea>
+<Descrizione>RELE' Miniature PCB DPDT 8A 250Vac 24Vdc Sensitive Pitch&#61;5mm </Descrizione>
+<Quantita>2.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>0.00</PrezzoUnitario>
+<PrezzoTotale>0.00</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>5</NumeroLinea>
+<Descrizione>ZOCCOLO GZT80 + LM-AB + Estrattore plastico RELPOL </Descrizione>
+<Quantita>2.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>0.00</PrezzoUnitario>
+<PrezzoTotale>0.00</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>6</NumeroLinea>
+<Descrizione>DIODO 1N4007 &#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;</Descrizione>
+<Quantita>2.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>0.00</PrezzoUnitario>
+<PrezzoTotale>0.00</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>7</NumeroLinea>
+<Descrizione>Imballi a Valore </Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>2.50</PrezzoUnitario>
+<PrezzoTotale>2.50</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>22.00</AliquotaIVA>
+<ImponibileImporto>532.75</ImponibileImporto>
+<Imposta>117.21</Imposta>
+<EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+<DatiPagamento>
+<CondizioniPagamento>TP02</CondizioniPagamento>
+<DettaglioPagamento>
+<ModalitaPagamento>MP12</ModalitaPagamento>
+<DataRiferimentoTerminiPagamento>2026-01-22</DataRiferimentoTerminiPagamento>
+<DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+<ImportoPagamento>649.96</ImportoPagamento>
+<IstitutoFinanziario>BANCO BPM S.P.A.</IstitutoFinanziario>
+<IBAN>IT88A0503420211000000097092</IBAN>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

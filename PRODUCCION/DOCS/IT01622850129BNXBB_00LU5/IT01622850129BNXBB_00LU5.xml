@@ -1,0 +1,274 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>04228480408</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>29357</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario><ContattiTrasmittente />
+      
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01622850129</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>06153310153</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>Moris Italia Srl</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA PER CADREZZATE,  21/C</Indirizzo>
+        <CAP>21020</CAP>
+        <Comune>BREBBIA</Comune>
+        <Provincia>VA</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>VA</Ufficio>
+        <NumeroREA>169024</NumeroREA>
+        <SocioUnico>SM</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>0332984211</Telefono>
+        <Fax>0332984280</Fax>
+        <Email>moris@moris.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE CARLO FORLANINI 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente><TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>04228480408</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>BLUENEXT SRL</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente>
+  <SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-23</Data>
+        <Numero>26/0544</Numero>
+        <ImportoTotaleDocumento>2456.76</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <IdDocumento>2026/OM-8</IdDocumento>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>DT26-00847</NumeroDDT>
+        <DataDDT>2026-02-23</DataDDT>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>DDT nr. DT26-00847 del 23/02/26</Descrizione>
+        <PrezzoUnitario>0.00000</PrezzoUnitario>
+        <PrezzoTotale>0.00000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>MRS</CodiceTipo>
+          <CodiceValore>CENTRALINA</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CENTRALINA l/min 75 - CM-320 MARK 2 Hp. 8,00 - kW 6 - Avv. Diretto</Descrizione>
+        <Quantita>1.00000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <PrezzoUnitario>1215.56000</PrezzoUnitario>
+        <PrezzoTotale>1215.56000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>SC RIGA</TipoDato>
+          <RiferimentoTesto>% sconto = 43.75000</RiferimentoTesto>
+          <RiferimentoNumero>945.44000</RiferimentoNumero>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>MRS</CodiceTipo>
+          <CodiceValore>POM.MAN.INT.MK2</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>POMPA MANO INTERNA MK2</Descrizione>
+        <Quantita>1.00000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <PrezzoUnitario>78.19000</PrezzoUnitario>
+        <PrezzoTotale>78.19000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>SC RIGA</TipoDato>
+          <RiferimentoTesto>% sconto = 43.75000</RiferimentoTesto>
+          <RiferimentoNumero>60.81000</RiferimentoNumero>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>MRS</CodiceTipo>
+          <CodiceValore>RIS.CON TER/MF</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>RISCAL. A 230V. CON TERM/MF</Descrizione>
+        <Quantita>1.00000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <PrezzoUnitario>19.12000</PrezzoUnitario>
+        <PrezzoTotale>19.12000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>SC RIGA</TipoDato>
+          <RiferimentoTesto>% sconto = 43.75000</RiferimentoTesto>
+          <RiferimentoNumero>14.88000</RiferimentoNumero>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>MRS</CodiceTipo>
+          <CodiceValore>H000308AA-B0-ASS</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VASCA CONTENIM. CM320-MK2</Descrizione>
+        <Quantita>1.00000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <PrezzoUnitario>149.06000</PrezzoUnitario>
+        <PrezzoTotale>149.06000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>SC RIGA</TipoDato>
+          <RiferimentoTesto>% sconto = 43.75000</RiferimentoTesto>
+          <RiferimentoNumero>115.94000</RiferimentoNumero>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>MRS</CodiceTipo>
+          <CodiceValore>IMB.B.CM320 MK2</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>IMBALLO BANC+SCA CM320 MK2</Descrizione>
+        <Quantita>1.00000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <PrezzoUnitario>31.50000</PrezzoUnitario>
+        <PrezzoTotale>31.50000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>SC RIGA</TipoDato>
+          <RiferimentoTesto>% sconto = 43.75000</RiferimentoTesto>
+          <RiferimentoNumero>24.50000</RiferimentoNumero>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>MRS</CodiceTipo>
+          <CodiceValore>PRS.XM/MAX50C</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PRESS.PR.MAX 20/70C+CAVO</Descrizione>
+        <Quantita>1.00000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <PrezzoUnitario>40.50000</PrezzoUnitario>
+        <PrezzoTotale>40.50000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>SC RIGA</TipoDato>
+          <RiferimentoTesto>% sconto = 43.75000</RiferimentoTesto>
+          <RiferimentoNumero>31.50000</RiferimentoNumero>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>MRS</CodiceTipo>
+          <CodiceValore>5377/1</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>RUBIN. A SPILLO FT290-1/4+1/2F</Descrizione>
+        <Quantita>1.00000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <PrezzoUnitario>14.06000</PrezzoUnitario>
+        <PrezzoTotale>14.06000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>SC RIGA</TipoDato>
+          <RiferimentoTesto>% sconto = 43.75000</RiferimentoTesto>
+          <RiferimentoNumero>10.94000</RiferimentoNumero>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>MRS</CodiceTipo>
+          <CodiceValore>Z000009AA-A0</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>HM-SV 50-150 BISOL 140114</Descrizione>
+        <Quantita>1.00000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <PrezzoUnitario>189.00000</PrezzoUnitario>
+        <PrezzoTotale>189.00000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>10</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>MRS</CodiceTipo>
+          <CodiceValore>TF11/4-M15.0</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Tf R2AT/DIR+90ER24DKL 45X2/15</Descrizione>
+        <Quantita>1.00000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <PrezzoUnitario>276.75000</PrezzoUnitario>
+        <PrezzoTotale>276.75000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>SC RIGA</TipoDato>
+          <RiferimentoTesto>% sconto = 43.75000</RiferimentoTesto>
+          <RiferimentoNumero>215.25000</RiferimentoNumero>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>2013.74</ImponibileImporto>
+        <Imposta>443.02</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>IVA 22% ACQ.-VEND.</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-06-30</DataScadenzaPagamento>
+        <ImportoPagamento>2456.76</ImportoPagamento>
+        <IBAN>IT71T0306950022100000004409</IBAN>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>10209790152</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>43089</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>00781130158</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>00781130158</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>GOLF HOTEL SRL</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA MANZONI</Indirizzo>
+				<NumeroCivico>45</NumeroCivico>
+				<CAP>20020</CAP>
+				<Comune>LAINATE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<StabileOrganizzazione>
+				<Indirizzo>Via Manzoni n. 45</Indirizzo>
+				<CAP>20020</CAP>
+				<Comune>Lainate</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</StabileOrganizzazione>
+			<IscrizioneREA>
+				<Ufficio>MI</Ufficio>
+				<NumeroREA>527954</NumeroREA>
+				<CapitaleSociale>68000.00</CapitaleSociale>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+			<Contatti>
+				<Telefono>029370869</Telefono>
+				<Fax>029374401</Fax>
+				<Email>info@golf-hotel.it</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA SRL</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE CARLO FORLANINI 71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>Garbagnate Milanese</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-01-21</Data>
+				<Numero>28</Numero>
+				<ImportoTotaleDocumento>552.00</ImportoTotaleDocumento>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>01A</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>CORRRISPETTIVO SERVIZI ALBERGHIERI</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>n</UnitaMisura>
+				<PrezzoUnitario>480.00</PrezzoUnitario>
+				<PrezzoTotale>480.00</PrezzoTotale>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+				</AltriDatiGestionali>
+				<AltriDatiGestionali>
+					<TipoDato>AswConCont</TipoDato>
+					<RiferimentoTesto>06010104008</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>TT</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>TASSA DI SOGGIORNO esente art.15</Descrizione>
+				<Quantita>6.00</Quantita>
+				<UnitaMisura>n</UnitaMisura>
+				<PrezzoUnitario>4.00</PrezzoUnitario>
+				<PrezzoTotale>24.00</PrezzoTotale>
+				<AliquotaIVA>0.00</AliquotaIVA>
+				<Natura>N1</Natura>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+				</AltriDatiGestionali>
+				<AltriDatiGestionali>
+					<TipoDato>AswCodIVA</TipoDato>
+					<RiferimentoTesto>Escluso dalla base imponibile art.15 #N010100#</RiferimentoTesto>
+				</AltriDatiGestionali>
+				<AltriDatiGestionali>
+					<TipoDato>AswConCont</TipoDato>
+					<RiferimentoTesto>06010104008</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>3</NumeroLinea>
+				<Descrizione>Riga ausiliaria contenente informazioni tecniche e aggiuntive del documento</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>0.00</AliquotaIVA>
+				<Natura>N1</Natura>
+				<AltriDatiGestionali>
+					<TipoDato>AswRelStd</TipoDato>
+					<RiferimentoTesto>Versione #Asw0105#</RiferimentoTesto>
+				</AltriDatiGestionali>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Informazioni documento #ID#</RiferimentoTesto>
+				</AltriDatiGestionali>
+				<AltriDatiGestionali>
+					<TipoDato>AswDestB2B</TipoDato>
+					<RiferimentoTesto>Recipient #P59RVA0#</RiferimentoTesto>
+				</AltriDatiGestionali>
+				<AltriDatiGestionali>
+					<TipoDato>AswTipoDoc</TipoDato>
+					<RiferimentoTesto>Fattura #TPD01#</RiferimentoTesto>
+				</AltriDatiGestionali>
+				<AltriDatiGestionali>
+					<TipoDato>AswCarDoc</TipoDato>
+					<RiferimentoTesto>Vendita diretta #CD01#</RiferimentoTesto>
+				</AltriDatiGestionali>
+				<AltriDatiGestionali>
+					<TipoDato>AswCarDoc</TipoDato>
+					<RiferimentoTesto>Vendita Merce/Beni #CD07#</RiferimentoTesto>
+				</AltriDatiGestionali>
+				<AltriDatiGestionali>
+					<TipoDato>AswTipoPag</TipoDato>
+					<RiferimentoTesto>#TP06#</RiferimentoTesto>
+					<RiferimentoNumero>1.00</RiferimentoNumero>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>0.00</AliquotaIVA>
+				<Natura>N1</Natura>
+				<ImponibileImporto>24.00</ImponibileImporto>
+				<Imposta>0.00</Imposta>
+				<RiferimentoNormativo>Escluso dalla base imponibile art.15 #N010100#</RiferimentoNormativo>
+			</DatiRiepilogo>
+			<DatiRiepilogo>
+				<AliquotaIVA>10.00</AliquotaIVA>
+				<ImponibileImporto>480.00</ImponibileImporto>
+				<Imposta>48.00</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+				<RiferimentoNormativo>IVA 10%</RiferimentoNormativo>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP05</ModalitaPagamento>
+				<DataScadenzaPagamento>2026-02-20</DataScadenzaPagamento>
+				<ImportoPagamento>552.00</ImportoPagamento>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

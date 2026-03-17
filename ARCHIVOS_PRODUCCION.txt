@@ -1,0 +1,48 @@
+ARCHIVOS NECESARIOS PARA PRODUCCIÓN
+====================================
+
+ARCHIVOS PRINCIPALES:
+---------------------
+1. aruba_produccion.py          - Script principal de producción (SIEMPRE busca últimos 7 días)
+2. aruba_downloader.py          - Módulo para descargar facturas de Aruba
+3. fpa_importer.py              - Módulo para importar XMLs a SQL Server
+4. email_notifier.py            - Módulo para enviar notificaciones por email
+5. config.json                  - Configuración (credenciales, SQL, rutas, email)
+
+ARCHIVOS DE DOCUMENTACIÓN:
+--------------------------
+5. README_PRODUCCION.md         - Documentación completa para sistemas
+
+ARCHIVOS DE PRUEBA:
+-------------------
+6. test_produccion.py           - Script de verificación (ejecutar antes de producción)
+7. test_email.py                - Script de prueba para verificar configuración de email
+8. requirements.txt             - Dependencias Python
+
+ARCHIVOS DE EJEMPLO (referencia):
+----------------------------------
+- config_email_arsys.json       - Ejemplo de configuración para Arsys
+- config_email_office365.json   - Ejemplo de configuración para Office365
+
+ARCHIVOS OPCIONALES (no necesarios en producción):
+--------------------------------------------------
+- descargar_e_importar_enero_2026.py  (solo para pruebas)
+- descargar_e_importar_2025.py        (solo para pruebas)
+- probar_produccion_enero.py           (solo para pruebas)
+- verificar_facturas_2025.py          (solo para pruebas)
+- importar_xml.py                     (utilidad manual)
+- DownloadedInvoices.txt              (NO se usa en producción)
+
+NOTAS IMPORTANTES:
+------------------
+- El script aruba_produccion.py SIEMPRE busca los últimos 7 días
+- NO usa el archivo DownloadedInvoices.txt (no es necesario)
+- El stored procedure sp_FPA_BeginImport maneja las facturas duplicadas
+- Se puede ejecutar diariamente sin problemas (no descarga duplicados)
+- Envía email automático con resumen al finalizar (si está configurado en config.json)
+- Soporta dos proveedores de email: Arsys y Office365 (configuración simple con "provider")
+
+DEPENDENCIAS PYTHON:
+--------------------
+pip install requests pyodbc pymssql
+

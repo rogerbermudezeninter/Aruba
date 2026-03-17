@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><FatturaElettronica xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" versione="FPR12">
+<FatturaElettronicaHeader xmlns="">
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>07945211006</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>15133/26</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>06705490966</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>06705490966</CodiceFiscale>
+<Anagrafica>
+<Denominazione>TRENORD Srl</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<Indirizzo>Piazza Cadorna</Indirizzo>
+<NumeroCivico>14</NumeroCivico>
+<CAP>20123</CAP>
+<Comune>Milano</Comune>
+<Provincia>MI</Provincia>
+<Nazione>IT</Nazione>
+</Sede>
+<IscrizioneREA xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<Ufficio>MI</Ufficio>
+<NumeroREA>1909555</NumeroREA>
+<CapitaleSociale>76120000.00</CapitaleSociale>
+<StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+<Contatti xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<Telefono>0285111</Telefono>
+<Fax>0285114708</Fax>
+<Email>fattureclienti@trenord.it</Email>
+</Contatti>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>ENINTER ITALIA SRL</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<Indirizzo>VIALE CARLO FORLANINI, 71</Indirizzo>
+<CAP>20024</CAP>
+<Comune>GARBAGNATE MILANESE</Comune>
+<Provincia>MI</Provincia>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente>
+<TerzoIntermediarioOSoggettoEmittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>07945211006</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>InfoCert S.p.A.</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+</TerzoIntermediarioOSoggettoEmittente>
+<SoggettoEmittente>TZ</SoggettoEmittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody xmlns="">
+<DatiGenerali xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<DatiGeneraliDocumento>
+<TipoDocumento>TD01</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2026-01-15</Data>
+<Numero>ONLINE 15133/26</Numero>
+<ImportoTotaleDocumento>2.60</ImportoTotaleDocumento>
+<Causale>OrderId: tn-260115-tw-6384a3b75</Causale>
+</DatiGeneraliDocumento>
+</DatiGenerali>
+<DatiBeniServizi xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<Descrizione>BIGLIETTO ORDINARIO</Descrizione>
+<Quantita>1.00</Quantita>
+<PrezzoUnitario>2.36000000</PrezzoUnitario>
+<PrezzoTotale>2.36000000</PrezzoTotale>
+<AliquotaIVA>10.00</AliquotaIVA>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>10.00</AliquotaIVA>
+<ImponibileImporto>2.36</ImponibileImporto>
+<Imposta>0.24</Imposta>
+<EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+<DatiPagamento xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<CondizioniPagamento>TP02</CondizioniPagamento>
+<DettaglioPagamento>
+<Beneficiario>Trenord Srl</Beneficiario>
+<ModalitaPagamento>MP08</ModalitaPagamento>
+<ImportoPagamento>2.60</ImportoPagamento>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+<ds:Signature Id="id-d88399ee79c2f687d940c2cb0740b8ee"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="r-id-d88399ee79c2f687d940c2cb0740b8ee-1" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><dsig-filter2:XPath xmlns:dsig-filter2="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</dsig-filter2:XPath></ds:Transform><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>3Iuwh1RIdOgc37TP814uPjUoFCBxQj6eYTTXtsXIMBk=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xades-id-d88399ee79c2f687d940c2cb0740b8ee"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>RvU829e9fu351ArKYcwEhAg7JrYXpUtaZggORbhdaIE=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="value-id-d88399ee79c2f687d940c2cb0740b8ee">SVdkFkaumgUKFUsAVqfTiAThhSwcHi3DuuHUkHPgBz2yzrV07MOzFXDBdivV6KmvdsTslPmi54Y5EioPMZxw0CZJZ6RJ/cCidJKLeSjQ16KnKuck+ZE/zfGMTysZ6mGZ8zGvIhukLVNzCdZdaQwnW5C87OejDfN3emoW2kMJ4k2Kab2a0m3eMIR45gF+MRjt67t0zlqplTyt53kjG2xwWnFqEATL66udhuJwJ9kFMhlJvkpb2MrEJoPmLa/6bCu3IJyz7zZ/oFa+anoIkxYntZLwG0Yef5Cw1ahul5ai7ZpS/sOqr+k1cvo/QZsvfOnF5pWPr1oemgU623p5GLWNVg==</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#id-d88399ee79c2f687d940c2cb0740b8ee"><xades:SignedProperties Id="xades-id-d88399ee79c2f687d940c2cb0740b8ee"><xades:SignedSignatureProperties><xades:SigningTime>2026-01-16T05:16:23Z</xades:SigningTime><xades:SigningCertificateV2><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><ds:DigestValue>lcwbhQK/sYQFvu5THQ+jHl3zTuEVQAgQuWnCwl73Tl5anDh/Ocz/NnKiEUSHbTAUdZaZbLm1vgL/p9qGZ+wsvQ==</ds:DigestValue></xades:CertDigest><xades:IssuerSerialV2>MIG0MIGrpIGoMIGlMQswCQYDVQQGEwJJVDEYMBYGA1UECgwPSW5mb0NlcnQgUy5wLkEuMSkwJwYDVQQLDCBRdWFsaWZpZWQgVHJ1c3QgU2VydmljZSBQcm92aWRlcjEaMBgGA1UEYQwRVkFUSVQtMDc5NDUyMTEwMDYxNTAzBgNVBAMMLEluZm9DZXJ0IFF1YWxpZmllZCBFbGVjdHJvbmljIFNpZ25hdHVyZSBDQSA0AgQBPd20</xades:IssuerSerialV2></xades:Cert></xades:SigningCertificateV2></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#r-id-d88399ee79c2f687d940c2cb0740b8ee-1"><xades:MimeType>application/octet-stream</xades:MimeType></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FatturaElettronica>

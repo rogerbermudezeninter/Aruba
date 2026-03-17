@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../../FILE_XML_STRUTTURA/fatturaordinaria_v1.2.1.xsl"?>
+<ns0:FatturaElettronica xmlns:ns0="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+  <FatturaElettronicaHeader xmlns:ns0="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02334550288</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>26PV1001MD</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>04102770965</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>04102770965</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>GLS ENTERPRISE SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA BASENTO</Indirizzo>
+        <NumeroCivico>19</NumeroCivico>
+        <CAP>20098</CAP>
+        <Comune>SAN GIULIANO MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>MI</Ufficio>
+        <NumeroREA>MILANO 1725402</NumeroREA>
+        <CapitaleSociale>1015000.00</CapitaleSociale>
+        <SocioUnico>SU</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Eninter Italia</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Carlo Forlanini 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>Garbagnate Milanese</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali xmlns:ns0="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-16</Data>
+        <Numero>720109</Numero>
+        <ImportoTotaleDocumento>22.01</ImportoTotaleDocumento>
+        <Causale>Operatore: JENNY Sede: V1 VERONA</Causale>
+        <Causale>Mittente: Gabriele Milli FERMO DEPOSITO 37135 Verona (VR)</Causale>
+        <Causale>Destinat: Eleco Lift Via dell' Avena, 4 30175 Marghera (VE)</Causale>
+        <Causale>Segnacolli: 0 Sede: V5                       N.Sp: 661290901</Causale>
+        <Causale>Contenuto:  N.Colli:  1 Peso Kg:    0,7 Peso/Vol.Kg:    3,2</Causale>
+        <Causale>Fattura C2C  N.Bordero: V1661290901 Note: Eleco lift srl</Causale>
+        <Causale> Anticipo (Esente art.15)  T.M.P./Bollo Assolto</Causale>
+        <Causale>Tot.Porto Franco:      22,01 C/Assegno:       0,00 Tot.da inc.separat.:       0,00</Causale>
+        <Causale>ID Transazione Pagamento 4P517879A08724812</Causale>
+        <Art73>SI</Art73>
+      </DatiGeneraliDocumento>
+      <DatiDDT>
+        <NumeroDDT>000139623</NumeroDDT>
+        <DataDDT>2026-02-16</DataDDT>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi xmlns:ns0="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>NOLO</Descrizione>
+        <PrezzoUnitario>9.84</PrezzoUnitario>
+        <PrezzoTotale>9.84</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>VARIE: - A.AllIn -</Descrizione>
+        <PrezzoUnitario>8.20</PrezzoUnitario>
+        <PrezzoTotale>8.20</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>18.04</ImponibileImporto>
+        <Imposta>3.97</Imposta>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+  </FatturaElettronicaBody>
+</ns0:FatturaElettronica>

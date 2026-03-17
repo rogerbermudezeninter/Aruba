@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>02355260981</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>dizKP</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario><ContattiTrasmittente><Telefono>0309650688</Telefono><Email>abletech@pec.it</Email></ContattiTrasmittente>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>03291850364</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>03291850364</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>REFORM S.R.L.</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>STRADA SCAGLIA EST, 31A</Indirizzo>
+				<CAP>41126</CAP>
+				<Comune>MODENA</Comune>
+				<Provincia>MO</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>MO</Ufficio>
+				<NumeroREA>MO-374882</NumeroREA>
+				<SocioUnico>SM</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA SRL</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA 20 SETTEMBRE 30</Indirizzo>
+				<CAP>20025</CAP>
+				<Comune>LEGNANO</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD01</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-01-27</Data>
+				<Numero>2026VI00051</Numero>
+				<ImportoTotaleDocumento>146.40</ImportoTotaleDocumento>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+					<CodiceValore>F083</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Corso Aggiornamento Carrellisti MULTIAZIENDALE (4 ORE) SIG ORLANDI</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>NUMERO</UnitaMisura>
+				<PrezzoUnitario>120.00000</PrezzoUnitario>
+				<PrezzoTotale>120.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>Ordine</TipoDato>
+					<RiferimentoTesto>0</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>120.00</ImponibileImporto>
+				<Imposta>26.40</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+				<RiferimentoNormativo>IVA 22%</RiferimentoNormativo>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP05</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-01-27</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>0</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-01-27</DataScadenzaPagamento>
+				<ImportoPagamento>146.40</ImportoPagamento>
+				<IstitutoFinanziario>BANCA POPOLARE DELL'EMILIA ROM MODENA AG. 5</IstitutoFinanziario>
+				<IBAN>IT91K0538712905000001895041</IBAN>
+				<ABI>05387</ABI>
+				<CAB>12905</CAB>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><FatturaElettronica xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+<FatturaElettronicaHeader xmlns="">
+  <DatiTrasmissione>
+    <IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+    <ProgressivoInvio>004BC</ProgressivoInvio>
+    <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+    <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+  </DatiTrasmissione>
+  <CedentePrestatore>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>03915830230</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>03915830230</CodiceFiscale>
+      <Anagrafica>
+      <Denominazione>G&amp;P FORMAZIONE DI GIANNELLA GIACOMO E C.SAS</Denominazione>
+      </Anagrafica>
+      <RegimeFiscale>RF01</RegimeFiscale>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA STAFFALI, 39</Indirizzo>
+      <CAP>37062</CAP>
+      <Comune>DOSSOBUONO DI VILLAFRANCA DI VERONA</Comune>
+      <Provincia>VR</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+    <Contatti>
+      <Telefono>0452221169</Telefono>
+      <Email>amministrazione@gepformazione.it</Email>
+    </Contatti>
+  </CedentePrestatore>
+  <CessionarioCommittente>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01880020126</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>01880020126</CodiceFiscale>
+      <Anagrafica>
+        <Denominazione>ENINTER ITALIA SRL</Denominazione>
+      </Anagrafica>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>Via Carlo Forlanini n. 71</Indirizzo>
+      <CAP>20024</CAP>
+      <Comune>Garbagnate Milanese</Comune>
+      <Provincia>MI</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+  </CessionarioCommittente>
+<TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdFiscaleIVA><CodiceFiscale>05006900962</CodiceFiscale><Anagrafica><Denominazione>Zucchetti S.p.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+<FatturaElettronicaBody xmlns="">
+  <DatiGenerali>
+    <DatiGeneraliDocumento>
+      <TipoDocumento>TD01</TipoDocumento>
+      <Divisa>EUR</Divisa>
+      <Data>2026-03-02</Data>
+      <Numero>576</Numero>
+      <ImportoTotaleDocumento>805.20</ImportoTotaleDocumento>
+      <Causale>Vendita</Causale>
+    </DatiGeneraliDocumento>
+  </DatiGenerali>
+  <DatiBeniServizi>
+    <DettaglioLinee>
+      <NumeroLinea>1</NumeroLinea>
+      <Descrizione>FORMAZIONE GENERALE Ore Nr. 4 ALESSIO LEASO
+GABRIELE MILLI
+LUCA ROMAGNOLI</Descrizione>
+      <Quantita>3.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <PrezzoUnitario>60.00000000</PrezzoUnitario>
+      <PrezzoTotale>180.00000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>15</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>2</NumeroLinea>
+      <Descrizione>FORMAZIONE SPECIFICA ALTO RISCHIO Ore Nr. 12 ALESSIO LEASO
+LUCA ROMAGNOLI
+GABRIELE MILLI</Descrizione>
+      <Quantita>3.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <PrezzoUnitario>160.00000000</PrezzoUnitario>
+      <PrezzoTotale>480.00000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>18</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DettaglioLinee>
+      <NumeroLinea>3</NumeroLinea>
+      <Descrizione>Importo già incassato: 805.20</Descrizione>
+      <Quantita>0.00000000</Quantita>
+      <PrezzoUnitario>0.00000000</PrezzoUnitario>
+      <PrezzoTotale>0.00000000</PrezzoTotale>
+      <AliquotaIVA>0.00</AliquotaIVA>
+      <Natura>N2.2</Natura>
+    </DettaglioLinee>
+    <DatiRiepilogo>
+      <AliquotaIVA>0.00</AliquotaIVA>
+      <Natura>N2.2</Natura>
+      <ImponibileImporto>0.00</ImponibileImporto>
+      <Imposta>0.00</Imposta>
+      <EsigibilitaIVA>I</EsigibilitaIVA>
+    </DatiRiepilogo>
+    <DatiRiepilogo>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <ImponibileImporto>660.00</ImponibileImporto>
+      <Imposta>145.20</Imposta>
+      <EsigibilitaIVA>I</EsigibilitaIVA>
+      <RiferimentoNormativo>IVA 22%</RiferimentoNormativo>
+    </DatiRiepilogo>
+  </DatiBeniServizi>
+</FatturaElettronicaBody>
+</FatturaElettronica>

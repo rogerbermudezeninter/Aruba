@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-stylesheet type="text/xsl" href="/moduli/stylesheets/fatturaordinaria_v1_2_1.xsl"?> 
+<p:FatturaElettronica versione="FPR12" 
+xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd"> 
+<FatturaElettronicaHeader> 
+<DatiTrasmissione> 
+<IdTrasmittente> 
+<IdPaese>IT</IdPaese> 
+<IdCodice>02002750483</IdCodice> 
+</IdTrasmittente> 
+<ProgressivoInvio>35207</ProgressivoInvio> 
+<FormatoTrasmissione>FPR12</FormatoTrasmissione> 
+<CodiceDestinatario>KRRH6B9</CodiceDestinatario> 
+</DatiTrasmissione> 
+<CedentePrestatore> 
+<DatiAnagrafici> 
+<IdFiscaleIVA> 
+<IdPaese>IT</IdPaese> 
+<IdCodice>00158620369</IdCodice> 
+</IdFiscaleIVA> 
+<Anagrafica> 
+<Denominazione>PFB S.R.L.</Denominazione> 
+</Anagrafica> 
+<RegimeFiscale>RF01</RegimeFiscale> 
+</DatiAnagrafici> 
+<Sede> 
+<Indirizzo>VIA RAIMONDO DALLA COSTA, 690</Indirizzo> 
+<CAP>41122</CAP> 
+<Comune>MODENA</Comune> 
+<Provincia>MO</Provincia> 
+<Nazione>IT</Nazione> 
+</Sede> 
+</CedentePrestatore> 
+<CessionarioCommittente> 
+<DatiAnagrafici> 
+<IdFiscaleIVA> 
+<IdPaese>IT</IdPaese> 
+<IdCodice>01880020126</IdCodice> 
+</IdFiscaleIVA> 
+<Anagrafica> 
+<Denominazione>ENINTER ITALIA SRL</Denominazione> 
+</Anagrafica> 
+</DatiAnagrafici> 
+<Sede> 
+<Indirizzo>VIALE C. FORLANINI n.71</Indirizzo> 
+<CAP>20024</CAP> 
+<Comune>GARBAGNATE MILANESE</Comune> 
+<Provincia>MI</Provincia> 
+<Nazione>IT</Nazione> 
+</Sede> 
+</CessionarioCommittente> 
+<TerzoIntermediarioOSoggettoEmittente> 
+<DatiAnagrafici> 
+<IdFiscaleIVA> 
+<IdPaese>IT</IdPaese> 
+<IdCodice>02002750483</IdCodice> 
+</IdFiscaleIVA> 
+<CodiceFiscale>02002750483</CodiceFiscale> 
+<Anagrafica> 
+<Denominazione>Genesys Informatica srl</Denominazione> 
+</Anagrafica> 
+</DatiAnagrafici> 
+</TerzoIntermediarioOSoggettoEmittente> 
+<SoggettoEmittente>TZ</SoggettoEmittente> 
+</FatturaElettronicaHeader> 
+<FatturaElettronicaBody> 
+<DatiGenerali> 
+<DatiGeneraliDocumento> 
+<TipoDocumento>TD24</TipoDocumento> 
+<Divisa>EUR</Divisa> 
+<Data>2026-02-27</Data> 
+<Numero>V1-000384</Numero> 
+<ImportoTotaleDocumento>225.60</ImportoTotaleDocumento> 
+</DatiGeneraliDocumento> 
+<DatiOrdineAcquisto> 
+<RiferimentoNumeroLinea>10</RiferimentoNumeroLinea> 
+<IdDocumento>26000559</IdDocumento> 
+<Data>2026-01-28</Data> 
+<NumItem>10</NumItem> 
+</DatiOrdineAcquisto> 
+<DatiOrdineAcquisto> 
+<RiferimentoNumeroLinea>20</RiferimentoNumeroLinea> 
+<IdDocumento>26000559</IdDocumento> 
+<Data>2026-01-28</Data> 
+<NumItem>20</NumItem> 
+</DatiOrdineAcquisto> 
+<DatiOrdineAcquisto> 
+<RiferimentoNumeroLinea>30</RiferimentoNumeroLinea> 
+<IdDocumento>26001006</IdDocumento> 
+<Data>2026-02-19</Data> 
+<NumItem>10</NumItem> 
+</DatiOrdineAcquisto> 
+<DatiDDT> 
+<NumeroDDT>000439</NumeroDDT> 
+<DataDDT>2026-02-23</DataDDT> 
+<RiferimentoNumeroLinea>10</RiferimentoNumeroLinea> 
+</DatiDDT> 
+<DatiDDT> 
+<NumeroDDT>000439</NumeroDDT> 
+<DataDDT>2026-02-23</DataDDT> 
+<RiferimentoNumeroLinea>20</RiferimentoNumeroLinea> 
+</DatiDDT> 
+<DatiDDT> 
+<NumeroDDT>000439</NumeroDDT> 
+<DataDDT>2026-02-23</DataDDT> 
+<RiferimentoNumeroLinea>30</RiferimentoNumeroLinea> 
+</DatiDDT> 
+<DatiDDT> 
+<NumeroDDT>000439</NumeroDDT> 
+<DataDDT>2026-02-23</DataDDT> 
+<RiferimentoNumeroLinea>40</RiferimentoNumeroLinea> 
+</DatiDDT> 
+<DatiTrasporto> 
+<CausaleTrasporto>VENDITA ITALIA</CausaleTrasporto> 
+</DatiTrasporto> 
+</DatiGenerali> 
+<DatiBeniServizi> 
+<DettaglioLinee> 
+<NumeroLinea>10</NumeroLinea> 
+<CodiceArticolo> 
+<CodiceTipo>Codice Art. cliente</CodiceTipo> 
+<CodiceValore>8023940450</CodiceValore> 
+</CodiceArticolo> 
+<Descrizione>PUL. CIECA D.400X4X10 T239 AS</Descrizione> 
+<Quantita>1.00</Quantita> 
+<UnitaMisura>NR</UnitaMisura> 
+<PrezzoUnitario>88.610000</PrezzoUnitario> 
+<PrezzoTotale>88.61</PrezzoTotale> 
+<AliquotaIVA>22.00</AliquotaIVA> 
+<RiferimentoAmministrazione>000439</RiferimentoAmministrazione> 
+<AltriDatiGestionali> 
+<TipoDato>NOTRIGFATT</TipoDato> 
+<RiferimentoTesto>Vs.Rif. MAIL 280126    Del 28/01/26</RiferimentoTesto> 
+</AltriDatiGestionali> 
+</DettaglioLinee> 
+<DettaglioLinee> 
+<NumeroLinea>20</NumeroLinea> 
+<CodiceArticolo> 
+<CodiceTipo>Codice Art. cliente</CodiceTipo> 
+<CodiceValore>8024516305</CodiceValore> 
+</CodiceArticolo> 
+<Descrizione>CAPOFUNE CF2 9-11 E=300 NO MOLLA Z</Descrizione> 
+<Quantita>8.00</Quantita> 
+<UnitaMisura>NR</UnitaMisura> 
+<PrezzoUnitario>6.160000</PrezzoUnitario> 
+<PrezzoTotale>49.28</PrezzoTotale> 
+<AliquotaIVA>22.00</AliquotaIVA> 
+<RiferimentoAmministrazione>000439</RiferimentoAmministrazione> 
+<AltriDatiGestionali> 
+<TipoDato>NOTRIGFATT</TipoDato> 
+<RiferimentoTesto>Vs.Rif. MAIL 280126    Del 28/01/26</RiferimentoTesto> 
+</AltriDatiGestionali> 
+</DettaglioLinee> 
+<DettaglioLinee> 
+<NumeroLinea>30</NumeroLinea> 
+<CodiceArticolo> 
+<CodiceTipo>Codice Art. cliente</CodiceTipo> 
+<CodiceValore>8024516405</CodiceValore> 
+</CodiceArticolo> 
+<Descrizione>CAPOFUNE CF2 9-11 E=400 NO MOLLA Z</Descrizione> 
+<Quantita>4.00</Quantita> 
+<UnitaMisura>NR</UnitaMisura> 
+<PrezzoUnitario>11.680000</PrezzoUnitario> 
+<ScontoMaggiorazione> 
+<Tipo>SC</Tipo> 
+<Percentuale>40.00</Percentuale> 
+</ScontoMaggiorazione> 
+<PrezzoTotale>28.03</PrezzoTotale> 
+<AliquotaIVA>22.00</AliquotaIVA> 
+<RiferimentoAmministrazione>000439</RiferimentoAmministrazione> 
+<AltriDatiGestionali> 
+<TipoDato>NOTRIGFATT</TipoDato> 
+<RiferimentoTesto>Vs.Rif. 2026/SM-14     Del 18/02/26</RiferimentoTesto> 
+</AltriDatiGestionali> 
+</DettaglioLinee> 
+<DettaglioLinee> 
+<NumeroLinea>40</NumeroLinea> 
+<TipoCessionePrestazione>AC</TipoCessionePrestazione> 
+<CodiceArticolo> 
+<CodiceTipo>Codice Art. cliente</CodiceTipo> 
+<CodiceValore>IMBALLI</CodiceValore> 
+</CodiceArticolo> 
+<Descrizione>IMBALLI</Descrizione> 
+<Quantita>1.00</Quantita> 
+<UnitaMisura>NR</UnitaMisura> 
+<PrezzoUnitario>19.000000</PrezzoUnitario> 
+<PrezzoTotale>19.00</PrezzoTotale> 
+<AliquotaIVA>22.00</AliquotaIVA> 
+</DettaglioLinee> 
+<DatiRiepilogo> 
+<AliquotaIVA>22.00</AliquotaIVA> 
+<SpeseAccessorie>19.00</SpeseAccessorie> 
+<ImponibileImporto>184.92</ImponibileImporto> 
+<Imposta>40.68</Imposta> 
+<EsigibilitaIVA>I</EsigibilitaIVA> 
+</DatiRiepilogo> 
+</DatiBeniServizi> 
+<DatiPagamento> 
+<CondizioniPagamento>TP02</CondizioniPagamento> 
+<DettaglioPagamento> 
+<ModalitaPagamento>MP12</ModalitaPagamento> 
+<DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento> 
+<ImportoPagamento>225.60</ImportoPagamento> 
+<ABI>05034</ABI> 
+<CAB>20211</CAB> 
+<DataLimitePagamentoAnticipato>2026-03-31</DataLimitePagamentoAnticipato> 
+<CodicePagamento>RIBA 30 gg DF FM -AGO/DIC +10-</CodicePagamento> 
+</DettaglioPagamento> 
+</DatiPagamento> 
+</FatturaElettronicaBody> 
+</p:FatturaElettronica> 

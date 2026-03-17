@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><FatturaElettronica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" versione="FPR12" xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader xmlns="">
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>04077341008</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>IUL0W</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>07242070964</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>07242070964</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>VEMAS LIFT SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>CORSO MAGENTA, 46</Indirizzo>
+        <CAP>20123</CAP>
+        <Comune>MILANO</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <Contatti>
+        <Telefono>0289750363</Telefono>
+        <Fax>0289769650</Fax>
+        <Email>info@vemaslift.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02187010232</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02187010232</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>GP ELEVATORI S.R.L</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Viale del Commercio , 18</Indirizzo>
+        <CAP>37064</CAP>
+        <Comune>POVEGLIANO VERONESE</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody xmlns="">
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-06-30</Data>
+        <Numero>250001120</Numero>
+        <ImportoTotaleDocumento>2828.94</ImportoTotaleDocumento>
+        <Causale>Vendita</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <IdDocumento>cond Le Betulle GP00</IdDocumento>
+        <NumItem>12</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <IdDocumento>cond Le Betulle GP00</IdDocumento>
+        <NumItem>15</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <IdDocumento>cond Le Betulle GP00</IdDocumento>
+        <NumItem>18</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <IdDocumento>cond Le Betulle GP00</IdDocumento>
+        <NumItem>21</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>cond Le Betulle GP00</IdDocumento>
+        <NumItem>3</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <IdDocumento>cond Le Betulle GP00</IdDocumento>
+        <NumItem>6</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <IdDocumento>cond Le Betulle GP00</IdDocumento>
+        <NumItem>9</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>250002136</NumeroDDT>
+        <DataDDT>2025-06-24</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>ARGANO SH110B RR 1/43 AC1/VVVF - 3,6 kW (VOLANO V3) COMPLETO DI MICROCONTATTI</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <DataInizioPeriodo>2025-06-20</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-20</DataFinePeriodo>
+        <PrezzoUnitario>1510.00000000</PrezzoUnitario>
+        <PrezzoTotale>1510.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>SH110R1/43AC1/3VF3,6KW</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>ELETTROMAGNETE ALIMENTAZIONE SICOR 80V</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-20</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-20</DataFinePeriodo>
+        <PrezzoUnitario>100.00000000</PrezzoUnitario>
+        <PrezzoTotale>100.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>040030</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>PUL TRAZIONE SICOR Ø 600X4X9/11- 35/80</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-20</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-20</DataFinePeriodo>
+        <PrezzoUnitario>180.00000000</PrezzoUnitario>
+        <PrezzoTotale>180.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>PT600G4911SC</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <Descrizione>CARTER PROTEZIONE SICOR PUL STANDARD 520-600</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-20</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-20</DataFinePeriodo>
+        <PrezzoUnitario>140.00000000</PrezzoUnitario>
+        <PrezzoTotale>140.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>ACSIC003</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <Descrizione>TELAIO BASSO SH110B TAMPONI ANTIVIBRANTI</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-20</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-20</DataFinePeriodo>
+        <PrezzoUnitario>220.00000000</PrezzoUnitario>
+        <PrezzoTotale>220.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>XTE0456</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <Descrizione>RELAZIONE TECNICA VIDIMATA</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <DataInizioPeriodo>2025-06-20</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-20</DataFinePeriodo>
+        <PrezzoUnitario>60.00000000</PrezzoUnitario>
+        <PrezzoTotale>60.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>RELTECVID</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <Descrizione>CARTER PROTEZIONE LIMITATORE LK200-250-300</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-20</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-20</DataFinePeriodo>
+        <PrezzoUnitario>28.80000000</PrezzoUnitario>
+        <PrezzoTotale>28.80000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>CTLVR3V</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+        <Descrizione>Spese di trasporto</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>60.00000000</PrezzoUnitario>
+        <PrezzoTotale>60.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+        <Descrizione>Spese di imballo</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>20.00000000</PrezzoUnitario>
+        <PrezzoTotale>20.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>2318.80</ImponibileImporto>
+        <Imposta>510.14</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>IVA 22% DPR 633/72</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2025-06-30</DataRiferimentoTerminiPagamento>
+        <DataScadenzaPagamento>2025-07-31</DataScadenzaPagamento>
+        <ImportoPagamento>2828.94</ImportoPagamento>
+        <IstitutoFinanziario>UNICREDIT SPA POVEGLIANO VERONESE</IstitutoFinanziario>
+        <ABI>02008</ABI>
+        <CAB>59670</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</FatturaElettronica>

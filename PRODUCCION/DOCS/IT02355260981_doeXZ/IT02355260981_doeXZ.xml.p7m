@@ -1,0 +1,185 @@
+0Ä	*ÜHÜ˜†Ä0Ä10	`ÜHe0Ä	*ÜHÜ˜†Ä$ÄÇËÔªø<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<ns2:FatturaElettronica xmlns:ns2="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+    <FatturaElettronicaHeader>
+        <DatiTrasmissione>
+            <IdTrasmittente>
+                <IdPaese>IT</IdPaese>
+                <IdCodice>02355260981</IdCodice>
+            </IdTrasmittente>
+            <ProgressivoInvio>doeXZ</ProgressivoInvio>
+            <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+            <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+            <ContattiTrasmittente><Telefono>0309650688</Telefono>
+                <Email>abletech@pec.it</Email>
+            </ContattiTrasmittente>
+        </DatiTrasmissione>
+        <CedentePrestatore>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>15354911008</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>ÇË15354911008</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>KINTO Italia S.p.A. Societ√† Benefit</Denominazione>
+                </Anagrafica>
+                <RegimeFiscale>RF01</RegimeFiscale>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>Via Kiiciro Toyoda</Indirizzo>
+                <NumeroCivico>2</NumeroCivico>
+                <CAP>00148</CAP>
+                <Comune>ROMA</Comune>
+                <Provincia>RM</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+            <Contatti>
+                <Email>info.kinto-one@kinto-mobility.it</Email>
+            </Contatti>
+        </CedentePrestatore>
+        <CessionarioCommittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>01880020126</IdCodice>
+                </IdFiscaleIVA>
+                <Anagrafica>
+                    <DenominazioneÇË>ENINTER ITALIA S.R.L</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>Via XX Settembre</Indirizzo>
+                <NumeroCivico>30</NumeroCivico>
+                <CAP>20025</CAP>
+                <Comune>LEGNANO</Comune>
+                <Provincia>MI</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CessionarioCommittente>
+    </FatturaElettronicaHeader>
+    <FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2026-02-01</Data>
+                <Numero>S26/27858</Numero>
+                <ImportoTotaleDocumento>797.15</ImportoTotaleDocumento>
+            </DatiGeneraliDocumento>
+        </DatiGenerali>
+        <DatiBeniServizi>
+            <DettaglioLinee>
+                <NumeroLinea>1</NumeroLinea>
+                <CodÇËiceArticolo>
+                    <CodiceTipo>INTR</CodiceTipo>
+                    <CodiceValore>000008</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>Canone Noleggio</Descrizione>
+                <Quantita>1.00</Quantita>
+                <DataInizioPeriodo>2026-02-01</DataInizioPeriodo>
+                <DataFinePeriodo>2026-02-28</DataFinePeriodo>
+                <PrezzoUnitario>188.45</PrezzoUnitario>
+                <PrezzoTotale>188.45</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <AltriDatiGestionali>
+                    <TipoDato>CONTRATTO</TipoDato>
+                    <RiferimentoTesto>22P01515</RiferimentoTesto>
+                </AltriDatiGestionali>
+                <AltriDatiGestionali>
+                    <TipoDato>TARGA</TipoDato>
+                    <RiferimentoTesto>GM226FB</RiferimentoTesto>
+                </AltriDatiGestionali>
+            </DettaglioLinee>
+            <DettaglioLinee>ÇË
+                <NumeroLinea>2</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>MANU</CodiceTipo>
+                    <CodiceValore>000024</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>Canone Servizi</Descrizione>
+                <Quantita>1.00</Quantita>
+                <DataInizioPeriodo>2026-02-01</DataInizioPeriodo>
+                <DataFinePeriodo>2026-02-28</DataFinePeriodo>
+                <PrezzoUnitario>138.25</PrezzoUnitario>
+                <PrezzoTotale>138.25</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <AltriDatiGestionali>
+                    <TipoDato>CONTRATTO</TipoDato>
+                    <RiferimentoTesto>22P01515</RiferimentoTesto>
+                </AltriDatiGestionali>
+                <AltriDatiGestionali>
+                    <TipoDato>TARGA</TipoDato>
+                    <RiferimentoTesto>GM226FB</RiferimentoTesto>
+                </AltriDatiGestiÇËonali>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>3</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>INTR</CodiceTipo>
+                    <CodiceValore>000008</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>Canone Noleggio</Descrizione>
+                <Quantita>1.00</Quantita>
+                <DataInizioPeriodo>2026-02-01</DataInizioPeriodo>
+                <DataFinePeriodo>2026-02-28</DataFinePeriodo>
+                <PrezzoUnitario>188.45</PrezzoUnitario>
+                <PrezzoTotale>188.45</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <AltriDatiGestionali>
+                    <TipoDato>CONTRATTO</TipoDato>
+                    <RiferimentoTesto>22P01516</RiferimentoTesto>
+                </AltriDatiGestionali>
+                <AltriDatiGestionali>
+                    <TipoDato>TARGA</TipoDato>
+                    <RiferimenÇËtoTesto>GM219FB</RiferimentoTesto>
+                </AltriDatiGestionali>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>4</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>MANU</CodiceTipo>
+                    <CodiceValore>000024</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>Canone Servizi</Descrizione>
+                <Quantita>1.00</Quantita>
+                <DataInizioPeriodo>2026-02-01</DataInizioPeriodo>
+                <DataFinePeriodo>2026-02-28</DataFinePeriodo>
+                <PrezzoUnitario>138.25</PrezzoUnitario>
+                <PrezzoTotale>138.25</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <AltriDatiGestionali>
+                    <TipoDato>CONTRATTO</TipoDato>
+                    <RiferimentoTesto>22P01516</RiferimentoTesto>
+                </AltriDatiGestionali>
+                <AltriDatiGestionali>
+           ÇË         <TipoDato>TARGA</TipoDato>
+                    <RiferimentoTesto>GM219FB</RiferimentoTesto>
+                </AltriDatiGestionali>
+            </DettaglioLinee>
+            <DatiRiepilogo>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <ImponibileImporto>653.40</ImponibileImporto>
+                <Imposta>143.75</Imposta>
+            </DatiRiepilogo>
+        </DatiBeniServizi>
+        <DatiPagamento>
+            <CondizioniPagamento>TP02</CondizioniPagamento>
+            <DettaglioPagamento>
+                <Beneficiario>KINTO Italia S.p.A. Societ√† Benefit</Beneficiario>
+                <ModalitaPagamento>MP19</ModalitaPagamento>
+                <DataRiferimentoTerminiPagamento>2026-02-16</DataRiferimentoTerminiPagamento>
+                <ImportoPagamento>797.15</ImportoPagamento>
+                <IBAN>IT36J0306903201100000113205</IBAN>
+            </DettaglioPagamento>
+        </DatiPagamento>
+    </FatturaElettronicaBody>
+</ns2:FatturaElettronica>
+      †Ä0Çﬁ0Ç∆†Uˆ*Ñw∞aà0	*ÜHÜ˜ 0ÅÇ10UaNTRIE-6372181 0UTrustPro Qualified CA 110UQTSP10U
+TrustPro QTSP Ltd10UDublin10	UIE0250527130000Z280527130000Z0Åê10UCARMINE GIANNI'10	UIT10U*CARMINE10UGIANNI'1"0 U.sbj8BDVmYU1ySUEWFyPQWhW4G10UTINIT-GNNCMN76P20B936U0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ≥tÓIÉõ»ﬂÎ5oîW`*k=in©‘æ–≤!˘ß#*™Ân´Ã«G©VRcÊ]Y[ÜH$€ÑZI–ä[g¨èú˝Ωﬂ,´;F~[1å¬≈∂»˘h<  •íóÎŸ◊˘í¶äÄJpË&Ö5·Ãp˜`L™ûTÖ3»¨)zZ≈öì©ŸE+ø•¶8Ø“Öªv,§KHŒÚÇ”¨˝‡Å&ÚÖµîc>–‰yi‹‡•Åì)%˙ëÙî)ô‰‘òä¡≥ö6µL’£Á}ü"∑d<$∆}sr"ag?ﬁÁ≠Å™È[Æû>›ØljŸ˚ÊX∂dQÛﬂUxW £ÇF0ÇB0Uˇ0 0U#0ÄÔD†˜’¥/¶",ˇîaáê†ıˇ0h+\0Z0/+0Ü#http://ca.trustpro.eu/certs/ca1.crt0'+0Ühttp://ca.trustpro.eu/ocsp/0Ç∏U ÇØ0Ç´0	 ãÏ@0Çú
++Éùi0Çå0ÇL+0Ç>Ç: I l   p r e s e n t e   c e r t i f i c a t o   Ë   v a l i d o   s o l o   p e r   f i r m e   a p p o s t e   c o n   p r o c e d u r a   a u t o m a t i c a .   T h e   c e r t i f i c a t e   m a y   o n l y   b e   u s e d   f o r   u n a t t e n d e d / a u t o m a t i c   d i g i t a l   s i g n a t u r e0:+.https://docs.trustpro.eu/trustpro-cpcps-en.pdf0ÅÜ+z0x0+0	 ãÏI0 éF0 éF0 éF0> éF0402,https://docs.trustpro.eu/trustpro-pds-en.pdfen03U,0*0(†&†$Ü"http://ca.trustpro.eu/crls/ca1.crl0UÄ™ÀÖm<J˛°'WÄÜÉ◊™0Uˇ@0	*ÜHÜ˜ Ç ü’l©ˆësí<ÊﬂÎ	°Rh‡WÂzÜzm•c◊iC.’íÙpÓìÉ8‚áÛ$·ﬂnóâÁ(IÒvhéÂ≥n˜\√yOB ™°±ˆè Më:õ_Ì◊{‰◊ó÷U\«|Qè|ó⁄C_»Óœ∫^‹H$–@¬?õG∂X·ÄôYª8T≈`hª{˙•ß p{‘_∆ åS<ì˙•äû	À∏Ú#&kZâ*|UÂ±Á≥∏πù7ƒìÌ≤{+ó=ˇ˜ãq»ßôm
+:[ñm˚˛1ˇÿó]Èá˚y}^Í«Mƒ?âÄ˜~L¯$.;@<ã±ó∆ñb`}qÜ`;ï>d(#st
+c∂â¥©µ’‰ﬂ¥ówgƒKxåßRC˚èÑeñ^1Ì∆°Oª}–õ”aKÁvª3éD´ù≤)⁄õPÎjà„ˇÅ_+nı›yKˆj˝XP°¡ˆ1Umpù¨”Í_ı%Wß˝€“œUçºâ˙YÔÓ˛Iu’∂¬°LàÀ) ·‰âgnˇƒYH.ßß≤£ë_TŒÛZkEC˙fD>TmÃAàß+3dÌûÉ≈>:¢Ã‰ÿÿ8†íFˇÉˇsÍWá?ƒ]òKJjËH¨X‚≤ó«?¡D’àºTº4√πÖê5‘Ù)S˘ÖoÅ=|˘”ô82˚…*Æ4d^/qûRjyñ  1Ç¸0Ç¯0Åè0ÅÇ10UaNTRIE-6372181 0UTrustPro Qualified CA 110UQTSP10U
+TrustPro QTSP Ltd10UDublin10	UIEUˆ*Ñw∞aà0	`ÜHe†Ç?0	*ÜHÜ˜	1	*ÜHÜ˜0	*ÜHÜ˜	1260202085535Z0/	*ÜHÜ˜	1" cÚùXr.ÀW@˜kÔ∂PÂ‹è´"¢*≤[àQ˝']ª0Å”*ÜHÜ˜	/1Å√0Å¿0ÅΩ0Å∫ ﬂò-yﬁ^”¨)ì{3KÑYÂ¶√˙n\çú+Ï0Åï0Åà§ÅÖ0ÅÇ10UaNTRIE-6372181 0UTrustPro Qualified CA 110UQTSP10U
+TrustPro QTSP Ltd10UDublin10	UIEUˆ*Ñw∞aà0	*ÜHÜ˜ Ç ØΩdêBx
+nQˇGRj∫Vø{‡Ø]ˆ@≥i?U˝DµÓÕø~@zP∞f⁄∫s¶°cßÜajöæ8¥èõËLã’ãA¯$¸$ÑÀA7Æ)<2ËtÊªKpf†´Ã∑©Í‘7yñé÷TU˜áÒ]≈º8{Ÿ*•‰3}Í∑V∫o&®®¿U”íZ‚<@0Ë◊‘“¬ÜF?ø8Ñb±ûxŸrÑEΩgï ﬂ{ÄgÃ≈h ◊˛)ß"ÖQ™ú°ûÿ√_‰Èíåzaùd¢¯˚ãeHjä$˜riÖ¥ÜÿÉ8<ñ2ø’ü¡·:W±`LÁ›6úï∂0⁄EèÂÔZ	æ      

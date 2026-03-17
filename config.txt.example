@@ -1,0 +1,18 @@
+# Configuración para el Descargador de Facturas Aruba
+# Copiar este archivo como config.txt y completar con tus datos
+
+# Usuario de Aruba
+Username=tu_usuario_aruba
+
+# Contraseña de Aruba
+Password=tu_contraseña_aruba
+
+# Ruta donde se guardarán las facturas descargadas
+# Si está vacío, se usará Invoices en el directorio del programa
+DownloadPath=
+
+# Ambiente: true para Producción, false para Demo
+IsProduction=true
+
+
+

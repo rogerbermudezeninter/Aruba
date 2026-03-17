@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01533080675</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>0021G</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>03915830230</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>03915830230</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>G&amp;P FORMAZIONE DI GIANNELLA GIACOMO E C.SAS</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA STAFFALI, 39</Indirizzo>
+        <CAP>37062</CAP>
+        <Comune>DOSSOBUONO DI VILLAFRANCA DI VERONA</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <Contatti>
+        <Telefono>0452221169</Telefono>
+        <Email>amministrazione@gepformazione.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02187010232</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02187010232</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>GP ELEVATORI SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE DEL COMMERCIO, 18</Indirizzo>
+        <CAP>37064</CAP>
+        <Comune>POVEGLIANO VERONESE</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01533080675</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Alias Group S.r.l.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-02-20</Data>
+        <Numero>345</Numero>
+        <ImportoTotaleDocumento>97.60</ImportoTotaleDocumento>
+        <Causale>Vendita</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>AGGIORNAMENTO PRIMO SOCCORSO GRUPPO B-C Ore Nr. 4</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>80.00000000</PrezzoUnitario>
+        <PrezzoTotale>80.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>13</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Importo già incassato: 97.60</Descrizione>
+        <Quantita>0.00000000</Quantita>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00000000</PrezzoTotale>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N2.2</Natura>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N2.2</Natura>
+        <ImponibileImporto>0.00</ImponibileImporto>
+        <Imposta>0.00</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>80.00</ImponibileImporto>
+        <Imposta>17.60</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>IVA 22%</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+  </FatturaElettronicaBody>
+<ds:Signature Id="MZZMRC74L18E058G_1-19527bd0e0f0" xmlns:ds="http://www.w3.org/2000/09/xmldsig#"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-MZZMRC74L18E058G_1-19527bd0e0f0-19527bd0e0f0"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Y0RKdYCuF304iSx2t12p94qN7AyWxmy/ep0Z5v22gww=</ds:DigestValue></ds:Reference><ds:Reference Id="Reference-MZZMRC74L18E058G_1-19527bd0e0f0-1" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><dsig-xpath:XPath xmlns:dsig-xpath="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</dsig-xpath:XPath></ds:Transform><ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>jlkv3pS8RSNsazCgx749aNYSKJ8HfqbzmFL8wjgJMmI=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-MZZMRC74L18E058G_1-19527bd0e0f0">Sx4aV4UkoQd08J2SMeLSP4sQPdjyWc20PHsTFZtVsWcSCFq+MifeWMp9rFwXoLd2VkJjf47UZtx0Gu3v8bz8alCGhVcPDBWRmIrYi4SMALPR/KL1xBPztNfJNfhCcWC0LTngWTPP6Xo1yUuHhfOU9BLFh7XzjmoWRsqhI/f7MC2E7sWuf4dD8QchxtYZ6W88nbK5CloGoGc5ofTUj5xXw04xziIgMdDmzijhsu2/40Ut8kNsnZtn0LOHFY5NUIVqpDqwaZg5l4dmMeMyetEWCoDDCGDxIDG/Z3xwnol3YDg/azDYL3SxWLva+Y4SsuY5HjH0VxrmBALzS2p2gxuEmg==</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#MZZMRC74L18E058G_1-19527bd0e0f0"><xades:SignedProperties Id="SignedProperties-MZZMRC74L18E058G_1-19527bd0e0f0-19527bd0e0f0"><xades:SignedSignatureProperties><xades:SigningTime>2025-02-21T10:00:56+01:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>+B4f+yTuNZt2JZ5lCQapoGPNTklhsyPhLMGvOs48D0Y=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=Intesi Group EU Qualified Electronic Signature CA G2,OU=Qualified Trust Service Provider,O=Intesi Group S.p.A.,organizationIdentifier=VATIT-02780480964,C=IT</ds:X509IssuerName><ds:X509SerialNumber>2403587300882875538</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignatureProductionPlace><xades:City>Tortoreto</xades:City><xades:StateOrProvince>TE</xades:StateOrProvince><xades:PostalCode>64018</xades:PostalCode><xades:CountryName>Italia</xades:CountryName></xades:SignatureProductionPlace></xades:SignedSignatureProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></p:FatturaElettronica>

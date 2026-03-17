@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-stylesheet type="text/xsl" href="/moduli/stylesheets/fatturaordinaria_v1_2_1.xsl"?> 
+<p:FatturaElettronica versione="FPR12" 
+xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd"> 
+<FatturaElettronicaHeader> 
+<DatiTrasmissione> 
+<IdTrasmittente> 
+<IdPaese>IT</IdPaese> 
+<IdCodice>02002750483</IdCodice> 
+</IdTrasmittente> 
+<ProgressivoInvio>34803</ProgressivoInvio> 
+<FormatoTrasmissione>FPR12</FormatoTrasmissione> 
+<CodiceDestinatario>KRRH6B9</CodiceDestinatario> 
+</DatiTrasmissione> 
+<CedentePrestatore> 
+<DatiAnagrafici> 
+<IdFiscaleIVA> 
+<IdPaese>IT</IdPaese> 
+<IdCodice>00158620369</IdCodice> 
+</IdFiscaleIVA> 
+<Anagrafica> 
+<Denominazione>PFB S.R.L.</Denominazione> 
+</Anagrafica> 
+<RegimeFiscale>RF01</RegimeFiscale> 
+</DatiAnagrafici> 
+<Sede> 
+<Indirizzo>VIA RAIMONDO DALLA COSTA, 690</Indirizzo> 
+<CAP>41122</CAP> 
+<Comune>MODENA</Comune> 
+<Provincia>MO</Provincia> 
+<Nazione>IT</Nazione> 
+</Sede> 
+</CedentePrestatore> 
+<CessionarioCommittente> 
+<DatiAnagrafici> 
+<IdFiscaleIVA> 
+<IdPaese>IT</IdPaese> 
+<IdCodice>01880020126</IdCodice> 
+</IdFiscaleIVA> 
+<Anagrafica> 
+<Denominazione>ENINTER ITALIA SRL</Denominazione> 
+</Anagrafica> 
+</DatiAnagrafici> 
+<Sede> 
+<Indirizzo>VIALE C. FORLANINI n.71</Indirizzo> 
+<CAP>20024</CAP> 
+<Comune>GARBAGNATE MILANESE</Comune> 
+<Provincia>MI</Provincia> 
+<Nazione>IT</Nazione> 
+</Sede> 
+</CessionarioCommittente> 
+<TerzoIntermediarioOSoggettoEmittente> 
+<DatiAnagrafici> 
+<IdFiscaleIVA> 
+<IdPaese>IT</IdPaese> 
+<IdCodice>02002750483</IdCodice> 
+</IdFiscaleIVA> 
+<CodiceFiscale>02002750483</CodiceFiscale> 
+<Anagrafica> 
+<Denominazione>Genesys Informatica srl</Denominazione> 
+</Anagrafica> 
+</DatiAnagrafici> 
+</TerzoIntermediarioOSoggettoEmittente> 
+<SoggettoEmittente>TZ</SoggettoEmittente> 
+</FatturaElettronicaHeader> 
+<FatturaElettronicaBody> 
+<DatiGenerali> 
+<DatiGeneraliDocumento> 
+<TipoDocumento>TD24</TipoDocumento> 
+<Divisa>EUR</Divisa> 
+<Data>2026-01-30</Data> 
+<Numero>V1-000151</Numero> 
+<ImportoTotaleDocumento>287.70</ImportoTotaleDocumento> 
+</DatiGeneraliDocumento> 
+<DatiOrdineAcquisto> 
+<RiferimentoNumeroLinea>10</RiferimentoNumeroLinea> 
+<IdDocumento>26000412</IdDocumento> 
+<Data>2026-01-21</Data> 
+<NumItem>10</NumItem> 
+</DatiOrdineAcquisto> 
+<DatiDDT> 
+<NumeroDDT>000175</NumeroDDT> 
+<DataDDT>2026-01-27</DataDDT> 
+<RiferimentoNumeroLinea>10</RiferimentoNumeroLinea> 
+</DatiDDT> 
+<DatiDDT> 
+<NumeroDDT>000175</NumeroDDT> 
+<DataDDT>2026-01-27</DataDDT> 
+<RiferimentoNumeroLinea>20</RiferimentoNumeroLinea> 
+</DatiDDT> 
+<DatiTrasporto> 
+<CausaleTrasporto>VENDITA ITALIA</CausaleTrasporto> 
+</DatiTrasporto> 
+</DatiGenerali> 
+<DatiBeniServizi> 
+<DettaglioLinee> 
+<NumeroLinea>10</NumeroLinea> 
+<CodiceArticolo> 
+<CodiceTipo>Codice Art. cliente</CodiceTipo> 
+<CodiceValore>8024200200/Z99</CodiceValore> 
+</CodiceArticolo> 
+<Descrizione>LK200/ACR CD230VAC AUTO</Descrizione> 
+<Quantita>1.00</Quantita> 
+<UnitaMisura>NR</UnitaMisura> 
+<PrezzoUnitario>226.820000</PrezzoUnitario> 
+<PrezzoTotale>226.82</PrezzoTotale> 
+<AliquotaIVA>22.00</AliquotaIVA> 
+<RiferimentoAmministrazione>000175</RiferimentoAmministrazione> 
+<AltriDatiGestionali> 
+<TipoDato>NOTRIGFATT</TipoDato> 
+<RiferimentoTesto>Vs.Rif. ORDINE 21/01   Del 21/01/26</RiferimentoTesto> 
+</AltriDatiGestionali> 
+</DettaglioLinee> 
+<DettaglioLinee> 
+<NumeroLinea>20</NumeroLinea> 
+<TipoCessionePrestazione>AC</TipoCessionePrestazione> 
+<CodiceArticolo> 
+<CodiceTipo>Codice Art. cliente</CodiceTipo> 
+<CodiceValore>IMBALLI</CodiceValore> 
+</CodiceArticolo> 
+<Descrizione>IMBALLI</Descrizione> 
+<Quantita>1.00</Quantita> 
+<UnitaMisura>NR</UnitaMisura> 
+<PrezzoUnitario>9.000000</PrezzoUnitario> 
+<PrezzoTotale>9.00</PrezzoTotale> 
+<AliquotaIVA>22.00</AliquotaIVA> 
+</DettaglioLinee> 
+<DatiRiepilogo> 
+<AliquotaIVA>22.00</AliquotaIVA> 
+<SpeseAccessorie>9.00</SpeseAccessorie> 
+<ImponibileImporto>235.82</ImponibileImporto> 
+<Imposta>51.88</Imposta> 
+<EsigibilitaIVA>I</EsigibilitaIVA> 
+</DatiRiepilogo> 
+</DatiBeniServizi> 
+<DatiPagamento> 
+<CondizioniPagamento>TP02</CondizioniPagamento> 
+<DettaglioPagamento> 
+<ModalitaPagamento>MP12</ModalitaPagamento> 
+<DataScadenzaPagamento>2026-02-28</DataScadenzaPagamento> 
+<ImportoPagamento>287.70</ImportoPagamento> 
+<ABI>05034</ABI> 
+<CAB>20211</CAB> 
+<DataLimitePagamentoAnticipato>2026-02-28</DataLimitePagamentoAnticipato> 
+<CodicePagamento>RIBA 30 gg DF FM -AGO/DIC +10-</CodicePagamento> 
+</DettaglioPagamento> 
+</DatiPagamento> 
+</FatturaElettronicaBody> 
+</p:FatturaElettronica> 

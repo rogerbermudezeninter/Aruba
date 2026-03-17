@@ -1,0 +1,271 @@
+0Ç1	*ÜHÜ˜†Ç0Ù0Ç010	`ÜHe0Ç$Ã	*ÜHÜ˜†Ç$ΩÇ$π<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type='text/xsl' href='fatturapa_v1.2.xsl'?><p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+			<ProgressivoInvio>lwjnsmckdq</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>02392670341</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>02392670341</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>LINDBERGH SPA</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA GUARNIERI ZANETTI 22</Indirizzo>
+				<CAP>26033</CAP>
+				<Comune>PESCAROLO ED UNITI</Comune>
+				<Provincia>CR</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<Contatti>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>Viale Carlo Forlanini,  71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD24</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2025-12-31</Data>
+				<Numero>5934</Numero>
+				<ImportoTotaleDocumento>377.66</ImportoTotaleDocumento>
+				<Causale>Fattura differita</Causale>
+			</DatiGeneraliDocumento>
+			<DatiOrdineAcquisto>
+				<IdDocumento>0</IdDocumento>
+				<Data>2025-12-23</Data>
+			</DatiOrdineAcquisto>
+			<DatiTrasporto>
+				<CausaleTrasporto>Nessun Movimento</CausaleTrasporto>
+				<DataInizioTrasporto>2026-01-08</DataInizioTrasporto>
+			</DatiTrasporto>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>40</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S160601</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Batterie al piombo PDXWJ005905LF - 0</Descrizione>
+				<Quantita>380.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>50</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S160215</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Neon TDTCP001853TM - 0</Descrizione>
+				<Quantita>68.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>1.05000000</PrezzoUnitario>
+				<PrezzoTotale>71.40000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>60</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S160504</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Contentitori a pressione vuoti TDTCP0018 - 50LZ</Descrizione>
+				<Quantita>2.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>6.00000000</PrezzoUnitario>
+				<PrezzoTotale>12.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>70</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S130110</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Olio idraulico PDXWJ005906KN - 0</Descrizione>
+				<Quantita>60.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>80</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S130205</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Scarti di olio minerale per motori PDXWJ - 005907CP</Descrizione>
+				<Quantita>60.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>90</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>Sextra</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Costo smaltimento extra kg - 0</Descrizione>
+				<Quantita>481.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>0.40000000</PrezzoUnitario>
+				<PrezzoTotale>192.40000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>100</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S200121</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Neon TDTCP001852HD - 0</Descrizione>
+				<Quantita>8.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>2.72000000</PrezzoUnitario>
+				<PrezzoTotale>21.76000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>110</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>traldb</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Trasporto rifiuti - 0</Descrizione>
+				<Quantita>1.00000000</Quantita>
+				<UnitaMisura>n.</UnitaMisura>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>120</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>AswArtFor</CodiceTipo>
+					<CodiceValore>S080318</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>Toner per stampa esauriti TDTCP001851GV - 0</Descrizione>
+				<Quantita>3.00000000</Quantita>
+				<UnitaMisura>kg.</UnitaMisura>
+				<PrezzoUnitario>4.00000000</PrezzoUnitario>
+				<PrezzoTotale>12.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Normale #NO#</RiferimentoTesto>
+					<RiferimentoData>2025-12-31</RiferimentoData>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>130</NumeroLinea>
+				<Descrizione>Riga ausiliaria contenente informazioni tecniche e aggiuntive del documento</Descrizione>
+				<PrezzoUnitario>0.00000000</PrezzoUnitario>
+				<PrezzoTotale>0.00000000</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<AltriDatiGestionali>
+					<TipoDato>AswTRiga</TipoDato>
+					<RiferimentoTesto>Informazioni documento #ID#</RiferimentoTesto>
+				</AltriDatiGestionali>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>309.56</ImponibileImporto>
+				<Imposta>68.10</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+				<RiferimentoNormativo>Iva al 22%</RiferimentoNormativo>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP01</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataScadenzaPagamento>2026-02-28</DataScadenzaPagamento>
+				<ImportoPagamento>377.66</ImportoPagamento>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>†Çw0Çs0Ç[† öl0	*ÜHÜ˜ 0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 20250929144115Z280929000000Z0Åπ10	UIT10UaVATIT-0239267034110U
+LINDBERGH SPA10UTINIT-CRRMHL75S27G337A10U.2025147802413810UMICHELE CORRADI10UCORRADI10U*MICHELE0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç π`C(ôËq`∏-‡X¯*3ú-A„wﬁå#ªÖzÚvæ|-.X#0Bhµ≈w–3(JæÎu&–î∏Å`! ⁄ xóé>uƒZ+sõ.πˇÿ©¸Êè[êu1U–ﬁ£Y®ñ˙;Õ8˙m4Œ»RÙ‡mO–ô_‚—œ˝4:üXcŒ›k‹H^ØÔG-Vg€ÁñS	ˆ·ë\i‡kÁ8‰M—?Ò»Ú9«	@Å4'ìÜ¿wæNˇ–MÈXıı.iúcçu9¢‹¬÷≥ÛƒPAº#»∆TÏ¿VıbDíl∂çÆFp˝˛œÇ};Ûw›«Ãx◊óRqZıéæÊ‡Ÿiå	>£{ £Çí0Çé0	U0 0ÅÄ+t0r04+0Ü(http://ocsp.qc.ca2.zucchetticertifica.it0:+0Ü.http://crl.ca2.zucchetticertifica.it/qc/CA.crt0ÇÖU Ç|0Çx0ÅÛ+L-0ÅË04+(https://ca.zucchetticertifica.it/doc/mo/0ÅØ+0Å¢ÅüIl presente certificato √® valido solo per firme apposte con procedura automatica. The certificate may be used only for automatic procedure signature purposes.0	 ãÏ@0u+L0m0k+0_]Questo certificato rispetta le raccomandazioni previste dalla Determinazione Agid N. 121/20190Å∂+Å©0Å¶0 éF0 éF0 éF0n éF0d0b\https://wwww.zucchetticertifica.it/gestionefirme/dms/doc/PKIDisclosureStatementZucchetti.pdfen0 éF0	 éF0BU;0907†5†3Ü1http://crl.ca2.zucchetticertifica.it/qc/CRL01.crl0Uˇ@0(U	!00+	119751127000000Z0U#0Ä7ÔQ+æƒ∆ ÕlDGÒ&
+Ã5íà0Uw∆D˜äISi‡à3⁄KG"∂ñ¶0	*ÜHÜ˜ Ç p∂”∏(HÏ µ˙D£”«ÏŸ¬ùÙ9&z˜û“!dcéù!Å8ÒLxIÇ#òÕâÿ°n⁄„GÅ-‰AÖ3svßë@q4{¨Ä?yfáBàÜÏÉ∆È÷l;ŸN÷eƒÚÿS>!u=°LÔ^ŒkCôñ˙[àAã,ñ´(EI´íÕÉeıG3·◊Î≈2π∂ì¿Êµeô‚^¡Í0Ö	è1]æ°N´Úçæ‹€Oº—ê8˝¶Í'ãyN<·Ë4¸∆~©ne/‰«î◊œ›e´Y≠·{7èæ‹0gDÿ…r˘8J,4‘â◊óJ	XY/à`DiÄÈì◊†’÷BA?c
+‰í◊˛Z⁄0˘îs?ˇÏﬁéì Ÿ0ˇ˚wàô©1êj`≤œ6Ê‰w:ï`…`ZÏ Î.é¯[wıºZåøΩI›n/˝Aå?¿|º%Mm(hzÇ
+&É≥†“é-âÒ0]ÄRïƒç‚XOX*©?ˇÀœgU_˝® d•~ÊÒÆ?‡ê{~ocLªE`Îh 2«æY^ﬂΩ ˆröQﬂu÷äÆîŸˆ,‘ƒ_ï™∫Í◊NeÄ˙öååñÀª8`s,ˆÉÌkt˛|§~Ëªnx5úmlçú~ñXçuﬂ+'ÚP
+µ@Ëπ…Çª“–“?VÂ¡¥2¬%Uµ¢úﬁ1Çè0Çã0ÅØ0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 2 öl0	`ÜHe†Ç≤0	*ÜHÜ˜	1	*ÜHÜ˜0	*ÜHÜ˜	1260108134556Z0$ çE1application/octet-stream0+	*ÜHÜ˜	4100	`ÜHe°	*ÜHÜ˜ 0/	*ÜHÜ˜	1" µî23˙K¢|Ü`Ω4Ÿ=Âÿ∆a§LØÅ‡ÕxÙ±,·ËF0ÅÛ*ÜHÜ˜	/1Å„0Å‡0Å›0Å⁄ °†Ωfœ,{C:+h€ÜÒ&DWYº;!_7ì®ÒaÌF$0Åµ0Å≠§Å™0Åß10	UIT10U
+Zucchetti S.p.A.1)0'U Qualified Trust Service Provider10UaVATIT-050069009621604U-Zucchetti Qualified Electronic Signature CA 2 öl0	*ÜHÜ˜ Ç ∂Q’´œ[‰y?.±˝úLòê4‚ “ $'ˆ"6ËnóytﬂÅ\òaÅ‰ƒÒI¿l68Çâk◊úz«îE#˚:]/J)ñ¶¸h…√AÑÑÊèò√`˛≥à¶ô[DÍ∫™ñÕõ;“◊9ÿΩn]U·
+∑ï>_&Ú),óµÿπ–#È ÇòX˜Ç!-˘ë·H¸(u,áëîÑ4º „)F=∏Efàl˚õù÷v≤∆Ö3l≤‚™Ï÷B≠"	Õ"fó‰1˝çƒv|®‘®¥tOdvÓAcÊ±Ÿ2©M€ù®cÜ»@`Wé^fÌ+;™Õ›mzi§ΩÃ¶7z˛_êj&|)

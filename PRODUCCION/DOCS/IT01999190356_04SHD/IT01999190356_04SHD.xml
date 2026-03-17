@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns3:FatturaElettronica xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+    <FatturaElettronicaHeader>
+        <DatiTrasmissione>
+            <IdTrasmittente>
+                <IdPaese>IT</IdPaese>
+                <IdCodice>05006900962</IdCodice>
+            </IdTrasmittente>
+            <ProgressivoInvio>214152</ProgressivoInvio>
+            <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+            <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+            <ContattiTrasmittente>
+                <Telefono>0522387111</Telefono>
+                <Email>info@campanigroup.it</Email>
+            </ContattiTrasmittente>
+        </DatiTrasmissione>
+        <CedentePrestatore>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>01999190356</IdCodice>
+                </IdFiscaleIVA>
+                <Anagrafica>
+                    <Denominazione>Autoluna E.R. Srl</Denominazione>
+                </Anagrafica>
+                <RegimeFiscale>RF01</RegimeFiscale>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>Via F.lli Cervi 149/1</Indirizzo>
+                <CAP>42124</CAP>
+                <Comune>Reggio Emilia</Comune>
+                <Provincia>RE</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+            <IscrizioneREA>
+                <Ufficio>AN</Ufficio>
+                <NumeroREA>FI-571697</NumeroREA>
+                <CapitaleSociale>1000000.00</CapitaleSociale>
+                <SocioUnico>SU</SocioUnico>
+                <StatoLiquidazione>LN</StatoLiquidazione>
+            </IscrizioneREA>
+        </CedentePrestatore>
+        <CessionarioCommittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>01880020126</IdCodice>
+                </IdFiscaleIVA>
+                <Anagrafica>
+                    <Denominazione>ENINTER ITALIA SRL</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>Via XX SETTEMBRE, 30</Indirizzo>
+                <CAP>20025</CAP>
+                <Comune>LEGNANO</Comune>
+                <Provincia>MI</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CessionarioCommittente>
+    </FatturaElettronicaHeader>
+    <FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2026-02-18</Data>
+                <Numero>685 / 1290</Numero>
+                <ImportoTotaleDocumento>438.00</ImportoTotaleDocumento>
+                <Causale>Veicolo - Targa: GD753PY , Telaio: VR3EFYHWCMN512012 , KM: 109153 , Descr Veicolo: PEUGEOT - PART PREML1 HD 75</Causale>
+            </DatiGeneraliDocumento>
+        </DatiGenerali>
+        <DatiBeniServizi>
+            <DettaglioLinee>
+                <NumeroLinea>1</NumeroLinea>
+                <Descrizione>Targa: GD753PY Telaio: VR3EFYHWCMN512012 Mod: 1ANMJ5B0A030-PART PREML1 HD 75 KM: 109153</Descrizione>
+                <PrezzoUnitario>0.00</PrezzoUnitario>
+                <PrezzoTotale>0.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <AltriDatiGestionali>
+                    <TipoDato>AswTRiga</TipoDato>
+                    <RiferimentoTesto>Descrittivo #DE#</RiferimentoTesto>
+                </AltriDatiGestionali>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>2</NumeroLinea>
+                <Descrizione> - TAGLIANDO FINESTRINO LATO PASSEGGERO ANT DX NON SCENDE, A VOLTE RISCALDAMENTO, CON ARIA AC ACCESA NON SCALDA, SE LEVA AC SCALDA</Descrizione>
+                <PrezzoUnitario>0.00</PrezzoUnitario>
+                <PrezzoTotale>0.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <AltriDatiGestionali>
+                    <TipoDato>AswTRiga</TipoDato>
+                    <RiferimentoTesto>Descrittivo #DE#</RiferimentoTesto>
+                </AltriDatiGestionali>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>3</NumeroLinea>
+                <Descrizione>95N48A - - OPERAZIONI SISTEMATICHE DI MANUTENZIONE -</Descrizione>
+                <Quantita>1.0000000</Quantita>
+                <UnitaMisura>h</UnitaMisura>
+                <PrezzoUnitario>59.00000000</PrezzoUnitario>
+                <PrezzoTotale>59.00000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>4</NumeroLinea>
+                <Descrizione>95N17A - SOSTITUZIONE FILTRO PER POLLINE MANUTENZIONE</Descrizione>
+                <Quantita>0.2000000</Quantita>
+                <UnitaMisura>h</UnitaMisura>
+                <PrezzoUnitario>59.00000000</PrezzoUnitario>
+                <PrezzoTotale>11.80000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>5</NumeroLinea>
+                <Descrizione>95N30A - CONTROLLO PH LIQUIDO DI RAFFREDDAMENTO MANUTENZIONE</Descrizione>
+                <Quantita>0.0500000</Quantita>
+                <UnitaMisura>h</UnitaMisura>
+                <PrezzoUnitario>59.00000000</PrezzoUnitario>
+                <PrezzoTotale>2.95000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>6</NumeroLinea>
+                <Descrizione>9DE09A - ESEGUITO OPERAZIONI DI RIPRISTINO PER FINESTRINO</Descrizione>
+                <Quantita>0.9000000</Quantita>
+                <UnitaMisura>H</UnitaMisura>
+                <PrezzoUnitario>59.00000000</PrezzoUnitario>
+                <PrezzoTotale>53.10000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>7</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>02</CodiceTipo>
+                    <CodiceValore>OIL1</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>(MKT) OLIO MOTORE</Descrizione>
+                <Quantita>5.3000000</Quantita>
+                <UnitaMisura>Pz</UnitaMisura>
+                <PrezzoUnitario>23.77924500</PrezzoUnitario>
+                <PrezzoTotale>126.03000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>8</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>20</CodiceTipo>
+                    <CodiceValore>1611909180</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>LIQUIDO LAVACRISTALLO -20°C (1L)</Descrizione>
+                <Quantita>1.0000000</Quantita>
+                <UnitaMisura>Pz</UnitaMisura>
+                <PrezzoUnitario>2.76000000</PrezzoUnitario>
+                <PrezzoTotale>2.76000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>9</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>20</CodiceTipo>
+                    <CodiceValore>1682953780</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>E:FILTRO OLIO PSA</Descrizione>
+                <Quantita>1.0000000</Quantita>
+                <UnitaMisura>Pz</UnitaMisura>
+                <PrezzoUnitario>12.47000000</PrezzoUnitario>
+                <PrezzoTotale>12.47000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>10</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>20</CodiceTipo>
+                    <CodiceValore>0000016488</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>GUARNIZIONE TAPPO CARTER CIL.</Descrizione>
+                <Quantita>1.0000000</Quantita>
+                <UnitaMisura>Pz</UnitaMisura>
+                <PrezzoUnitario>2.71000000</PrezzoUnitario>
+                <PrezzoTotale>2.71000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>11</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>20</CodiceTipo>
+                    <CodiceValore>1609998980</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>E:KIT 2 FILT ABIT ANTIPART PSA</Descrizione>
+                <Quantita>1.0000000</Quantita>
+                <UnitaMisura>Pz</UnitaMisura>
+                <PrezzoUnitario>21.00000000</PrezzoUnitario>
+                <PrezzoTotale>21.00000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>12</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>ZZ</CodiceTipo>
+                    <CodiceValore>IGEN</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>SANIFICAZIONE CON SPRAY</Descrizione>
+                <Quantita>1.0000000</Quantita>
+                <UnitaMisura>PZ</UnitaMisura>
+                <PrezzoUnitario>18.85000000</PrezzoUnitario>
+                <PrezzoTotale>18.85000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>13</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>20</CodiceTipo>
+                    <CodiceValore>1637854880</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>LIQUIDO DI RAFFREDDAMENTO</Descrizione>
+                <Quantita>2.0000000</Quantita>
+                <UnitaMisura>Pz</UnitaMisura>
+                <PrezzoUnitario>7.73000000</PrezzoUnitario>
+                <PrezzoTotale>15.46000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>14</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>20</CodiceTipo>
+                    <CodiceValore>00009345ZN</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>FERMO PANNELLO SPORTELLO</Descrizione>
+                <Quantita>3.0000000</Quantita>
+                <UnitaMisura>Pz</UnitaMisura>
+                <PrezzoUnitario>0.69000000</PrezzoUnitario>
+                <PrezzoTotale>2.07000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>15</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>20</CodiceTipo>
+                    <CodiceValore>00006216E0</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>LAMPADA STOP CENTRALE</Descrizione>
+                <Quantita>1.0000000</Quantita>
+                <UnitaMisura>Pz</UnitaMisura>
+                <PrezzoUnitario>4.13000000</PrezzoUnitario>
+                <PrezzoTotale>4.13000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>16</NumeroLinea>
+                <Descrizione>Aggiunto 2 litri di paraflù per questo non andava aria calda</Descrizione>
+                <PrezzoUnitario>0.00</PrezzoUnitario>
+                <PrezzoTotale>0.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <AltriDatiGestionali>
+                    <TipoDato>AswTRiga</TipoDato>
+                    <RiferimentoTesto>Descrittivo #DE#</RiferimentoTesto>
+                </AltriDatiGestionali>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>17</NumeroLinea>
+                <Descrizione>Trovato bloccato elettronicamente il finestrino</Descrizione>
+                <PrezzoUnitario>0.00</PrezzoUnitario>
+                <PrezzoTotale>0.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <AltriDatiGestionali>
+                    <TipoDato>AswTRiga</TipoDato>
+                    <RiferimentoTesto>Descrittivo #DE#</RiferimentoTesto>
+                </AltriDatiGestionali>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>18</NumeroLinea>
+                <Descrizione> - 3484444566</Descrizione>
+                <PrezzoUnitario>0.00</PrezzoUnitario>
+                <PrezzoTotale>0.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <AltriDatiGestionali>
+                    <TipoDato>AswTRiga</TipoDato>
+                    <RiferimentoTesto>Descrittivo #DE#</RiferimentoTesto>
+                </AltriDatiGestionali>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>19</NumeroLinea>
+                <Descrizione>TLD - TELEASSISTENZA</Descrizione>
+                <PrezzoUnitario>0.00</PrezzoUnitario>
+                <PrezzoTotale>0.00</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <AltriDatiGestionali>
+                    <TipoDato>AswTRiga</TipoDato>
+                    <RiferimentoTesto>Descrittivo #DE#</RiferimentoTesto>
+                </AltriDatiGestionali>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>20</NumeroLinea>
+                <Descrizione>DGN - Collegamento database Casa Madre</Descrizione>
+                <Quantita>1.0000000</Quantita>
+                <UnitaMisura>HF</UnitaMisura>
+                <PrezzoUnitario>20.49000000</PrezzoUnitario>
+                <PrezzoTotale>20.49000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>21</NumeroLinea>
+                <TipoCessionePrestazione>AB</TipoCessionePrestazione>
+                <Descrizione>Abbuoni</Descrizione>
+                <PrezzoUnitario>-0.980</PrezzoUnitario>
+                <PrezzoTotale>-0.980</PrezzoTotale>
+                <AliquotaIVA>0.00</AliquotaIVA>
+                <Natura>N2.2</Natura>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>22</NumeroLinea>
+                <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+                <Descrizione>Spesa Materiale consumo</Descrizione>
+                <Quantita>1.0000000</Quantita>
+                <PrezzoUnitario>2.00000000</PrezzoUnitario>
+                <PrezzoTotale>2.00000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DettaglioLinee>
+                <NumeroLinea>23</NumeroLinea>
+                <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+                <Descrizione>Spesa Smaltimento rifiuti</Descrizione>
+                <Quantita>1.0000000</Quantita>
+                <PrezzoUnitario>5.00000000</PrezzoUnitario>
+                <PrezzoTotale>5.00000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DatiRiepilogo>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <Arrotondamento>0.00</Arrotondamento>
+                <ImponibileImporto>359.82</ImponibileImporto>
+                <Imposta>79.16</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+            </DatiRiepilogo>
+            <DatiRiepilogo>
+                <AliquotaIVA>0.00</AliquotaIVA>
+                <Natura>N2.2</Natura>
+                <Arrotondamento>0.00</Arrotondamento>
+                <ImponibileImporto>-0.98</ImponibileImporto>
+                <Imposta>0.00</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+                <RiferimentoNormativo>Fuori Ambito IVA</RiferimentoNormativo>
+            </DatiRiepilogo>
+        </DatiBeniServizi>
+        <DatiPagamento>
+            <CondizioniPagamento>TP02</CondizioniPagamento>
+            <DettaglioPagamento>
+                <ModalitaPagamento>MP12</ModalitaPagamento>
+                <DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+                <ImportoPagamento>438.00</ImportoPagamento>
+            </DettaglioPagamento>
+        </DatiPagamento>
+    </FatturaElettronicaBody>
+</ns3:FatturaElettronica>

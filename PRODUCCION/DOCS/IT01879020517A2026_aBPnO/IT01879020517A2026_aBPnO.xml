@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01879020517</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>196293</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>04975150238</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>04975150238</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>VALFIORITA SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE POSTUMIA</Indirizzo>
+        <NumeroCivico>73</NumeroCivico>
+        <CAP>37069</CAP>
+        <Comune>VILLAFRANCA DI VERONA</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VLE CARLO FORLANINI, 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-01-20</Data>
+        <Numero>G204</Numero>
+        <ImportoTotaleDocumento>132.60</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>COPERTO</Descrizione>
+        <Quantita>3.000</Quantita>
+        <PrezzoUnitario>2.27273</PrezzoUnitario>
+        <PrezzoTotale>6.81819</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>GAS 0.75 RECOARO  </Descrizione>
+        <Quantita>2.000</Quantita>
+        <PrezzoUnitario>2.45455</PrezzoUnitario>
+        <PrezzoTotale>4.90910</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>AFFETTATI MISTI </Descrizione>
+        <Quantita>1.000</Quantita>
+        <PrezzoUnitario>10.90909</PrezzoUnitario>
+        <PrezzoTotale>10.90909</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <Descrizione>BRUSCHETTA MEDITERRANEA</Descrizione>
+        <Quantita>1.000</Quantita>
+        <PrezzoUnitario>5.90909</PrezzoUnitario>
+        <PrezzoTotale>5.90909</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <Descrizione>TAGL. SCOT. RUCOLAGRANA</Descrizione>
+        <Quantita>3.000</Quantita>
+        <PrezzoUnitario>17.72727</PrezzoUnitario>
+        <PrezzoTotale>53.18181</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <Descrizione>PATATE AL FORNO</Descrizione>
+        <Quantita>2.000</Quantita>
+        <PrezzoUnitario>4.54545</PrezzoUnitario>
+        <PrezzoTotale>9.09090</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <Descrizione>VERDURE MISTE GRIGLIATE</Descrizione>
+        <Quantita>1.000</Quantita>
+        <PrezzoUnitario>5.00000</PrezzoUnitario>
+        <PrezzoTotale>5.00000</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <Descrizione>LUG. FRATI 0.75</Descrizione>
+        <Quantita>1.000</Quantita>
+        <PrezzoUnitario>20.90909</PrezzoUnitario>
+        <PrezzoTotale>20.90909</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <Descrizione>CAFFE MACCHIATO CALDO</Descrizione>
+        <Quantita>2.000</Quantita>
+        <PrezzoUnitario>1.27273</PrezzoUnitario>
+        <PrezzoTotale>2.54546</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>10</NumeroLinea>
+        <Descrizione>CAFFE </Descrizione>
+        <Quantita>1.000</Quantita>
+        <PrezzoUnitario>1.27273</PrezzoUnitario>
+        <PrezzoTotale>1.27273</PrezzoTotale>
+        <AliquotaIVA>10.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>10.00</AliquotaIVA>
+        <ImponibileImporto>120.55</ImponibileImporto>
+        <Imposta>12.05</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP08</ModalitaPagamento>
+        <ImportoPagamento>132.60</ImportoPagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

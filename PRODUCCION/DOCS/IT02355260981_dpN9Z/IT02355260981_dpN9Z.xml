@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturaordinaria_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd ">
+<FatturaElettronicaHeader>
+ <DatiTrasmissione>
+  <IdTrasmittente>
+   <IdPaese>IT</IdPaese>
+   <IdCodice>02355260981</IdCodice>
+</IdTrasmittente>
+  <ProgressivoInvio>dpN9Z</ProgressivoInvio>
+  <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+  <CodiceDestinatario>P59RVA0</CodiceDestinatario><ContattiTrasmittente><Telefono>0309650688</Telefono><Email>abletech@pec.it</Email></ContattiTrasmittente>
+</DatiTrasmissione>
+ <CedentePrestatore>
+  <DatiAnagrafici>
+   <IdFiscaleIVA>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>00728910365</IdCodice>
+</IdFiscaleIVA>
+  <CodiceFiscale>00728910365</CodiceFiscale>
+   <Anagrafica>
+    <Denominazione>TAGLIATI S.R.L.</Denominazione>
+</Anagrafica>
+   <RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+  <Sede>
+   <Indirizzo>Via P. Taruffi, 110</Indirizzo>
+   <CAP>41053</CAP>
+   <Comune>Maranello</Comune>
+   <Provincia>MO</Provincia>
+   <Nazione>IT</Nazione>
+</Sede>
+  <IscrizioneREA>
+   <Ufficio>MO</Ufficio>
+   <NumeroREA>MO00728910365</NumeroREA>
+   <CapitaleSociale>99000.00</CapitaleSociale>
+   <StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+  <Contatti>
+   <Telefono>0536940114</Telefono>
+   <Fax>0536942030</Fax>
+   <Email>info@tagliatisrl.it</Email>
+</Contatti>
+</CedentePrestatore>
+ <CessionarioCommittente>
+  <DatiAnagrafici>
+   <IdFiscaleIVA>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+  <Anagrafica>
+   <Denominazione>ENINTER ITALIA SRL</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+  <Sede>
+   <Indirizzo>VIA CARLO FORLANINI, 71</Indirizzo>
+   <CAP>20024</CAP>
+   <Comune>GARBAGNATE MILANESE</Comune>
+   <Provincia>MI</Provincia>
+   <Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente><TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>02355260981</IdCodice></IdFiscaleIVA><CodiceFiscale>02355260981</CodiceFiscale><Anagrafica><Denominazione>ABLE TECH S.P.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+ <DatiGenerali>
+  <DatiGeneraliDocumento>
+   <TipoDocumento>TD24</TipoDocumento>
+   <Divisa>EUR</Divisa>
+   <Data>2026-01-31</Data>
+   <Numero>F00200</Numero>
+   <ImportoTotaleDocumento>85.44</ImportoTotaleDocumento>
+</DatiGeneraliDocumento>
+  <DatiOrdineAcquisto>
+   <IdDocumento>PO3/01 - MATTEO GIOR</IdDocumento>
+   <Data>2026-01-07</Data>
+   <CodiceCommessaConvenzione>PO3/01 - MATTEO GIORGI</CodiceCommessaConvenzione>
+</DatiOrdineAcquisto>
+  <DatiDDT>
+   <NumeroDDT>58/01BD</NumeroDDT>
+   <DataDDT>2026-01-08</DataDDT>
+</DatiDDT>
+</DatiGenerali>
+ <DatiBeniServizi>
+  <DettaglioLinee>
+   <NumeroLinea>1</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00190152</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>USAU00070004</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>ZAINO PORTAUTENSILI 007 SV ; Saldo   Ns.ordine 10 del 7/01/26 Rif PO3/01 - MATTEO GIORGI del 7/01/26</Descrizione>
+   <Quantita>1.000</Quantita>
+   <UnitaMisura>N </UnitaMisura>
+   <PrezzoUnitario>69.00000</PrezzoUnitario>
+   <PrezzoTotale>69.00</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DettaglioLinee>
+   <NumeroLinea>2</NumeroLinea>
+   <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+   <Descrizione>Spese d'incasso               </Descrizione>
+   <PrezzoUnitario>1.03</PrezzoUnitario>
+   <PrezzoTotale>1.03</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DatiRiepilogo>
+   <AliquotaIVA>22.00</AliquotaIVA>
+   <ImponibileImporto>70.03</ImponibileImporto>
+   <Imposta>15.41</Imposta>
+   <EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+ <DatiPagamento>
+  <CondizioniPagamento>TP02</CondizioniPagamento>
+  <DettaglioPagamento>
+   <ModalitaPagamento>MP12</ModalitaPagamento>
+   <DataScadenzaPagamento>2026-02-28</DataScadenzaPagamento>
+   <ImportoPagamento>85.44</ImportoPagamento>
+   <IstitutoFinanziario>B.POP.DELL'EMILIA ROMAGNA AG.3.MERC.BEST</IstitutoFinanziario>
+   <ABI>05387</ABI>
+   <CAB>12903</CAB>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><FatturaElettronica xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+<FatturaElettronicaHeader xmlns="">
+  <DatiTrasmissione>
+    <IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdTrasmittente>
+    <ProgressivoInvio>042D3</ProgressivoInvio>
+    <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+    <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+  </DatiTrasmissione>
+  <CedentePrestatore>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>11981740159</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>08347260153</CodiceFiscale>
+      <Anagrafica>
+      <Denominazione>TELCAL SRL</Denominazione>
+        <CodEORI>IT11981740159</CodEORI>
+      </Anagrafica>
+      <RegimeFiscale>RF01</RegimeFiscale>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA STEFANO DELLA BELLA 5/7</Indirizzo>
+      <CAP>00133</CAP>
+      <Comune>ROMA</Comune>
+      <Provincia>RM</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+    <IscrizioneREA>
+      <Ufficio>RM</Ufficio>
+      <NumeroREA>1123736</NumeroREA>
+      <CapitaleSociale>100000.00</CapitaleSociale>
+      <SocioUnico>SM</SocioUnico>
+      <StatoLiquidazione>LN</StatoLiquidazione>
+    </IscrizioneREA>
+  </CedentePrestatore>
+  <CessionarioCommittente>
+    <DatiAnagrafici>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01880020126</IdCodice>
+      </IdFiscaleIVA>
+      <CodiceFiscale>01880020126</CodiceFiscale>
+      <Anagrafica>
+        <Denominazione>ENINTER ITALIA SRL</Denominazione>
+        <CodEORI>IT01880020126</CodEORI>
+      </Anagrafica>
+    </DatiAnagrafici>
+    <Sede>
+      <Indirizzo>VIA CARLO FORLANINI 71</Indirizzo>
+      <CAP>20024</CAP>
+      <Comune>GARBAGNATE MILANESE</Comune>
+      <Provincia>MI</Provincia>
+      <Nazione>IT</Nazione>
+    </Sede>
+  </CessionarioCommittente>
+<TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>05006900962</IdCodice></IdFiscaleIVA><CodiceFiscale>05006900962</CodiceFiscale><Anagrafica><Denominazione>Zucchetti S.p.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+<FatturaElettronicaBody xmlns="">
+  <DatiGenerali>
+    <DatiGeneraliDocumento>
+      <TipoDocumento>TD24</TipoDocumento>
+      <Divisa>EUR</Divisa>
+      <Data>2026-02-28</Data>
+      <Numero>3990</Numero>
+      <ImportoTotaleDocumento>293.41</ImportoTotaleDocumento>
+      <Causale>VENDITA</Causale>
+    </DatiGeneraliDocumento>
+    <DatiOrdineAcquisto>
+      <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+      <IdDocumento>0</IdDocumento>
+      <NumItem>10</NumItem>
+    </DatiOrdineAcquisto>
+    <DatiDDT>
+      <NumeroDDT>1056/D</NumeroDDT>
+      <DataDDT>2026-02-11</DataDDT>
+      <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+    </DatiDDT>
+  </DatiGenerali>
+  <DatiBeniServizi>
+    <DettaglioLinee>
+      <NumeroLinea>1</NumeroLinea>
+      <Descrizione>SELETTORE DALDOSS CAVO 1500MM</Descrizione>
+      <Quantita>1.00000000</Quantita>
+      <UnitaMisura>NR</UnitaMisura>
+      <DataInizioPeriodo>2026-02-11</DataInizioPeriodo>
+      <DataFinePeriodo>2026-02-11</DataFinePeriodo>
+      <PrezzoUnitario>370.00000000</PrezzoUnitario>
+      <ScontoMaggiorazione>
+        <Tipo>SC</Tipo>
+        <Percentuale>35.00</Percentuale>
+      </ScontoMaggiorazione>
+      <PrezzoTotale>240.50000000</PrezzoTotale>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <AltriDatiGestionali>
+        <TipoDato>COD_BUS</TipoDato>
+        <RiferimentoTesto>COMM</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>COMM_BUS</TipoDato>
+        <RiferimentoTesto>112109968 - Ordine n° 758/D del 29/01/2026 SELETTORE</RiferimentoTesto>
+      </AltriDatiGestionali>
+      <AltriDatiGestionali>
+        <TipoDato>NUM_ORD</TipoDato>
+        <RiferimentoTesto>2026/758/D</RiferimentoTesto>
+      </AltriDatiGestionali>
+    </DettaglioLinee>
+    <DatiRiepilogo>
+      <AliquotaIVA>22.00</AliquotaIVA>
+      <ImponibileImporto>240.50</ImponibileImporto>
+      <Imposta>52.91</Imposta>
+      <EsigibilitaIVA>I</EsigibilitaIVA>
+      <RiferimentoNormativo>IVA 22%</RiferimentoNormativo>
+    </DatiRiepilogo>
+  </DatiBeniServizi>
+  <DatiPagamento>
+    <CondizioniPagamento>TP02</CondizioniPagamento>
+    <DettaglioPagamento>
+      <ModalitaPagamento>MP12</ModalitaPagamento>
+      <DataRiferimentoTerminiPagamento>2026-02-28</DataRiferimentoTerminiPagamento>
+      <DataScadenzaPagamento>2026-05-31</DataScadenzaPagamento>
+      <ImportoPagamento>293.41</ImportoPagamento>
+      <IstitutoFinanziario>BANCO POPOLARE SOC. COOP. LEGNANO</IstitutoFinanziario>
+      <ABI>05034</ABI>
+      <CAB>20211</CAB>
+    </DettaglioPagamento>
+  </DatiPagamento>
+</FatturaElettronicaBody>
+</FatturaElettronica>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<a:FatturaElettronica versione="FPR12" xmlns:a="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#">
+    <FatturaElettronicaHeader>
+        <DatiTrasmissione>
+            <IdTrasmittente>
+                <IdPaese>IT</IdPaese>
+                <IdCodice>11036210158</IdCodice>
+            </IdTrasmittente>
+            <ProgressivoInvio>00000</ProgressivoInvio>
+            <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+            <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+            <ContattiTrasmittente>
+                <Telefono>02.34536118</Telefono>
+                <Email>metel@metel.it</Email>
+            </ContattiTrasmittente>
+        </DatiTrasmissione>
+        <CedentePrestatore>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>00103730230</IdCodice>
+                </IdFiscaleIVA>
+                <CodiceFiscale>00103730230</CodiceFiscale>
+                <Anagrafica>
+                    <Denominazione>SIMEVIGNUDA SPA</Denominazione>
+                </Anagrafica>
+                <RegimeFiscale>RF01</RegimeFiscale>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>Torricelli</Indirizzo>
+                <NumeroCivico>9</NumeroCivico>
+                <CAP>37135</CAP>
+                <Comune>Verona</Comune>
+                <Provincia>VR</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+            <IscrizioneREA>
+                <Ufficio>VR</Ufficio>
+                <NumeroREA>103946</NumeroREA>
+                <CapitaleSociale>5000040.00</CapitaleSociale>
+                <StatoLiquidazione>LN</StatoLiquidazione>
+            </IscrizioneREA>
+            <Contatti>
+                <Email>simevignuda@gruppocomet.it</Email>
+            </Contatti>
+        </CedentePrestatore>
+        <CessionarioCommittente>
+            <DatiAnagrafici>
+                <IdFiscaleIVA>
+                    <IdPaese>IT</IdPaese>
+                    <IdCodice>01880020126</IdCodice>
+                </IdFiscaleIVA>
+                <Anagrafica>
+                    <Denominazione>ENINTERN ITALIA SRL</Denominazione>
+                </Anagrafica>
+            </DatiAnagrafici>
+            <Sede>
+                <Indirizzo>VIA CARLO FORLANINI, 71</Indirizzo>
+                <CAP>20024</CAP>
+                <Comune>GARBAGNATE MILANESE</Comune>
+                <Provincia>MI</Provincia>
+                <Nazione>IT</Nazione>
+            </Sede>
+        </CessionarioCommittente>
+    </FatturaElettronicaHeader>
+    <FatturaElettronicaBody>
+        <DatiGenerali>
+            <DatiGeneraliDocumento>
+                <TipoDocumento>TD01</TipoDocumento>
+                <Divisa>EUR</Divisa>
+                <Data>2026-02-23</Data>
+                <Numero>603/j1</Numero>
+                <ImportoTotaleDocumento>33.18</ImportoTotaleDocumento>
+                <Causale>Fatt.Ingrosso Accomp.</Causale>
+                <Causale>Codice Cliente: 1301228352</Causale>
+                <Causale>Rif. Interno Nr. 8192 del 23/02/2026</Causale>
+                <Causale>Pagamento: CARTA DI CREDITO per Euro       33,18</Causale>
+                <Causale>Registro RAEE N.:IT08020000001595</Causale>
+                <Causale>Registro Pile e Accumulatori N.:IT18110P00004982</Causale>
+                <Causale>CONTRIBUTO CONAI ASSOLTO SE DOVUTO; </Causale>
+                <Causale>La fattura elettronica e' consultabile e scaricabile o </Causale>
+                <Causale>nella Sua area riservata del sito internet Agenzia Entrate </Causale>
+                <Causale>oppure le verra' recapitata tramite il sistema SDI; </Causale>
+                <Causale>IMPOSTA BOLLO ASSOLTA IN MODO VIRTUALE, OVE DOVUTA, AI SENSI </Causale>
+                <Causale>D.M.17/06/14 </Causale>
+                <Causale>Email: simevignuda@gruppocomet.it</Causale>
+                <Causale>Email PEC: simevignuda@pec.gruppocomet.it</Causale>
+                <Causale>Tel. 0458270827</Causale>
+                <Causale>Filiale: SI01 Via Torricelli, 9</Causale>
+                <Causale>37135 VERONA (VR)</Causale>
+                <Causale>PORTO FRANCO</Causale>
+            </DatiGeneraliDocumento>
+            <DatiOrdineAcquisto>
+                <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+                <IdDocumento>NON INDICATO</IdDocumento>
+            </DatiOrdineAcquisto>
+            <DatiTrasporto>
+                <MezzoTrasporto>Destinatorio </MezzoTrasporto>
+                <NumeroColli>1</NumeroColli>
+                <DataOraRitiro>2026-02-23T12:15:37</DataOraRitiro>
+                <IndirizzoResa>
+                    <Indirizzo>VIALE DEL COMMERCIO, 18</Indirizzo>
+                    <CAP>37064</CAP>
+                    <Comune>POVEGLIANO VERONESE</Comune>
+                    <Provincia>VR</Provincia>
+                    <Nazione>IT</Nazione>
+                </IndirizzoResa>
+            </DatiTrasporto>
+        </DatiGenerali>
+        <DatiBeniServizi>
+            <DettaglioLinee>
+                <NumeroLinea>1</NumeroLinea>
+                <CodiceArticolo>
+                    <CodiceTipo>Codice Interno</CodiceTipo>
+                    <CodiceValore>IDX009384</CodiceValore>
+                </CodiceArticolo>
+                <CodiceArticolo>
+                    <CodiceTipo>Articolo Fornitore</CodiceTipo>
+                    <CodiceValore>101385</CodiceValore>
+                </CodiceArticolo>
+                <Descrizione>LAMPADINA LED GX53 7W</Descrizione>
+                <Quantita>8.00000</Quantita>
+                <UnitaMisura>NR</UnitaMisura>
+                <PrezzoUnitario>3.40000000</PrezzoUnitario>
+                <PrezzoTotale>27.20000000</PrezzoTotale>
+                <AliquotaIVA>22.00</AliquotaIVA>
+            </DettaglioLinee>
+            <DatiRiepilogo>
+                <AliquotaIVA>22.00</AliquotaIVA>
+                <ImponibileImporto>27.20</ImponibileImporto>
+                <Imposta>5.98</Imposta>
+                <EsigibilitaIVA>I</EsigibilitaIVA>
+                <RiferimentoNormativo>IVA 22%</RiferimentoNormativo>
+            </DatiRiepilogo>
+        </DatiBeniServizi>
+    </FatturaElettronicaBody>
+</a:FatturaElettronica>

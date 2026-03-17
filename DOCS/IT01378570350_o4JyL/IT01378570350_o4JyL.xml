@@ -1,0 +1,1672 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?><p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>01378570350</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>3380550061</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>KRRH6B9</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01047170368</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01047170368</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>MONTANARI GIULIO &amp; C. S.R.L.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA BULGARIA, 39/a</Indirizzo>
+        <CAP>41122</CAP>
+        <Comune>MODENA</Comune>
+        <Provincia>MO</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>MO</Ufficio>
+        <NumeroREA>210108</NumeroREA>
+        <CapitaleSociale>520000.00</CapitaleSociale>
+        <SocioUnico>SM</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>059453611</Telefono>
+        <Fax>059315890</Fax>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIALE CARLO FORLANINI 71</Indirizzo>
+        <CAP>20024</CAP>
+        <Comune>GARBAGNATE MILANESE</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-01-29</Data>
+        <Numero>176</Numero>
+        <ImportoTotaleDocumento>12692.03</ImportoTotaleDocumento>
+        <Causale>Contributo Ambientale CONAI assolto</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>17</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>18</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>19</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>20</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>21</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>22</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>23</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>24</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>25</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>26</RiferimentoNumeroLinea>
+        <IdDocumento>159/25</IdDocumento>
+        <Data>2025-12-15</Data>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>27</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>28</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>29</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>30</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>31</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>32</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>33</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>34</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>35</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>36</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>37</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>38</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>39</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>40</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>41</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>42</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>43</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>44</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>45</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>46</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>47</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>48</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>49</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>50</RiferimentoNumeroLinea>
+        <IdDocumento>158/25</IdDocumento>
+        <Data>2025-12-15</Data>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>51</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>52</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>53</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>54</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>55</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>56</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>57</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>58</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>59</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>60</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>61</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>62</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>63</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>64</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>65</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>66</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>67</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>68</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>69</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>70</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>71</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>72</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>73</RiferimentoNumeroLinea>
+        <IdDocumento>176/25</IdDocumento>
+        <Data>2025-12-09</Data>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>74</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>75</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>76</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>77</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>78</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>79</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>80</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>81</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>82</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>83</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>84</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>85</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>86</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>87</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>88</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>89</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>90</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>91</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>92</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>106</RiferimentoNumeroLinea>
+        <IdDocumento>64/25</IdDocumento>
+        <Data>2025-11-25</Data>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>93</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>94</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>95</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>96</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>97</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>98</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>99</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>100</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>101</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>102</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>103</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>104</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>105</RiferimentoNumeroLinea>
+        <IdDocumento>114/25</IdDocumento>
+        <Data>2025-09-29</Data>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>538</NumeroDDT>
+        <DataDDT>2026-01-26</DataDDT>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Riferimenti DDT nr 538 del 26/01/2026</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>ENINTER ITALIA S.R.L. VIA RAZZABONI 130/A 41122 MODENA MO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00010400</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>LIM. NOR MONODIR. DX V1&gt;0.9 M/SCON ASOLE V=0,70M/S, V1=0,89M/S</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>130.00000000</PrezzoUnitario>
+        <PrezzoTotale>130.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AN00000094</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ANTISCARRUCOL. LIM. NOR FISSAGGIOALLA BASE</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>TE00000830</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TENDITORE D.300 - 1 PESO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>70.00000000</PrezzoUnitario>
+        <PrezzoTotale>70.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00000553</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CONTATTO ELETTR."MONTANARI" CMT01A RIARMO AUTOMATICO TIPO T</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>ANTE000000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ANTISCARRUCOLAMENTO TENDITORE</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000151</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZIONE TRASPARENTE TENDITORED.200-300</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000179</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZIONE TRASPARENTE LIMITATORINOR</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>10</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AR09011001</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ARGANO M65 DX ORIZZONTALE</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>746.24000000</PrezzoUnitario>
+        <PrezzoTotale>746.24</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>11</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>VC09391000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VITE CORONA 1/63 M65 R00</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>12</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>D403011811308</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MOTORE AC1 3,0 KW 4P 400V 50Hz180S/H AC1132.12 B9-1 TERM.</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>503.68000000</PrezzoUnitario>
+        <PrezzoTotale>503.68</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>13</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00011063</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>APP.CONTATTO SINGOLO EMS00</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>70.40000000</PrezzoUnitario>
+        <PrezzoTotale>70.40</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>14</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MP24000059</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MOZZO PORTA PUL. D_240 PER M65</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>15</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>VS00000092</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VOLANO SUPPLEM. INTEGR. IN 0.2 R01</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>73.60000000</PrezzoUnitario>
+        <PrezzoTotale>73.60</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>16</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>OL00001255</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>OLIO SINT. PAO M65 LT. 2</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>28.16000000</PrezzoUnitario>
+        <PrezzoTotale>28.16</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>17</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AV73S00000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TARGHETTA ARGANO + TARGHETTA OLIOSINTETICO PAO (I/EN)</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>18</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>CF00018417</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TELAIO BASSO IN LAMIERA DX-SX MLAPER M73//M75//M68/M76/M65 COMPLETO DI IMBALLO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>208.00000000</PrezzoUnitario>
+        <PrezzoTotale>208.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>19</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>BU00000059</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>BULLONERIA FISSAGGIO M65/M65B 2POS.A TELAIO LAMIERA VITE L=100mm</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>20</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000460</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZ. PER M65 ORIZZ/VERT DXSU TELAIO BASSO STD MLA</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>124.80000000</PrezzoUnitario>
+        <PrezzoTotale>124.80</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>21</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AN65000005</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DOPPIO ANTISCARRUCOLAMENTO M65D&gt;=360 a &lt;=600 F&lt;=80</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>14.08000000</PrezzoUnitario>
+        <PrezzoTotale>14.08</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>22</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>ICARCA0M7X02</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CARTONE ALTO + PALLET M65-M73-M75 DIM. EST. 114X58 H85 CM</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>45.00000000</PrezzoUnitario>
+        <PrezzoTotale>45.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>23</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MA04020061</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MAGNETE EMS00 R03 60V M65</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>24</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>P58055903490010</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PUL.TRAZ.580 4X9 P=17 CI 35/105GR. F=80 D240</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>193.92000000</PrezzoUnitario>
+        <PrezzoTotale>193.92</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>25</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>TAMP000000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SET TAMPONI IN GOMMA ROTONDI (NR.4) Ø110 STELO M14 COMPLETO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>28.16000000</PrezzoUnitario>
+        <PrezzoTotale>28.16</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>26</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>KITSOSTGAN00000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>KIT SOSTITUZIONE GANASCE M65BREMSKERL 4500</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>27</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00010500</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>LIM. NOR MONODIR. SX V1&gt;0.9 M/SCON ASOLE V=0,70M/S, V1=0,89M/S</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>130.00000000</PrezzoUnitario>
+        <PrezzoTotale>130.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>28</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AN00000094</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ANTISCARRUCOL. LIM. NOR FISSAGGIOALLA BASE</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>29</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>TE00000830</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TENDITORE D.300 - 1 PESO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>70.00000000</PrezzoUnitario>
+        <PrezzoTotale>70.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>30</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00000553</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CONTATTO ELETTR."MONTANARI" CMT01A RIARMO AUTOMATICO TIPO T</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>31</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>ANTE000000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ANTISCARRUCOLAMENTO TENDITORE</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>32</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000151</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZIONE TRASPARENTE TENDITORED.200-300</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>33</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000179</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZIONE TRASPARENTE LIMITATORINOR</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>34</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AR09011001</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ARGANO M65 DX ORIZZONTALE</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>746.24000000</PrezzoUnitario>
+        <PrezzoTotale>746.24</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>35</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>VC09391000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VITE CORONA 1/63 M65 R00</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>36</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>D403011811308</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MOTORE AC1 3,0 KW 4P 400V 50Hz180S/H AC1132.12 B9-1 TERM.</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>503.68000000</PrezzoUnitario>
+        <PrezzoTotale>503.68</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>37</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00011063</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>APP.CONTATTO SINGOLO EMS00</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>70.40000000</PrezzoUnitario>
+        <PrezzoTotale>70.40</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>38</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MP24000059</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MOZZO PORTA PUL. D_240 PER M65</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>39</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>VS00000092</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VOLANO SUPPLEM. INTEGR. IN 0.2 R01</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>73.60000000</PrezzoUnitario>
+        <PrezzoTotale>73.60</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>40</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>OL00001255</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>OLIO SINT. PAO M65 LT. 2</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>28.16000000</PrezzoUnitario>
+        <PrezzoTotale>28.16</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>41</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AV73S00000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TARGHETTA ARGANO + TARGHETTA OLIOSINTETICO PAO (I/EN)</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>42</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>CF00018417</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TELAIO BASSO IN LAMIERA DX-SX MLAPER M73//M75//M68/M76/M65 COMPLETO DI IMBALLO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>208.00000000</PrezzoUnitario>
+        <PrezzoTotale>208.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>43</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>BU00000059</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>BULLONERIA FISSAGGIO M65/M65B 2POS.A TELAIO LAMIERA VITE L=100mm</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>44</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000460</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZ. PER M65 ORIZZ/VERT DXSU TELAIO BASSO STD MLA</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>124.80000000</PrezzoUnitario>
+        <PrezzoTotale>124.80</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>45</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AN65000005</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DOPPIO ANTISCARRUCOLAMENTO M65D&gt;=360 a &lt;=600 F&lt;=80</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>14.08000000</PrezzoUnitario>
+        <PrezzoTotale>14.08</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>46</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>ICARCA0M7X02</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CARTONE ALTO + PALLET M65-M73-M75 DIM. EST. 114X58 H85 CM</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>45.00000000</PrezzoUnitario>
+        <PrezzoTotale>45.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>47</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MA04020061</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MAGNETE EMS00 R03 60V M65</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>48</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>P58055903490010</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PUL.TRAZ.580 4X9 P=17 CI 35/105GR. F=80 D240</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>193.92000000</PrezzoUnitario>
+        <PrezzoTotale>193.92</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>49</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>TAMP000000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SET TAMPONI IN GOMMA ROTONDI (NR.4) Ø110 STELO M14 COMPLETO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>28.16000000</PrezzoUnitario>
+        <PrezzoTotale>28.16</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>50</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>KITSOSTGAN00000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>KIT SOSTITUZIONE GANASCE M65BREMSKERL 4500</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>51</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00010400</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>LIM. NOR MONODIR. DX V1&gt;0.9 M/SCON ASOLE V=0,82M/S</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>120.00000000</PrezzoUnitario>
+        <PrezzoTotale>120.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>52</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AN00000094</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ANTISCARRUCOL. LIM. NOR FISSAGGIOALLA BASE</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>53</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000179</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZIONE TRASPARENTE LIMITATORINOR</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>54</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>TE00000830</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TENDITORE D.300 - 1 PESO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>70.00000000</PrezzoUnitario>
+        <PrezzoTotale>70.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>55</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00000553</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CONTATTO ELETTR."MONTANARI" CMT01A RIARMO AUTOMATICO TIPO T</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>56</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>ANTE000000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ANTISCARRUCOLAMENTO TENDITORE</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>57</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000151</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZIONE TRASPARENTE TENDITORED.200-300</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>58</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AR01011560</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ARGANO M73 DX R55</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>862.54000000</PrezzoUnitario>
+        <PrezzoTotale>862.54</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>59</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>VC01041023</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VITE CORONA 1/52 M73 R05</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>60</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>D404012418508</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MOTORE VTF 4,0 KW 4P 380/415V 50Hz240S/H VTF132.15 B9-1 TERM.</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>449.57000000</PrezzoUnitario>
+        <PrezzoTotale>449.57</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>61</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00011063</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>APP.CONTATTO SINGOLO EMS00</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>67.10000000</PrezzoUnitario>
+        <PrezzoTotale>67.10</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>62</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MP24000014</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MOZZO PORTA PUL. D_240 PER M68-M71-M73-M75-M76 R03- M83AL</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>63</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>VS00000090</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VOLANO SUPPLEM. IN 0 D40 CONICO R01</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>56.73000000</PrezzoUnitario>
+        <PrezzoTotale>56.73</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>64</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>OL00000010</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>OLIO MINERALE M73/M76 LT. 3</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>27.45000000</PrezzoUnitario>
+        <PrezzoTotale>27.45</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>65</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AV73000000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TARGHETTA ARGANO + TARGHETTA OLIOMINERALE (I/EN)</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>66</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>CF00018417</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TELAIO BASSO IN LAMIERA DX-SX MLAPER M73//M75//M68/M76/M65 COMPLETO DI IMBALLO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>198.25000000</PrezzoUnitario>
+        <PrezzoTotale>198.25</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>67</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>BU00000033</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>BULLON. FISSAGGIO M73/M75/M83/M76S/PENTA830 A TELAIO IN LAMIERA</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>68</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>TAMP000000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SET TAMPONI IN GOMMA ROTONDI (NR.4) Ø110 STELO M14 COMPLETO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>26.84000000</PrezzoUnitario>
+        <PrezzoTotale>26.84</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>69</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AN73000CPS</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DOPPIO ANTISCAR. M73/68/75/76/83/85D&lt;=600 F&gt;=60 a &lt;=115</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>13.42000000</PrezzoUnitario>
+        <PrezzoTotale>13.42</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>70</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>CP73758385</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>COPERCHIO PORTABOCCOLAM73/75/83/85</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>71</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>ICARCA0M7X02</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CARTONE ALTO + PALLET M65-M73-M75 DIM. EST. 114X58 H85 CM</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>45.00000000</PrezzoUnitario>
+        <PrezzoTotale>45.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>72</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MA04020000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MAGNETE EMS00 R03 60V M73/76/83</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>73</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>P60055903490010</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PUL.TRAZ.600 4X9 P=17 CI 35/105GR. F=80 D240</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>217.16000000</PrezzoUnitario>
+        <PrezzoTotale>217.16</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>74</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00010500</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>LIM. NOR MONODIR. SX V1&gt;0.9 M/SCON ASOLE V=0,63M/S, V1=0,81M/S</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>130.00000000</PrezzoUnitario>
+        <PrezzoTotale>130.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>75</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>TE00000830</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TENDITORE D.300 - 1 PESO</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>70.00000000</PrezzoUnitario>
+        <PrezzoTotale>70.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>76</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00000553</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CONTATTO ELETTR."MONTANARI" CMT01A RIARMO AUTOMATICO TIPO T</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>77</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>ANTE000000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ANTISCARRUCOLAMENTO TENDITORE</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>78</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000151</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZIONE TRASPARENTE TENDITORED.200-300</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>79</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AL01011560</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ARGANO M73 SX R55</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>820.12000000</PrezzoUnitario>
+        <PrezzoTotale>820.12</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>80</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>VC01251023</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VITE CORONA 1/75 M73 R05</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>81</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>D403012418508</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MOTORE VTF 3,0 KW 4P 380/415V 50HZ240S/H VTF132.15R B9-1 TERM.</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>407.16000000</PrezzoUnitario>
+        <PrezzoTotale>407.16</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>82</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00011063</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>APP.CONTATTO SINGOLO EMS00</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>63.80000000</PrezzoUnitario>
+        <PrezzoTotale>63.80</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>83</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MP24000014</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MOZZO PORTA PUL. D_240 PER M68-M71-M73-M75-M76 R03- M83AL</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>84</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>VS00000090</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VOLANO SUPPLEM. IN 0 D40 CONICO R01</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>53.94000000</PrezzoUnitario>
+        <PrezzoTotale>53.94</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>85</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>OL00000010</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>OLIO MINERALE M73/M76 LT. 3</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>26.10000000</PrezzoUnitario>
+        <PrezzoTotale>26.10</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>86</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AV73000000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TARGHETTA ARGANO + TARGHETTA OLIOMINERALE (I/EN)</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>87</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000127</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZ. TELAIO LAMIERA M73/M75 SXMLA</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>113.10000000</PrezzoUnitario>
+        <PrezzoTotale>113.10</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>88</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AN73000CPS</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DOPPIO ANTISCAR. M73/68/75/76/83/85D&lt;=600 F&gt;=60 a &lt;=115</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>12.76000000</PrezzoUnitario>
+        <PrezzoTotale>12.76</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>89</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>CP73758385</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>COPERCHIO PORTABOCCOLAM73/75/83/85</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>90</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>ICARCA0M7X02</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CARTONE ALTO + PALLET M65-M73-M75 DIM. EST. 114X58 H85 CM</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>45.00000000</PrezzoUnitario>
+        <PrezzoTotale>45.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>91</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MA04020000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MAGNETE EMS00 R03 60V M73/76/83</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>92</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>P60052C03290010</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PUL.TRAZ.600 2X11 P=17 CI 35/105GR. F=60 D240</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>204.74000000</PrezzoUnitario>
+        <PrezzoTotale>204.74</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>93</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AL09011001</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>ARGANO M65 SX ORIZZONTALE</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>746.24000000</PrezzoUnitario>
+        <PrezzoTotale>746.24</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>94</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>VC09391000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VITE CORONA 1/63 M65 R00</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>95</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>D403012418508</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MOTORE VTF 3,0 KW 4P 380/415V 50HZ240S/H VTF132.15R B9-1 TERM.</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>449.28000000</PrezzoUnitario>
+        <PrezzoTotale>449.28</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>96</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AC00011063</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>APP.CONTATTO SINGOLO EMS00</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>70.40000000</PrezzoUnitario>
+        <PrezzoTotale>70.40</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>97</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MP24000059</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MOZZO PORTA PUL. D_240 PER M65</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>98</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>VS00000091</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>VOLANO SUPPLEM. INTEGR. IN 0.1 R01</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>64.64000000</PrezzoUnitario>
+        <PrezzoTotale>64.64</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>99</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>OL00001255</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>OLIO SINT. PAO M65 LT. 2</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>28.16000000</PrezzoUnitario>
+        <PrezzoTotale>28.16</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>100</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AV73S00000</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>TARGHETTA ARGANO + TARGHETTA OLIOSINTETICO PAO (I/EN)</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>101</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>PE00000461</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PROTEZ. PER M65 ORIZZ/VERT SXSU TELAIO BASSO STD MLA</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>124.80000000</PrezzoUnitario>
+        <PrezzoTotale>124.80</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>102</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>AN65000005</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DOPPIO ANTISCARRUCOLAMENTO M65D&gt;=360 a &lt;=600 F&lt;=80</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>14.08000000</PrezzoUnitario>
+        <PrezzoTotale>14.08</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>103</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>ICARCA0M7X02</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CARTONE ALTO + PALLET M65-M73-M75 DIM. EST. 114X58 H85 CM</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>45.00000000</PrezzoUnitario>
+        <PrezzoTotale>45.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>104</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>P60055903490010</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PUL.TRAZ.600 4X9 P=17 CI 35/105GR. F=80 D240</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>227.84000000</PrezzoUnitario>
+        <PrezzoTotale>227.84</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>105</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>MA04040061</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MAGNETE EMS00 R03 110V M65</Descrizione>
+        <Quantita>1.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>106</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>I</CodiceTipo>
+          <CodiceValore>ICARC0PAR103</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CARTONE + PALLET X PARTI/ACCESSORI64x46x59cm</Descrizione>
+        <Quantita>4.000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>15.00000000</PrezzoUnitario>
+        <PrezzoTotale>60.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>10403.30</ImponibileImporto>
+        <Imposta>2288.73</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP01</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+        <ImportoPagamento>6346.01</ImportoPagamento>
+        <IstitutoFinanziario>BANCA POPOLARE DELL EMILIA ROMAGNA B.CA POP.EMILIA-MODENA AG. 3</IstitutoFinanziario>
+        <IBAN>IT03G0538712903000003746615</IBAN>
+        <ABI>05387</ABI>
+        <CAB>12903</CAB>
+        <CodicePagamento>RIC.BANC.  90/120 GIORNI F.M.</CodicePagamento>
+      </DettaglioPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-05-31</DataScadenzaPagamento>
+        <ImportoPagamento>6346.02</ImportoPagamento>
+        <IstitutoFinanziario>BANCA POPOLARE DELL EMILIA ROMAGNA B.CA POP.EMILIA-MODENA AG. 3</IstitutoFinanziario>
+        <IBAN>IT03G0538712903000003746615</IBAN>
+        <ABI>05387</ABI>
+        <CAB>12903</CAB>
+        <CodicePagamento>RIC.BANC.  90/120 GIORNI F.M.</CodicePagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+<ds:Signature Id="Signer-T-1770123182660"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2006/12/xml-c14n11"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="r-doc-Signer-T-1770123182660" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><XPath xmlns="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</XPath></ds:Transform></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>x6dK0aGx7TvVStkco8Q9KnmRKiLqeN9LptnBQOwaoAM=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signer-T-1770123182660"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>ccb0JaaTD1xq8VWJ8W/oiLYaT/iG/cciZeua65A9/XY=</ds:DigestValue></ds:Reference><ds:Reference Id="r-keyinfo-Signer-T-1770123182660" URI="#KeyInfo-Signer-T-1770123182660"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>NQ5baD35nJ3rsYJYg3wAPIsKEoG43oDzXwHPDn2dedY=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-Signer-T-1770123182660">NCAdlZDeAoS0+Am0sR1XbSjbuaf5jhUoobSrh4piqIG26v2rs7ZLpl19xbxhUeQKyPNq0ttVaNh/
+boBGMkRQDsQcjCyekDIf9J80aVV5TMs+89BR/Zq3irqw2yl3kqzhMTFaMz6UTWdUyJk2HnpH39kR
+OwviWjZUQDrxKI5Y3825vxdoAvhfjPe/zxcLqB7s1VSKrEe11tMixSdExlD+QD6qVToh1jYS1RUt
+d7WxW7oGe4mM2Xr5/fMJK1M8bKd6JW5yQnrOiNSu2ZQ4HD5YziShrTWj702vRdlPekkLqMsAC0Sj
+EF7ApDFZTf09FEWUpUjb6GZSHZq3rRNQUPToqg==</ds:SignatureValue><ds:KeyInfo Id="KeyInfo-Signer-T-1770123182660"><ds:X509Data><ds:X509Certificate>MIIJUTCCBzmgAwIBAgIQWO2Mor6hMhGuAdEhS5+iuzANBgkqhkiG9w0BAQsFADCBsjELMAkGA1UE
+BhMCSVQxDzANBgNVBAcMBkFyZXp6bzEYMBYGA1UECgwPQXJ1YmFQRUMgUy5wLkEuMRowGAYDVQRh
+DBFWQVRJVC0wMTg3OTAyMDUxNzEpMCcGA1UECwwgUXVhbGlmaWVkIFRydXN0IFNlcnZpY2UgUHJv
+dmlkZXIxMTAvBgNVBAMMKEFydWJhUEVDIEVVIFF1YWxpZmllZCBDZXJ0aWZpY2F0ZXMgQ0EgRzEw
+HhcNMjUwMzIxMDIwMDMzWhcNMjgwMzIxMDIwMDMzWjCBizELMAkGA1UEBhMCSVQxDzANBgNVBAQM
+BlRPU0NISTERMA8GA1UEKgwIU1RFRkFOSUExHzAdBgNVBAUTFlRJTklULVRTQ1NGTjY5QjQ3RjI1
+N0MxGDAWBgNVBAMMD1NURUZBTklBIFRPU0NISTEdMBsGA1UELhMUV1NSRUYtNzg1MjYzNzI5NTM3
+MDUwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDf9jQOgpYIsKj0tdxRBpIzBxiSIr+e
+Y5tA+p21pzZZlgrIZ5ZZuuojClvxKA0P5pJlZYloOMo+zjCHgmM8iixKEiQl5hbpg65qwcDshfj1
+GO/8g8yh08wAavu4V1hvzaMwET1cCXBF/hsd3VrU5uKWrp/UTZELc+oE7ZoBiaEQoLETmDcWu8Ad
+FN0NIiQiI6NNLoRDIbEAb4ZWao67LUIh5uxdGpB9dA3Ph1PWV10p3R9IjI9sBZA4VyCBA6fDeZNR
+kQoRRiAKwy2BNGo/oxjgwVIk5rfR567g4S9l49bmmC1LllqdLtjSKr3dSDQ+G/51B6lhZVW3Zf6X
+B2QmghePAgMBAAGjggSGMIIEgjAfBgNVHSMEGDAWgBTGbzuFe9EmsXiaQqQlaQz2/3qgZzB/Bggr
+BgEFBQcBAQRzMHEwOAYIKwYBBQUHMAKGLGh0dHA6Ly9jYWNlcnQucGVjLml0L2NlcnRzL2FydWJh
+cGVjLWVpZGFzLWcxMDUGCCsGAQUFBzABhilodHRwOi8vb2NzcDAxLnBlYy5pdC92YS9hcnViYXBl
+Yy1laWRhcy1nMTAbBgNVHRIEFDASgRBpbmZvQGFydWJhcGVjLml0MIICjwYDVR0gBIIChjCCAoIw
+CQYHBACL7EABAjCCAmsGCysGAQQBgegtAQcCMIICWjBBBggrBgEFBQcCARY1aHR0cHM6Ly93d3cu
+cGVjLml0L3JlcG9zaXRvcnkvYXJ1YmFwZWMtcXVhbGlmLWNwcy5wZGYwga8GCCsGAQUFBwICMIGi
+DIGfSWwgcHJlc2VudGUgY2VydGlmaWNhdG8gw6ggdmFsaWRvIHNvbG8gcGVyIGZpcm1lIGFwcG9z
+dGUgY29uIHByb2NlZHVyYSBhdXRvbWF0aWNhLiBUaGUgY2VydGlmaWNhdGUgbWF5IG9ubHkgYmUg
+dXNlZCBmb3IgdW5hdHRlbmRlZC9hdXRvbWF0aWMgZGlnaXRhbCBzaWduYXR1cmUuMIG6BggrBgEF
+BQcCAjCBrQyBqlF1ZXN0byBjZXJ0aWZpY2F0byDDqCB1dGlsaXp6YWJpbGUgc29sdGFudG8gcGVy
+IGF0dGVzdGFyZSBsJ2lkZW50aXTDoCBkZWkgc29nZ2V0dGkgY2hlIHNvdHRvc2NyaXZvbm8gbW9k
+dWxpIGUgZG9jdW1lbnRpIHRyYW1pdGUgaWwgc2Vydml6aW8gZGkgSW50ZXJuZXQgQmFua2luZyBk
+aSBDcmVkZW0uMIGlBggrBgEFBQcCAjCBmAyBlVRoaXMgY2VydGlmaWNhdGUgY2FuIG9ubHkgYmUg
+dXNlZCB0byBjZXJ0aWZ5IHRoZSBpZGVudGl0eSBvZiB0aGUgcGVyc29ucyB3aG8gc3Vic2NyaWJl
+IGZvcm1zIGFuZCBkb2N1bWVudHMgdGhyb3VnaCBDcmVkZW0ncyBJbnRlcm5ldCBCYW5raW5nIHNl
+cnZpY2UuMAYGBCtMEAYwgb8GCCsGAQUFBwEDBIGyMIGvMAgGBgQAjkYBATALBgYEAI5GAQMCARQw
+CAYGBACORgEEMIGLBgYEAI5GAQUwgYAwPhY4aHR0cHM6Ly93d3cucGVjLml0L3JlcG9zaXRvcnkv
+YXJ1YmFwZWMtcXVhbGlmLXBkcy1pdC5wZGYTAml0MD4WOGh0dHBzOi8vd3d3LnBlYy5pdC9yZXBv
+c2l0b3J5L2FydWJhcGVjLXF1YWxpZi1wZHMtZW4ucGRmEwJlbjA9BgNVHR8ENjA0MDKgMKAuhixo
+dHRwOi8vY3JsMDEucGVjLml0L3ZhL2FydWJhcGVjLWVpZGFzLWcxL2NybDAdBgNVHQ4EFgQU34OX
+j7TOFIo6LgVY4eRfQmOu78kwDgYDVR0PAQH/BAQDAgZAMA0GCSqGSIb3DQEBCwUAA4ICAQCPlTgV
+zd90H0zn60z/zp7REg2xy1OR8jdj8XoB0xePWm8pdojC2bShwcpXiNYsNodK7ch/BPRlLG98jgqQ
+rlb9RTxFPY7Wi8PbivgDAY7WAels5D4u9j5xP1ngoAqe7dM2pQmUfUNPecmv/rdJwB2TvV4e8dEU
+9/T39uafPE2WQkPPN6sV8LPw/ALj1ie9oth1QUb3cW+YiusnSSQzY3scnzd+rSkjcZ/h5HVYu78f
+EFEb+nmz6RitSm4nspIzEtMhZFKLSX+M4y5gBrzLlcjdVhC/I1xcccujicl3TDEMgj+PuuT0W5BQ
+D7iXdz6GG6IBwcrmMqNrgjsAXjerufNiJ7X5kHH09N/V6SoXweyiZzMxPRsYlxsr32+AweayeTCo
+1qbw8KL3eepWPwEYUAVmpiszeghNKY2iLv8aVLDcf4Qc0MrPQUV3r+VqUtkB1rFOnin1VP+86JxK
+I+D1MNd2YMkdGoTY9yAKnLADPAkwZoo91+0P7pZXcbsnjsCaxZ1z0Eu5wB2z2pvDNdP1CRpzkbGv
+ezpsJhtQ24sOWI+9l+CvosGDLzuf72mvQGLNCLPfVGD4jwbym0qHKJtVhzeeeu2LIzqFdgHzlW1i
+g3xNllzIj/8pnriRxDOWUrMupCvP/Ka1qhFr69IbCFjuGXWwl0PKsHOi3pX6jertuUqxnw==</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#Signer-T-1770123182660">
+		<xades:SignedProperties Id="SignedProperties-Signer-T-1770123182660">
+			<xades:SignedSignatureProperties>
+				<xades:SigningTime>2026-02-03T13:53:02+01:00</xades:SigningTime>
+				<xades:SigningCertificate>
+					<xades:Cert>
+						<xades:CertDigest>
+							<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+							<ds:DigestValue>9t0yAg4KJUHpvmUoRvVdwaCX8UjVLd6ElirtAL958fo=</ds:DigestValue>
+						</xades:CertDigest>
+						<xades:IssuerSerial><ds:X509IssuerName>CN=ArubaPEC EU Qualified Certificates CA G1,OU=Qualified Trust Service Provider,2.5.4.97=#0c1156415449542d3031383739303230353137,O=ArubaPEC S.p.A.,L=Arezzo,C=IT</ds:X509IssuerName><ds:X509SerialNumber>118205490415849214875649635572663689915</ds:X509SerialNumber></xades:IssuerSerial>
+					</xades:Cert>
+				</xades:SigningCertificate>
+			</xades:SignedSignatureProperties>
+		
+			<xades:SignedDataObjectProperties>
+				<xades:DataObjectFormat ObjectReference="#r-doc-Signer-T-1770123182660">
+					<xades:MimeType>text/xml</xades:MimeType>
+				</xades:DataObjectFormat>
+			
+				<xades:DataObjectFormat ObjectReference="#r-keyinfo-Signer-T-1770123182660">
+					<xades:MimeType>text/xml</xades:MimeType>
+				</xades:DataObjectFormat>
+			</xades:SignedDataObjectProperties>
+		</xades:SignedProperties>
+	</xades:QualifyingProperties></ds:Object></ds:Signature></p:FatturaElettronica>

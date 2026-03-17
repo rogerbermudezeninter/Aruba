@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><FatturaElettronica xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" versione="FPR12">
+<FatturaElettronicaHeader xmlns="">
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>07945211006</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>00001</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+<ContattiTrasmittente>
+<Telefono xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">02/99028054</Telefono>
+<Email xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">virginiapalace@legalmail.it</Email>
+</ContattiTrasmittente>
+<PECDestinatario>gp@pec.gpelevatori.it</PECDestinatario>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>03525330969</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>03525330969</CodiceFiscale>
+<Anagrafica>
+<Denominazione>VIRGINIA PALACE HOTEL S.R.L.</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<Indirizzo>Via Montenero, 127</Indirizzo>
+<CAP>20024</CAP>
+<Comune>Garbagnate Milanese</Comune>
+<Provincia>MI</Provincia>
+<Nazione>IT</Nazione>
+</Sede>
+<IscrizioneREA xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<Ufficio>MI</Ufficio>
+<NumeroREA>1681529</NumeroREA>
+<StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>02187010232</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>02187010232</CodiceFiscale>
+<Anagrafica>
+<Denominazione>GP ELEVATORI S.R.L.</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<Indirizzo>Viale del Commercio, 18</Indirizzo>
+<CAP>37064</CAP>
+<Comune>Povegliano Veronese</Comune>
+<Provincia>VR</Provincia>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente>
+<TerzoIntermediarioOSoggettoEmittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>07945211006</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>InfoCert S.p.A.</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+</TerzoIntermediarioOSoggettoEmittente>
+<SoggettoEmittente>TZ</SoggettoEmittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody xmlns="">
+<DatiGenerali xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<DatiGeneraliDocumento>
+<TipoDocumento>TD01</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2025-03-19</Data>
+<Numero>606VPH</Numero>
+<ImportoTotaleDocumento>220.00</ImportoTotaleDocumento>
+<Causale>Sogg. dal 18/03/25 al 19/03/25  N.pren. 00057704 Camera 314  Ospiti 1</Causale>
+</DatiGeneraliDocumento>
+</DatiGenerali>
+<DatiBeniServizi xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<Descrizione>PERNOTTAMENTO (B/B)</Descrizione>
+<Quantita>1.00000000</Quantita>
+<PrezzoUnitario>100.00000000</PrezzoUnitario>
+<PrezzoTotale>100.00000000</PrezzoTotale>
+<AliquotaIVA>10.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>2</NumeroLinea>
+<Descrizione>POLICANTE VALENTINO</Descrizione>
+<Quantita>1.00000000</Quantita>
+<PrezzoUnitario>0.00000000</PrezzoUnitario>
+<PrezzoTotale>0.00000000</PrezzoTotale>
+<AliquotaIVA>10.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>3</NumeroLinea>
+<Descrizione>PERNOTTAMENTO (B/B)</Descrizione>
+<Quantita>1.00000000</Quantita>
+<PrezzoUnitario>100.00000000</PrezzoUnitario>
+<PrezzoTotale>100.00000000</PrezzoTotale>
+<AliquotaIVA>10.00</AliquotaIVA>
+</DettaglioLinee>
+<DettaglioLinee>
+<NumeroLinea>4</NumeroLinea>
+<Descrizione>CARLETTINI MARCO</Descrizione>
+<Quantita>1.00000000</Quantita>
+<PrezzoUnitario>0.00000000</PrezzoUnitario>
+<PrezzoTotale>0.00000000</PrezzoTotale>
+<AliquotaIVA>10.00</AliquotaIVA>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>10.00</AliquotaIVA>
+<ImponibileImporto>200.00</ImponibileImporto>
+<Imposta>20.00</Imposta>
+<EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+<DatiPagamento xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<CondizioniPagamento>TP02</CondizioniPagamento>
+<DettaglioPagamento>
+<ModalitaPagamento>MP08</ModalitaPagamento>
+<DataScadenzaPagamento>2025-03-19</DataScadenzaPagamento>
+<ImportoPagamento>220.00</ImportoPagamento>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+<ds:Signature Id="id-11e464b99b25f9f695a1a60881e3dcd1"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="r-id-11e464b99b25f9f695a1a60881e3dcd1-1" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2002/06/xmldsig-filter2"><dsig-filter2:XPath xmlns:dsig-filter2="http://www.w3.org/2002/06/xmldsig-filter2" Filter="subtract">/descendant::ds:Signature</dsig-filter2:XPath></ds:Transform><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>hwRUtk77bUTEj4p88L15jf16n5LT30V6tgWSuxPJ6RA=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xades-id-11e464b99b25f9f695a1a60881e3dcd1"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>arpSDaJYq9omE6F0Xz68rpCR2X6BheENznXEfd3Miv0=</ds:DigestValue></ds:Reference><ds:Reference URI="#keyInfo-id-11e464b99b25f9f695a1a60881e3dcd1"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Zvrgc/xpQw+dJ6K+niTEqxr/nD24mQPEejavMdrvkXc=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="value-id-11e464b99b25f9f695a1a60881e3dcd1">BfplaOSwgB9IhNgePj70i6JyKAo+XnheJStD6rGZUJqo+DPHLw00s4yaqCOQobNXSY1+PtTAZ+l2nI1Cp4cJ8cswJWc5fXuDZMssJ2Lv6AEiRPzUIx1Np7dbZaVYqW2ah3zKsWaeodbG2FEDL1dLNVIW39Qg5CJAatTqfPgtJDtRdcI2KrNRmd7kC8KVh9Z/gEf1xHOAIRTcwWQFa7ud+mptHdhti1POMrgPEvtiY1nEXoicJ+ZOucDmfSy6XrDcu6XqyP1yccTwgH7WuYlUbfyhvNGaJRKIV0SBLDfk5ruMzW3Lv3PIQyEYwOvBrjLIilwfZP8AJjGtlrfPLtwO9Q==</ds:SignatureValue><ds:KeyInfo Id="keyInfo-id-11e464b99b25f9f695a1a60881e3dcd1"><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#id-11e464b99b25f9f695a1a60881e3dcd1"><xades:SignedProperties Id="xades-id-11e464b99b25f9f695a1a60881e3dcd1"><xades:SignedSignatureProperties><xades:SigningTime>2025-03-19T12:55:39Z</xades:SigningTime><xades:SigningCertificateV2><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>4spyPoF1TsiVsNZApEhZvclrGbfcHYZC1qACTPVHjL4=</ds:DigestValue></xades:CertDigest><xades:IssuerSerialV2>MIGUMIGLpIGIMIGFMQswCQYDVQQGEwJJVDEVMBMGA1UECgwMSU5GT0NFUlQgU1BBMSIwIAYDVQQLDBlDZXJ0aWZpY2F0b3JlIEFjY3JlZGl0YXRvMRQwEgYDVQQFEwswNzk0NTIxMTAwNjElMCMGA1UEAwwcSW5mb0NlcnQgRmlybWEgUXVhbGlmaWNhdGEgMgIEAW3/7A==</xades:IssuerSerialV2></xades:Cert></xades:SigningCertificateV2></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#r-id-11e464b99b25f9f695a1a60881e3dcd1-1"><xades:MimeType>application/octet-stream</xades:MimeType></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FatturaElettronica>

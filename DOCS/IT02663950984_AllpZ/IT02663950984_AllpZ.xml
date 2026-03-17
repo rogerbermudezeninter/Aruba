@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02663950984</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>0300082922</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>00228060166</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>00228060166</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>Telmotor S.p.A.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Zanica, 91</Indirizzo>
+        <CAP>24126</CAP>
+        <Comune>BERGAMO</Comune>
+        <Provincia>BG</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>BG</Ufficio>
+        <NumeroREA>142207</NumeroREA>
+        <CapitaleSociale>10000000.00</CapitaleSociale>
+        <SocioUnico>SU</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>035325111</Telefono>
+        <Fax>035325111</Fax>
+        <Email>info@telmotor.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA XX SETTEMBRE 30</Indirizzo>
+        <CAP>20025</CAP>
+        <Comune>Legnano</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02663950984</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02663950984</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>Edok Srl</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-01-31</Data>
+        <Numero>6202595</Numero>
+        <ImportoTotaleDocumento>164.91</ImportoTotaleDocumento>
+        <Causale>Corrispettivo comprensivo del Contributo ambientale CONAI già assolto.</Causale>
+        <Causale>SOCIETA SOGGETTA A DIREZIONE E COORDINAMENTO DA PARTE DI INNOVA.T HOLDING SRL</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <IdDocumento>sig.Milli</IdDocumento>
+        <Data>2026-01-27</Data>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>6000118</NumeroDDT>
+        <DataDDT>2026-01-27</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>296819</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>OCMCG-32230-10</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000002968195</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>GUANTI DI PROTEZIONE EN 388 tg10 </Descrizione>
+        <Quantita>12.00000000</Quantita>
+        <PrezzoUnitario>4.15828000</PrezzoUnitario>
+        <PrezzoTotale>49.90000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>216149</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>CANPD35ZF6</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000002161497</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>GUIDA SENDZIMIR 35x27x7.5 Forata </Descrizione>
+        <Quantita>4.00000000</Quantita>
+        <PrezzoUnitario>2.68000000</PrezzoUnitario>
+        <PrezzoTotale>10.72000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>296818</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>OCMCG-32230-09</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000002968188</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>GUANTI DI PROTEZIONE EN 388 tg9 </Descrizione>
+        <Quantita>7.00000000</Quantita>
+        <PrezzoUnitario>4.15828000</PrezzoUnitario>
+        <PrezzoTotale>29.11000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>38664</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>FIN405290120000</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000000386649</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MINI RELE' PER C.S. 2 CONTATTI </Descrizione>
+        <Quantita>8.00000000</Quantita>
+        <PrezzoUnitario>5.68010000</PrezzoUnitario>
+        <PrezzoTotale>45.44000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>135.17</ImponibileImporto>
+        <Imposta>29.74</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP01</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2026-01-31</DataRiferimentoTerminiPagamento>
+        <DataScadenzaPagamento>2026-02-28</DataScadenzaPagamento>
+        <ImportoPagamento>164.91</ImportoPagamento>
+        <ABI>05034</ABI>
+        <CAB>20211</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<p:FatturaElettronica xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" versione="FPR12">
+<FatturaElettronicaHeader>
+<DatiTrasmissione>
+  <IdTrasmittente>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>02355260981</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>dvion</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+<ContattiTrasmittente>
+  <Telefono>0309650688</Telefono>
+  <Email>abletech@pec.it</Email>
+</ContattiTrasmittente>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+ <IdPaese>IT</IdPaese>
+ <IdCodice>00279820120</IdCodice>
+</IdFiscaleIVA>
+<Anagrafica>
+<Denominazione>AMATI S.R.L.</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede>
+  <Indirizzo>VIALE LOMBARDIA</Indirizzo>
+  <NumeroCivico>12</NumeroCivico>
+  <CAP>21047</CAP>
+  <Comune>SARONNO</Comune>
+  <Provincia>VA</Provincia>
+  <Nazione>IT</Nazione>
+</Sede>
+<IscrizioneREA>
+  <Ufficio>VA</Ufficio>
+  <NumeroREA>13202</NumeroREA>
+  <CapitaleSociale>98800.00</CapitaleSociale>
+  <SocioUnico>SM</SocioUnico>
+  <StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+<Contatti>
+  <Telefono>029619051</Telefono>
+  <Fax>0296190550</Fax>
+  <Email>amministrazione@amatiweb.com</Email>
+</Contatti>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici>
+  <IdFiscaleIVA>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>01880020126</IdCodice>
+  </IdFiscaleIVA>
+  <Anagrafica>
+    <Denominazione>ENINTER ITALIA SRL</Denominazione>
+  </Anagrafica>
+</DatiAnagrafici>
+<Sede>
+  <Indirizzo>VIALE FORLANINI 71</Indirizzo>
+  <CAP>20024</CAP>
+  <Comune>GARBAGNATE MILANESE</Comune>
+  <Provincia>MI</Provincia>
+  <Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente><TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>02355260981</IdCodice></IdFiscaleIVA><CodiceFiscale>02355260981</CodiceFiscale><Anagrafica><Denominazione>ABLE TECH S.P.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+  <DatiGenerali>
+    <DatiGeneraliDocumento>
+    <TipoDocumento>TD24</TipoDocumento>
+    <Divisa>EUR</Divisa>
+    <Data>2026-02-05</Data>
+    <Numero>00643/00</Numero>
+    <ImportoTotaleDocumento>28.87</ImportoTotaleDocumento>
+    <Causale>Vs.Codice Cliente: 0249 - </Causale>
+    <Causale>CONAI: Contributo Conai assolto dove dovuto. - </Causale>
+    <Art73>SI</Art73>
+  </DatiGeneraliDocumento>
+  <DatiOrdineAcquisto>
+    <RiferimentoNumeroLinea>0001</RiferimentoNumeroLinea>
+    <IdDocumento>SIG MATTEO</IdDocumento>
+    <Data>2026-02-05</Data>
+  </DatiOrdineAcquisto>
+  <DatiOrdineAcquisto>
+    <RiferimentoNumeroLinea>0002</RiferimentoNumeroLinea>
+    <IdDocumento>SIG MATTEO</IdDocumento>
+    <Data>2026-02-05</Data>
+  </DatiOrdineAcquisto>
+    <DatiDDT>
+      <NumeroDDT>734652</NumeroDDT>
+      <DataDDT>2026-02-05</DataDDT>
+      <RiferimentoNumeroLinea>0001</RiferimentoNumeroLinea>
+    </DatiDDT>
+    <DatiDDT>
+      <NumeroDDT>734652</NumeroDDT>
+      <DataDDT>2026-02-05</DataDDT>
+      <RiferimentoNumeroLinea>0002</RiferimentoNumeroLinea>
+    </DatiDDT>
+  </DatiGenerali>
+  <DatiBeniServizi>
+  <DettaglioLinee>
+    <NumeroLinea>0001</NumeroLinea>
+    <CodiceArticolo>
+      <CodiceTipo>Ns.Codice</CodiceTipo>
+      <CodiceValore>17643</CodiceValore>
+    </CodiceArticolo>
+    <Descrizione>CINGHIA TRAP.FIAN.APER.DENTEL.SIT:3VX450</Descrizione>
+    <Quantita>2.00</Quantita>
+    <UnitaMisura>NR</UnitaMisura>
+    <PrezzoUnitario>9.24000</PrezzoUnitario>
+    <PrezzoTotale>18.48</PrezzoTotale>
+    <AliquotaIVA>22.00</AliquotaIVA>
+  </DettaglioLinee>
+  <DettaglioLinee>
+    <NumeroLinea>0002</NumeroLinea>
+    <CodiceArticolo>
+      <CodiceTipo>Ns.Codice</CodiceTipo>
+      <CodiceValore>86297</CodiceValore>
+    </CodiceArticolo>
+    <Descrizione>CINGHIA TRAP.FIAN.APER.DENTEL.SIT:XPZ 670</Descrizione>
+    <Quantita>1.00</Quantita>
+    <UnitaMisura>NR</UnitaMisura>
+    <PrezzoUnitario>5.17500</PrezzoUnitario>
+    <PrezzoTotale>5.18</PrezzoTotale>
+    <AliquotaIVA>22.00</AliquotaIVA>
+  </DettaglioLinee>
+  <DatiRiepilogo>
+  <AliquotaIVA>22.00</AliquotaIVA>
+  <ImponibileImporto>23.66</ImponibileImporto>
+  <Imposta>5.21</Imposta>
+  <EsigibilitaIVA>I</EsigibilitaIVA>
+  </DatiRiepilogo>
+ </DatiBeniServizi>
+ <DatiPagamento>
+ <CondizioniPagamento>TP02</CondizioniPagamento>
+   <DettaglioPagamento>
+   <ModalitaPagamento>MP01</ModalitaPagamento>
+    <DataScadenzaPagamento>2026-02-05</DataScadenzaPagamento>
+    <ImportoPagamento>28.87</ImportoPagamento>
+   </DettaglioPagamento>
+ </DatiPagamento>
+   </FatturaElettronicaBody>
+   </p:FatturaElettronica>
+

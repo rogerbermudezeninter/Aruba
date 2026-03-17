@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturaordinaria_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 fatturaordinaria_v1.2.xsd ">
+<FatturaElettronicaHeader>
+ <DatiTrasmissione>
+  <IdTrasmittente>
+   <IdPaese>IT</IdPaese>
+   <IdCodice>02355260981</IdCodice>
+</IdTrasmittente>
+  <ProgressivoInvio>dmQOn</ProgressivoInvio>
+  <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+  <CodiceDestinatario>P59RVA0</CodiceDestinatario><ContattiTrasmittente><Telefono>0309650688</Telefono><Email>abletech@pec.it</Email></ContattiTrasmittente>
+</DatiTrasmissione>
+ <CedentePrestatore>
+  <DatiAnagrafici>
+   <IdFiscaleIVA>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>01694050152</IdCodice>
+</IdFiscaleIVA>
+  <CodiceFiscale>01694050152</CodiceFiscale>
+   <Anagrafica>
+    <Denominazione>SATI S.r.l.</Denominazione>
+</Anagrafica>
+   <RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+  <Sede>
+   <Indirizzo>F. Aporti, 14</Indirizzo>
+   <CAP>20125</CAP>
+   <Comune>Milano</Comune>
+   <Provincia>MI</Provincia>
+   <Nazione>IT</Nazione>
+</Sede>
+  <IscrizioneREA>
+   <Ufficio>MI</Ufficio>
+   <NumeroREA>MI01694050152</NumeroREA>
+   <CapitaleSociale>30000.00</CapitaleSociale>
+   <StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+  <Contatti>
+   <Telefono>026693105</Telefono>
+   <Fax>0266982045</Fax>
+   <Email>info@sati.cc</Email>
+</Contatti>
+</CedentePrestatore>
+ <CessionarioCommittente>
+  <DatiAnagrafici>
+   <IdFiscaleIVA>
+    <IdPaese>IT</IdPaese>
+    <IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+  <Anagrafica>
+   <Denominazione>ENINTER ITALIA SRL</Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+  <Sede>
+   <Indirizzo>VIA C. FORLANINI,71</Indirizzo>
+   <CAP>20024</CAP>
+   <Comune>GARBAGNATE M.SE</Comune>
+   <Provincia>MI</Provincia>
+   <Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente><TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>02355260981</IdCodice></IdFiscaleIVA><CodiceFiscale>02355260981</CodiceFiscale><Anagrafica><Denominazione>ABLE TECH S.P.A.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+ <DatiGenerali>
+  <DatiGeneraliDocumento>
+   <TipoDocumento>TD24</TipoDocumento>
+   <Divisa>EUR</Divisa>
+   <Data>2026-01-30</Data>
+   <Numero>E00040</Numero>
+   <ImportoTotaleDocumento>175.68</ImportoTotaleDocumento>
+</DatiGeneraliDocumento>
+  <DatiOrdineAcquisto>
+   <IdDocumento>VERB. MATTEO</IdDocumento>
+   <Data>2026-01-07</Data>
+</DatiOrdineAcquisto>
+  <DatiDDT>
+   <NumeroDDT>5/01BD</NumeroDDT>
+   <DataDDT>2026-01-07</DataDDT>
+</DatiDDT>
+</DatiGenerali>
+ <DatiBeniServizi>
+  <DettaglioLinee>
+   <NumeroLinea>1</NumeroLinea>
+   <CodiceArticolo>
+    <CodiceTipo>CODART</CodiceTipo>
+    <CodiceValore>00178983</CodiceValore>
+</CodiceArticolo>
+   <CodiceArticolo>
+    <CodiceTipo>CODTEC</CodiceTipo>
+    <CodiceValore>MG10100</CodiceValore>
+</CodiceArticolo>
+   <Descrizione>GUARNIZIONI G10 100X125  ; Saldo   Ns.ordine 218 del 7/01/26 Rif VERB. MATTEO del 7/01/26</Descrizione>
+   <Quantita>3.000</Quantita>
+   <UnitaMisura>PZ</UnitaMisura>
+   <PrezzoUnitario>48.00000</PrezzoUnitario>
+   <PrezzoTotale>144.00</PrezzoTotale>
+   <AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+  <DatiRiepilogo>
+   <AliquotaIVA>22.00</AliquotaIVA>
+   <ImponibileImporto>144.00</ImponibileImporto>
+   <Imposta>31.68</Imposta>
+   <EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+ <DatiPagamento>
+  <CondizioniPagamento>TP02</CondizioniPagamento>
+  <DettaglioPagamento>
+   <ModalitaPagamento>MP01</ModalitaPagamento>
+   <DataScadenzaPagamento>2026-01-30</DataScadenzaPagamento>
+   <ImportoPagamento>175.68</ImportoPagamento>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

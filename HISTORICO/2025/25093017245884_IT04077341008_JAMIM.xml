@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><FatturaElettronica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" versione="FPR12" xmlns="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader xmlns="">
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>04077341008</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>JAMIM</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>T04ZHR3</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>07242070964</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>07242070964</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>VEMAS LIFT SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>CORSO MAGENTA, 46</Indirizzo>
+        <CAP>20123</CAP>
+        <Comune>MILANO</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <Contatti>
+        <Telefono>0289750363</Telefono>
+        <Fax>0289769650</Fax>
+        <Email>info@vemaslift.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02187010232</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02187010232</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>GP ELEVATORI S.R.L</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Viale del Commercio , 18</Indirizzo>
+        <CAP>37064</CAP>
+        <Comune>POVEGLIANO VERONESE</Comune>
+        <Provincia>VR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody xmlns="">
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2025-09-15</Data>
+        <Numero>250001481</Numero>
+        <ImportoTotaleDocumento>9661.69</ImportoTotaleDocumento>
+        <Causale>Vendita</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <IdDocumento>44 cond COLOMBO PO02</IdDocumento>
+        <NumItem>12</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <IdDocumento>44 cond COLOMBO PO02</IdDocumento>
+        <NumItem>3</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <IdDocumento>44 cond COLOMBO PO02</IdDocumento>
+        <NumItem>6</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <IdDocumento>44 cond COLOMBO PO02</IdDocumento>
+        <NumItem>9</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+        <IdDocumento>cond COLOMBO PO029</IdDocumento>
+        <NumItem>12</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+        <IdDocumento>cond COLOMBO PO029</IdDocumento>
+        <NumItem>15</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <IdDocumento>cond COLOMBO PO029</IdDocumento>
+        <NumItem>3</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <IdDocumento>cond COLOMBO PO029</IdDocumento>
+        <NumItem>6</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+        <IdDocumento>cond COLOMBO PO029</IdDocumento>
+        <NumItem>9</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>21</RiferimentoNumeroLinea>
+        <IdDocumento>cond GIRELLI GP0449</IdDocumento>
+        <NumItem>12</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>22</RiferimentoNumeroLinea>
+        <IdDocumento>cond GIRELLI GP0449</IdDocumento>
+        <NumItem>15</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>17</RiferimentoNumeroLinea>
+        <IdDocumento>cond GIRELLI GP0449</IdDocumento>
+        <NumItem>3</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>19</RiferimentoNumeroLinea>
+        <IdDocumento>cond GIRELLI GP0449</IdDocumento>
+        <NumItem>6</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>20</RiferimentoNumeroLinea>
+        <IdDocumento>cond GIRELLI GP0449</IdDocumento>
+        <NumItem>9</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+        <IdDocumento>cond GIRELLI GP0450</IdDocumento>
+        <NumItem>12</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+        <IdDocumento>cond GIRELLI GP0450</IdDocumento>
+        <NumItem>15</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+        <IdDocumento>cond GIRELLI GP0450</IdDocumento>
+        <NumItem>3</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+        <IdDocumento>cond GIRELLI GP0450</IdDocumento>
+        <NumItem>6</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+        <IdDocumento>cond GIRELLI GP0450</IdDocumento>
+        <NumItem>9</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>26</RiferimentoNumeroLinea>
+        <IdDocumento>ORD.56 cond GIRELLI </IdDocumento>
+        <NumItem>12</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>27</RiferimentoNumeroLinea>
+        <IdDocumento>ORD.56 cond GIRELLI </IdDocumento>
+        <NumItem>15</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>28</RiferimentoNumeroLinea>
+        <IdDocumento>ORD.56 cond GIRELLI </IdDocumento>
+        <NumItem>18</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>29</RiferimentoNumeroLinea>
+        <IdDocumento>ORD.56 cond GIRELLI </IdDocumento>
+        <NumItem>21</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>23</RiferimentoNumeroLinea>
+        <IdDocumento>ORD.56 cond GIRELLI </IdDocumento>
+        <NumItem>3</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>24</RiferimentoNumeroLinea>
+        <IdDocumento>ORD.56 cond GIRELLI </IdDocumento>
+        <NumItem>6</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>25</RiferimentoNumeroLinea>
+        <IdDocumento>ORD.56 cond GIRELLI </IdDocumento>
+        <NumItem>9</NumItem>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>250002858</NumeroDDT>
+        <DataDDT>2025-09-08</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>17</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>18</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>19</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>20</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>21</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>22</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>23</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>24</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>25</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>26</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>27</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>28</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>29</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>FUNE TRAZIONE SEALE Ø 9 6*19 S-FC SX</Descrizione>
+        <Quantita>108.00000000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <DataInizioPeriodo>2025-05-09</DataInizioPeriodo>
+        <DataFinePeriodo>2025-05-09</DataFinePeriodo>
+        <PrezzoUnitario>1.06000000</PrezzoUnitario>
+        <PrezzoTotale>114.48000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>F09114FSU1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>MORSETTO ZINCATO PER FUNE Ø.9/10 DIN 741</Descrizione>
+        <Quantita>20.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-05-09</DataInizioPeriodo>
+        <DataFinePeriodo>2025-05-09</DataFinePeriodo>
+        <PrezzoUnitario>0.54000000</PrezzoUnitario>
+        <PrezzoTotale>10.80000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>MF010G</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>TIRANTE FUNE M16 Ø 9/11 L.400+MOLLA ZNC/GALV EN 13411-7</Descrizione>
+        <Quantita>6.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-05-09</DataInizioPeriodo>
+        <DataFinePeriodo>2025-05-09</DataFinePeriodo>
+        <PrezzoUnitario>7.72000000</PrezzoUnitario>
+        <PrezzoTotale>46.32000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>CFM16400CM</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <Descrizione>FUNE LIMITATORE SEALE Ø 6 6*19 S-FC GALV. DX</Descrizione>
+        <Quantita>55.00000000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <DataInizioPeriodo>2025-05-09</DataInizioPeriodo>
+        <DataFinePeriodo>2025-05-09</DataFinePeriodo>
+        <PrezzoUnitario>0.58000000</PrezzoUnitario>
+        <PrezzoTotale>31.90000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>F06114FDG1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <Descrizione>ARGANO SICOR SH110 R1/55 AC1/VVVF 4KW FRENO 60V COMPLETO DI MICROCONTATTI FRENO</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-05-09</DataInizioPeriodo>
+        <DataFinePeriodo>2025-05-09</DataFinePeriodo>
+        <PrezzoUnitario>1605.00000000</PrezzoUnitario>
+        <PrezzoTotale>1605.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>SH110BR55</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <Descrizione>MATRICOLA N° 490183/008</Descrizione>
+        <Quantita>0.00000000</Quantita>
+        <DataInizioPeriodo>2025-09-08</DataInizioPeriodo>
+        <DataFinePeriodo>2025-09-08</DataFinePeriodo>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <Descrizione>PUL TRAZIONE SICOR Ø 520X4X9/11- 35/80</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-05-09</DataInizioPeriodo>
+        <DataFinePeriodo>2025-05-09</DataFinePeriodo>
+        <PrezzoUnitario>155.00000000</PrezzoUnitario>
+        <PrezzoTotale>155.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>PT520G4911SC</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <Descrizione>CARTER PROTEZIONE SICOR PUL STANDARD 520-600</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-05-09</DataInizioPeriodo>
+        <DataFinePeriodo>2025-05-09</DataFinePeriodo>
+        <PrezzoUnitario>140.00000000</PrezzoUnitario>
+        <PrezzoTotale>140.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>ACSIC003</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <Descrizione>TELAIO SPECIALE SICOR</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-05-09</DataInizioPeriodo>
+        <DataFinePeriodo>2025-05-09</DataFinePeriodo>
+        <PrezzoUnitario>500.00000000</PrezzoUnitario>
+        <PrezzoTotale>500.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>TVARG009</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>10</NumeroLinea>
+        <Descrizione>RELAZIONE TECNICA VIDIMATA</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <DataInizioPeriodo>2025-05-09</DataInizioPeriodo>
+        <DataFinePeriodo>2025-05-09</DataFinePeriodo>
+        <PrezzoUnitario>60.00000000</PrezzoUnitario>
+        <PrezzoTotale>60.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>RELTECVID</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>11</NumeroLinea>
+        <Descrizione>ARGANO SICOR SH110 R1/55 AC1/VVVF 4KW FRENO 60V COMPLETO DI MICROCONTATTI FRENO</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>1595.00000000</PrezzoUnitario>
+        <PrezzoTotale>1595.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>SH110BR55</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>12</NumeroLinea>
+        <Descrizione>MATRICOLA N° 490183/010</Descrizione>
+        <Quantita>0.00000000</Quantita>
+        <DataInizioPeriodo>2025-09-08</DataInizioPeriodo>
+        <DataFinePeriodo>2025-09-08</DataFinePeriodo>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>13</NumeroLinea>
+        <Descrizione>PUL TRAZIONE SICOR Ø 550X4X9/11- 35/80</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>170.00000000</PrezzoUnitario>
+        <PrezzoTotale>170.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>PT550G4911SC</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>14</NumeroLinea>
+        <Descrizione>CARTER PROTEZIONE SICOR PUL STANDARD 520-600</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>140.00000000</PrezzoUnitario>
+        <PrezzoTotale>140.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>ACSIC003</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>15</NumeroLinea>
+        <Descrizione>TELAIO SPECIALE SICOR</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>385.00000000</PrezzoUnitario>
+        <PrezzoTotale>385.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>TVARG009</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>16</NumeroLinea>
+        <Descrizione>RELAZIONE TECNICA VIDIMATA</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>60.00000000</PrezzoUnitario>
+        <PrezzoTotale>60.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>RELTECVID</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>17</NumeroLinea>
+        <Descrizione>ARGANO SICOR SH110 R1/55 AC1/VVVF 4KW FRENO 60V COMPLETO DI MICROCONTATTI FRENO</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>1595.00000000</PrezzoUnitario>
+        <PrezzoTotale>1595.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>SH110BR55</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>18</NumeroLinea>
+        <Descrizione>MATRICOLA N° 490183007</Descrizione>
+        <Quantita>0.00000000</Quantita>
+        <DataInizioPeriodo>2025-09-08</DataInizioPeriodo>
+        <DataFinePeriodo>2025-09-08</DataFinePeriodo>
+        <PrezzoUnitario>0.00000000</PrezzoUnitario>
+        <PrezzoTotale>0.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>19</NumeroLinea>
+        <Descrizione>PUL TRAZIONE SICOR Ø 550X4X9/11- 35/80</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>170.00000000</PrezzoUnitario>
+        <PrezzoTotale>170.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>PT550G4911SC</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>20</NumeroLinea>
+        <Descrizione>CARTER PROTEZIONE SICOR PUL STANDARD 520-600</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>140.00000000</PrezzoUnitario>
+        <PrezzoTotale>140.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>ACSIC003</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>21</NumeroLinea>
+        <Descrizione>TELAIO SPECIALE SICOR</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>385.00000000</PrezzoUnitario>
+        <PrezzoTotale>385.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>TVARG009</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>22</NumeroLinea>
+        <Descrizione>RELAZIONE TECNICA VIDIMATA</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>60.00000000</PrezzoUnitario>
+        <PrezzoTotale>60.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>RELTECVID</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>23</NumeroLinea>
+        <Descrizione>FUNE TRAZIONE SEALE Ø 11 6*19 S-FC DX</Descrizione>
+        <Quantita>50.00000000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>1.34000000</PrezzoUnitario>
+        <PrezzoTotale>67.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>F11114FDU1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>24</NumeroLinea>
+        <Descrizione>FUNE TRAZIONE SEALE Ø 11 6*19 S-FC SX</Descrizione>
+        <Quantita>50.00000000</Quantita>
+        <UnitaMisura>MT</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>1.34000000</PrezzoUnitario>
+        <PrezzoTotale>67.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>F11114FSU1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>25</NumeroLinea>
+        <Descrizione>MORSETTO ZINCATO PER FUNE Ø 11 DIN 741</Descrizione>
+        <Quantita>20.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>0.63200000</PrezzoUnitario>
+        <PrezzoTotale>12.64000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>MF011G</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>26</NumeroLinea>
+        <Descrizione>TIRANTE FUNE M16 Ø 9/11 L.400+MOLLA ZNC/GALV EN 13411-7</Descrizione>
+        <Quantita>8.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>7.72000000</PrezzoUnitario>
+        <PrezzoTotale>61.76000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>CFM16400CM</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>27</NumeroLinea>
+        <Descrizione>TENDITORE PFB ORIZZONTALE ING.RIDOTTO R4KE KG.10+CONT</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>74.24000000</PrezzoUnitario>
+        <PrezzoTotale>74.24000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>T10KOG1</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>28</NumeroLinea>
+        <Descrizione>PULEGGIA PLAST. COMPLETA PER TENDITORE Ø 300</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>23.84000000</PrezzoUnitario>
+        <PrezzoTotale>23.84000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>PP300T</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>29</NumeroLinea>
+        <Descrizione>CARTER PROTEZIONE TENDITORE PFB INCLUSO ANTISCARRUC.</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <UnitaMisura>PZ</UnitaMisura>
+        <DataInizioPeriodo>2025-06-12</DataInizioPeriodo>
+        <DataFinePeriodo>2025-06-12</DataFinePeriodo>
+        <PrezzoUnitario>29.44000000</PrezzoUnitario>
+        <PrezzoTotale>29.44000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <AltriDatiGestionali>
+          <TipoDato>COD_BUS</TipoDato>
+          <RiferimentoTesto>CTR4N</RiferimentoTesto>
+        </AltriDatiGestionali>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>30</NumeroLinea>
+        <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+        <Descrizione>Spese di trasporto</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>160.00000000</PrezzoUnitario>
+        <PrezzoTotale>160.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>31</NumeroLinea>
+        <TipoCessionePrestazione>AC</TipoCessionePrestazione>
+        <Descrizione>Spese di imballo</Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>60.00000000</PrezzoUnitario>
+        <PrezzoTotale>60.00000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>7919.42</ImponibileImporto>
+        <Imposta>1742.27</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+        <RiferimentoNormativo>IVA 22% DPR 633/72</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2025-09-15</DataRiferimentoTerminiPagamento>
+        <DataScadenzaPagamento>2025-10-31</DataScadenzaPagamento>
+        <ImportoPagamento>9661.69</ImportoPagamento>
+        <IstitutoFinanziario>UNICREDIT SPA POVEGLIANO VERONESE</IstitutoFinanziario>
+        <ABI>02008</ABI>
+        <CAB>59670</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</FatturaElettronica>

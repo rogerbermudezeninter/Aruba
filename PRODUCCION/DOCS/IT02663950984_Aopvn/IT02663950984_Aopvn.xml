@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>02663950984</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>0300152894</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>P59RVA0</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>00228060166</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>00228060166</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>Telmotor S.p.A.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Zanica, 91</Indirizzo>
+        <CAP>24126</CAP>
+        <Comune>BERGAMO</Comune>
+        <Provincia>BG</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <IscrizioneREA>
+        <Ufficio>BG</Ufficio>
+        <NumeroREA>142207</NumeroREA>
+        <CapitaleSociale>10000000.00</CapitaleSociale>
+        <SocioUnico>SU</SocioUnico>
+        <StatoLiquidazione>LN</StatoLiquidazione>
+      </IscrizioneREA>
+      <Contatti>
+        <Telefono>035325111</Telefono>
+        <Fax>035325111</Fax>
+        <Email>info@telmotor.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01880020126</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>01880020126</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ENINTER ITALIA S.R.L.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>VIA XX SETTEMBRE 30</Indirizzo>
+        <CAP>20025</CAP>
+        <Comune>Legnano</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>02663950984</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>02663950984</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>Edok Srl</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD24</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-02-28</Data>
+        <Numero>6205200</Numero>
+        <ImportoTotaleDocumento>1300.78</ImportoTotaleDocumento>
+        <Causale>Corrispettivo comprensivo del Contributo ambientale CONAI già assolto.</Causale>
+        <Causale>SOCIETA SOGGETTA A DIREZIONE E COORDINAMENTO DA PARTE DI INNOVA.T HOLDING SRL</Causale>
+      </DatiGeneraliDocumento>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+        <IdDocumento>De marchi</IdDocumento>
+        <Data>2026-02-10</Data>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+        <IdDocumento>sig.Milli</IdDocumento>
+        <Data>2026-01-27</Data>
+      </DatiOrdineAcquisto>
+      <DatiOrdineAcquisto>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+        <IdDocumento>1</IdDocumento>
+        <Data>2026-02-24</Data>
+      </DatiOrdineAcquisto>
+      <DatiDDT>
+        <NumeroDDT>6000208</NumeroDDT>
+        <DataDDT>2026-02-10</DataDDT>
+        <RiferimentoNumeroLinea>16</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>6020606</NumeroDDT>
+        <DataDDT>2026-02-10</DataDDT>
+        <RiferimentoNumeroLinea>15</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>6014292</NumeroDDT>
+        <DataDDT>2026-01-30</DataDDT>
+        <RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>14</RiferimentoNumeroLinea>
+      </DatiDDT>
+      <DatiDDT>
+        <NumeroDDT>6000269</NumeroDDT>
+        <DataDDT>2026-02-24</DataDDT>
+        <RiferimentoNumeroLinea>1</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>9</RiferimentoNumeroLinea>
+        <RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+      </DatiDDT>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>721810</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>LDVDP120018840G3</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000007218103</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DP 1200 18W 840 IP65 GYLEDV </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>27.96500000</PrezzoUnitario>
+        <PrezzoTotale>27.97000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>46502</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>GEWGW40030</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8011564012172</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CENTRALINO PAR.S.PORTA 24M.(12X2) IP40 </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>30.58000000</PrezzoUnitario>
+        <PrezzoTotale>30.58000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>375223</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5SV46440</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869428017</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>"DIFF. 4P 40A 0,3MA TIPO AC" </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>109.94924000</PrezzoUnitario>
+        <PrezzoTotale>109.95000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>370481</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5SL64327BB</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869499505</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>"INT. MT ICN 6000A, ICU 6KA 4P C32" </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>76.86336000</PrezzoUnitario>
+        <PrezzoTotale>76.86000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>634434</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5SL30167</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869533643</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>INT MT 1P+N C16 4500A 1UM NEW </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>6.12500000</PrezzoUnitario>
+        <PrezzoTotale>6.13000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>634275</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5SL30107</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869533629</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>INT MT 1P+N C10 4500A 1UM NEW </Descrizione>
+        <Quantita>2.00000000</Quantita>
+        <PrezzoUnitario>6.12500000</PrezzoUnitario>
+        <PrezzoTotale>12.25000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>46074</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>GEWGW26410</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8011564002241</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>SUPPORTO 2P.SYSTEM MONT.GUIDA EN50022 </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>1.48500000</PrezzoUnitario>
+        <PrezzoTotale>1.49000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>45692</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>GEWGW20246</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8011564025974</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>PRESA 2P+T 16A BIV.ST.ITALIANO/TED.SY/WT </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>6.53750000</PrezzoUnitario>
+        <PrezzoTotale>6.54000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>713583</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5SV53120</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869429915</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DIFF. 2P 25A 30MA TIPO AC NON ACC. </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>16.75000000</PrezzoUnitario>
+        <PrezzoTotale>16.75000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>10</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>428982</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>FIS00537646</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8000004289823</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>DUOPOWER 6 S </Descrizione>
+        <Quantita>100.00000000</Quantita>
+        <PrezzoUnitario>0.13263000</PrezzoUnitario>
+        <PrezzoTotale>13.26000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>11</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>46607</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>GEWGW44007</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8011564013728</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CASSETTA IP55 190X140X70 CON PASSACAVI </Descrizione>
+        <Quantita>5.00000000</Quantita>
+        <PrezzoUnitario>10.56250000</PrezzoUnitario>
+        <PrezzoTotale>52.81000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>12</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>38664</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>FIN405290120000</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8012823240367</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MINI RELE' PER C.S. 2 CONTATTI </Descrizione>
+        <Quantita>50.00000000</Quantita>
+        <PrezzoUnitario>5.68010000</PrezzoUnitario>
+        <PrezzoTotale>284.01000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>13</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>516792</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE8WH90001PA00</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869403281</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>"PIASTRA TERMINALE GR.2,5-10 MM" </Descrizione>
+        <Quantita>10.00000000</Quantita>
+        <PrezzoUnitario>0.88088000</PrezzoUnitario>
+        <PrezzoTotale>8.81000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>14</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>527152</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE8WH10000AF00</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869402857</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>"MORSETTO GR.2,5 COLORE GRIGIO" </Descrizione>
+        <Quantita>30.00000000</Quantita>
+        <PrezzoUnitario>1.40400000</PrezzoUnitario>
+        <PrezzoTotale>42.12000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>15</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>38666</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>FIN405290480000</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>8012823240466</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>MINI RELE' PER C.S. 2 CONTATTI </Descrizione>
+        <Quantita>50.00000000</Quantita>
+        <PrezzoUnitario>7.02310000</PrezzoUnitario>
+        <PrezzoTotale>351.16000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>16</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Interno</CodiceTipo>
+          <CodiceValore>116169</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>Codice Art. Fornitore</CodiceTipo>
+          <CodiceValore>SIE5ST3010</CodiceValore>
+        </CodiceArticolo>
+        <CodiceArticolo>
+          <CodiceTipo>EAN</CodiceTipo>
+          <CodiceValore>4001869187402</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>CONT. AUS. (CA) 1NA+1NC </Descrizione>
+        <Quantita>1.00000000</Quantita>
+        <PrezzoUnitario>25.52270000</PrezzoUnitario>
+        <PrezzoTotale>25.52000000</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>1066.21</ImponibileImporto>
+        <Imposta>234.57</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP01</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP12</ModalitaPagamento>
+        <DataRiferimentoTerminiPagamento>2026-02-28</DataRiferimentoTerminiPagamento>
+        <DataScadenzaPagamento>2026-03-31</DataScadenzaPagamento>
+        <ImportoPagamento>1300.78</ImportoPagamento>
+        <ABI>05034</ABI>
+        <CAB>20211</CAB>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

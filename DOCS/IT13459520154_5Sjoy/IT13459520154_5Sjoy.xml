@@ -1,0 +1,141 @@
+<?xml version="1.0"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>13459520154</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>8195</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+			<ContattiTrasmittente>
+				<Telefono>0341450007</Telefono>
+				<Email>amministrazione@cmf-frigerio.it</Email>
+			</ContattiTrasmittente>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>02028460133</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>02028460133</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>CMF SRL </Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA G.VERDI 3</Indirizzo>
+				<CAP>23843</CAP>
+				<Comune>DOLZAGO</Comune>
+				<Provincia>LC</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<Contatti>
+				<Telefono>0341450007</Telefono>
+				<Fax>0341451316</Fax>
+				<Email>amministrazione@cmf-frigerio.it</Email>
+			</Contatti>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA SRL </Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE CARLO FORLANINI 71</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>GARBAGNATE MILANESE</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+		<TerzoIntermediarioOSoggettoEmittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>13459520154</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Open Source Italia S.r.l.</Denominazione></Anagrafica></DatiAnagrafici></TerzoIntermediarioOSoggettoEmittente><SoggettoEmittente>TZ</SoggettoEmittente></FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD04</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-01-19</Data>
+				<Numero>2/NC</Numero>
+				<ImportoTotaleDocumento>1001.62</ImportoTotaleDocumento>
+				<Causale>NOTA CREDITO</Causale>
+				<Causale>** CONTRIBUTO AMBIENTALE CONAI ASSOLTO OVE DOVUTO **</Causale>
+			</DatiGeneraliDocumento>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<Descrizione>NOTA DI CREDITO A STORNO TOTALE</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<Descrizione>NS FATT. 2040 DEL 12.12.2025</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>3</NumeroLinea>
+				<Descrizione>PER MATERIALE RESO CON VS DDT 3M DEL 13.01.2026</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>4</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE</CodiceTipo>
+					<CodiceValore>06.09/009650</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>KIT SOSTITUZIONE DALLAGIOVANNA MANUALE CROMATO</Descrizione>
+				<Quantita>6.00</Quantita>
+				<UnitaMisura>N.</UnitaMisura>
+				<PrezzoUnitario>132.00</PrezzoUnitario>
+				<PrezzoTotale>792.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>5</NumeroLinea>
+				<CodiceArticolo>
+					<CodiceTipo>CODICE</CodiceTipo>
+					<CodiceValore>TRASPORTO</CodiceValore>
+				</CodiceArticolo>
+				<Descrizione>SPESE DI TRASPORTO</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>N.</UnitaMisura>
+				<PrezzoUnitario>29.00</PrezzoUnitario>
+				<PrezzoTotale>29.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<SpeseAccessorie>0.00</SpeseAccessorie>
+				<ImponibileImporto>821.00</ImponibileImporto>
+				<Imposta>180.62</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP05</ModalitaPagamento>
+				<DataScadenzaPagamento>2026-02-03</DataScadenzaPagamento>
+				<ImportoPagamento>1001.62</ImportoPagamento>
+				<IstitutoFinanziario>BANCO BPM S.P.A. LEGNANO</IstitutoFinanziario>
+				<ABI>05034</ABI>
+				<CAB>20211</CAB>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>

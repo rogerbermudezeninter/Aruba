@@ -1,0 +1,24 @@
+{
+  "username": "TU_USUARIO_ARUBA",
+  "password": "TU_PASSWORD_ARUBA",
+  "download_path": "C:\\ruta\\donde\\guardar\\DOCS", 
+  "is_production": true,
+  "receiver_country": "IT",
+  "receiver_vatcode": "TU_PARTITA_IVA",
+  "sql_server": {
+    "server": "IP_SERVIDOR_SQL",
+    "database": "ERPCompras",
+    "username": "USUARIO_SQL",
+    "password": "PASSWORD_SQL"
+  },
+  "documents_network_path": "\\\\servidor\\ruta\\red\\Facturas",
+  "email": {
+    "provider": "office365",
+    "username": "email@empresa.com",
+    "password": "password_aplicacion",
+    "from_email": "email@empresa.com",
+    "to_emails": ["destinatario1@empresa.com", "destinatario2@empresa.com"],
+    "cc_emails": ["copia@empresa.com"],
+    "language": "it"
+  }
+}

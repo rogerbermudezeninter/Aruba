@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="fatturapa_v1.2.xsl"?>
+<p:FatturaElettronica versione="FPR12" xmlns:ds="http://www.w3.org/2000/09/xmldsig#"  xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<FatturaElettronicaHeader>
+<DatiTrasmissione>
+<IdTrasmittente>
+<IdPaese>IT</IdPaese>
+<IdCodice>01994221206</IdCodice>
+</IdTrasmittente>
+<ProgressivoInvio>01ACX</ProgressivoInvio>
+<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+<CodiceDestinatario>0000000</CodiceDestinatario>
+</DatiTrasmissione>
+<CedentePrestatore>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01994221206</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>01994221206</CodiceFiscale>
+<Anagrafica>
+<Denominazione>Alberto Sassi S.p.A.</Denominazione>
+</Anagrafica>
+<RegimeFiscale>RF01</RegimeFiscale>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>Via Guido Rossa, 1</Indirizzo>
+<CAP>40053</CAP>
+<Comune>CRESPELLANO - VALSAMOGGIA</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+<StabileOrganizzazione>
+<Indirizzo>Via Guido Rossa 1</Indirizzo>
+<CAP>40053</CAP>
+<Comune>Loc. Crespellano Valsamoggia</Comune>
+<Nazione>IT</Nazione>
+</StabileOrganizzazione>
+<IscrizioneREA>
+<Ufficio>BO</Ufficio>
+<NumeroREA>405277</NumeroREA>
+<CapitaleSociale>2600000.00</CapitaleSociale>
+<SocioUnico>SM</SocioUnico>
+<StatoLiquidazione>LN</StatoLiquidazione>
+</IscrizioneREA>
+</CedentePrestatore>
+<CessionarioCommittente>
+<DatiAnagrafici>
+<IdFiscaleIVA>
+<IdPaese>IT</IdPaese>
+<IdCodice>01880020126</IdCodice>
+</IdFiscaleIVA>
+<CodiceFiscale>01880020126</CodiceFiscale>
+<Anagrafica>
+<Denominazione>ENINTER ITALIA S.R.L. </Denominazione>
+</Anagrafica>
+</DatiAnagrafici>
+<Sede>
+<Indirizzo>Viale Carlo Forlanini, 71 </Indirizzo>
+<CAP>20024</CAP>
+<Comune>GARBAGNATE MILANESE</Comune>
+<Nazione>IT</Nazione>
+</Sede>
+</CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento>
+<TipoDocumento>TD02</TipoDocumento>
+<Divisa>EUR</Divisa>
+<Data>2026-01-27</Data>
+<Numero>SAS26FAN000051</Numero>
+<ImportoTotaleDocumento>1562.19</ImportoTotaleDocumento>
+</DatiGeneraliDocumento>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee>
+<NumeroLinea>1</NumeroLinea>
+<Descrizione>DEPOSIT ON FUTURE ORDERS 2026R00294 </Descrizione>
+<Quantita>1.00</Quantita>
+<UnitaMisura>UN</UnitaMisura>
+<PrezzoUnitario>1280.4836</PrezzoUnitario>
+<PrezzoTotale>1280.48</PrezzoTotale>
+<AliquotaIVA>22.00</AliquotaIVA>
+</DettaglioLinee>
+<DatiRiepilogo>
+<AliquotaIVA>22.00</AliquotaIVA>
+<ImponibileImporto>1280.48</ImponibileImporto>
+<Imposta>281.71</Imposta>
+<EsigibilitaIVA>I</EsigibilitaIVA>
+</DatiRiepilogo>
+</DatiBeniServizi>
+<DatiPagamento>
+<CondizioniPagamento>TP03</CondizioniPagamento>
+<DettaglioPagamento>
+<ModalitaPagamento>MP05</ModalitaPagamento>
+<DataRiferimentoTerminiPagamento>2026-01-27</DataRiferimentoTerminiPagamento>
+<DataScadenzaPagamento>2026-01-27</DataScadenzaPagamento>
+<ImportoPagamento>1562.19</ImportoPagamento>
+<IBAN>IT48Y0200805364000002753124</IBAN>
+<BIC>UNCRITMMORR</BIC>
+</DettaglioPagamento>
+</DatiPagamento>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

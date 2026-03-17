@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12">
+	<FatturaElettronicaHeader>
+		<DatiTrasmissione>
+			<IdTrasmittente>
+				<IdPaese>IT</IdPaese>
+				<IdCodice>08245660017</IdCodice>
+			</IdTrasmittente>
+			<ProgressivoInvio>6105846</ProgressivoInvio>
+			<FormatoTrasmissione>FPR12</FormatoTrasmissione>
+			<CodiceDestinatario>P59RVA0</CodiceDestinatario>
+		</DatiTrasmissione>
+		<CedentePrestatore>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>13508790964</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>13508790964</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>BEG S.R.L.</Denominazione>
+				</Anagrafica>
+				<RegimeFiscale>RF01</RegimeFiscale>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIALE LUIGI MAJNO 26</Indirizzo>
+				<CAP>20129</CAP>
+				<Comune>MILANO</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+			<IscrizioneREA>
+				<Ufficio>MI</Ufficio>
+				<NumeroREA>MI-2727330</NumeroREA>
+				<CapitaleSociale>50000.00</CapitaleSociale>
+				<SocioUnico>SU</SocioUnico>
+				<StatoLiquidazione>LN</StatoLiquidazione>
+			</IscrizioneREA>
+		</CedentePrestatore>
+		<CessionarioCommittente>
+			<DatiAnagrafici>
+				<IdFiscaleIVA>
+					<IdPaese>IT</IdPaese>
+					<IdCodice>01880020126</IdCodice>
+				</IdFiscaleIVA>
+				<CodiceFiscale>01880020126</CodiceFiscale>
+				<Anagrafica>
+					<Denominazione>ENINTER ITALIA SRL</Denominazione>
+				</Anagrafica>
+			</DatiAnagrafici>
+			<Sede>
+				<Indirizzo>VIA XX SETTEMBRE 30</Indirizzo>
+				<CAP>20024</CAP>
+				<Comune>LEGNANO</Comune>
+				<Provincia>MI</Provincia>
+				<Nazione>IT</Nazione>
+			</Sede>
+		</CessionarioCommittente>
+	</FatturaElettronicaHeader>
+	<FatturaElettronicaBody>
+		<DatiGenerali>
+			<DatiGeneraliDocumento>
+				<TipoDocumento>TD24</TipoDocumento>
+				<Divisa>EUR</Divisa>
+				<Data>2026-01-30</Data>
+				<Numero>19 V1</Numero>
+				<ImportoTotaleDocumento>3811.28</ImportoTotaleDocumento>
+				<Causale>FATTURA</Causale>
+			</DatiGeneraliDocumento>
+			<DatiOrdineAcquisto>
+				<IdDocumento>19</IdDocumento>
+				<Data>2026-01-22</Data>
+			</DatiOrdineAcquisto>
+			<DatiOrdineAcquisto>
+				<RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+				<IdDocumento>19</IdDocumento>
+				<Data>2026-01-22</Data>
+			</DatiOrdineAcquisto>
+			<DatiDDT>
+				<NumeroDDT>48</NumeroDDT>
+				<DataDDT>2026-01-15</DataDDT>
+				<RiferimentoNumeroLinea>2</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>3</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>4</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>5</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>6</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>7</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>8</RiferimentoNumeroLinea>
+			</DatiDDT>
+			<DatiDDT>
+				<NumeroDDT>124</NumeroDDT>
+				<DataDDT>2026-01-29</DataDDT>
+				<RiferimentoNumeroLinea>10</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>11</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>12</RiferimentoNumeroLinea>
+				<RiferimentoNumeroLinea>13</RiferimentoNumeroLinea>
+			</DatiDDT>
+			<DatiTrasporto>
+				<CausaleTrasporto>CONTO VENDITA</CausaleTrasporto>
+				<Descrizione>Scatola cartone</Descrizione>
+				<DataInizioTrasporto>2026-01-29</DataInizioTrasporto>
+				<IndirizzoResa>
+					<Indirizzo>VIA XX SETTEMBRE 30</Indirizzo>
+					<CAP>20024</CAP>
+					<Comune>LEGNANO</Comune>
+					<Provincia>MI</Provincia>
+					<Nazione>IT</Nazione>
+				</IndirizzoResa>
+			</DatiTrasporto>
+		</DatiGenerali>
+		<DatiBeniServizi>
+			<DettaglioLinee>
+				<NumeroLinea>1</NumeroLinea>
+				<Descrizione>DDT n. 48 del 15/01/26</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>2</NumeroLinea>
+				<Descrizione>Rif. Imp. H5265 Vs Ord. 2026/SL-3 Ns R0021</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>3</NumeroLinea>
+				<Descrizione>SCHEDA MICRELB-0D s/n19827</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>330.00</PrezzoUnitario>
+				<PrezzoTotale>330.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>4</NumeroLinea>
+				<Descrizione>RELE&apos; 24VCC</Descrizione>
+				<Quantita>4.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>3.00</PrezzoUnitario>
+				<PrezzoTotale>12.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>5</NumeroLinea>
+				<Descrizione>BATTERIA PB 12V 2Ah - T1</Descrizione>
+				<Quantita>2.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>14.00</PrezzoUnitario>
+				<PrezzoTotale>28.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>6</NumeroLinea>
+				<Descrizione>SCHEDA SACI0500-B s/nU00848</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>133.00</PrezzoUnitario>
+				<PrezzoTotale>133.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>7</NumeroLinea>
+				<Descrizione>SCHEDA MICRESP s/n15119</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>130.00</PrezzoUnitario>
+				<PrezzoTotale>130.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>8</NumeroLinea>
+				<Descrizione>CONT.6A 24VDC</Descrizione>
+				<Quantita>2.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>27.00</PrezzoUnitario>
+				<PrezzoTotale>54.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>9</NumeroLinea>
+				<Descrizione>DDT n. 124 del 29/01/26</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>10</NumeroLinea>
+				<Descrizione>Vs. Riferimento:  Magazzino Ns. Riferimento: R0049</Descrizione>
+				<PrezzoUnitario>0.00</PrezzoUnitario>
+				<PrezzoTotale>0.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>11</NumeroLinea>
+				<Descrizione>Combinatore telefonico COMBIBEG2W</Descrizione>
+				<Quantita>10.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>205.00</PrezzoUnitario>
+				<PrezzoTotale>2050.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>12</NumeroLinea>
+				<Descrizione>SENSORE N.O.</Descrizione>
+				<Quantita>20.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>4.50</PrezzoUnitario>
+				<PrezzoTotale>90.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DettaglioLinee>
+				<NumeroLinea>13</NumeroLinea>
+				<Descrizione>SCHEDA MICRELB-0D</Descrizione>
+				<Quantita>1.00</Quantita>
+				<UnitaMisura>NR</UnitaMisura>
+				<PrezzoUnitario>297.00</PrezzoUnitario>
+				<PrezzoTotale>297.00</PrezzoTotale>
+				<AliquotaIVA>22.00</AliquotaIVA>
+			</DettaglioLinee>
+			<DatiRiepilogo>
+				<AliquotaIVA>22.00</AliquotaIVA>
+				<ImponibileImporto>3124.00</ImponibileImporto>
+				<Imposta>687.28</Imposta>
+				<EsigibilitaIVA>I</EsigibilitaIVA>
+				<RiferimentoNormativo>22% - GENERICO</RiferimentoNormativo>
+			</DatiRiepilogo>
+		</DatiBeniServizi>
+		<DatiPagamento>
+			<CondizioniPagamento>TP02</CondizioniPagamento>
+			<DettaglioPagamento>
+				<ModalitaPagamento>MP12</ModalitaPagamento>
+				<DataRiferimentoTerminiPagamento>2026-01-30</DataRiferimentoTerminiPagamento>
+				<GiorniTerminiPagamento>90</GiorniTerminiPagamento>
+				<DataScadenzaPagamento>2026-04-30</DataScadenzaPagamento>
+				<ImportoPagamento>3811.28</ImportoPagamento>
+			</DettaglioPagamento>
+		</DatiPagamento>
+	</FatturaElettronicaBody>
+</p:FatturaElettronica>
+
